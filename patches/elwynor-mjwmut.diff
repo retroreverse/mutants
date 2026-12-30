@@ -1,0 +1,5 @@
+# Upstream Comparison Summary (mjwmut)
+
+- Local source files (0): 
+- Upstream source files (16): LAYER.H, MJWLIB.C, MJWLIB.H, MJWMUTDE.C, MJWMUTH.H, MJWMUTMA.C, MJWMUTMO.C, MJWMUTP.H, MJWMUTPR.C, MJWMUTSP.C, MJWMUTST.C, MJWMUTSY.C, MJWMUTUT.C, MJWMUTX.H, MJWRIPH.H, MJWRIPIN.C
+- Filenames differ between byte-exact reconstruction and upstream release; full upstream tree is preserved in `upstream-elwynor/`.
