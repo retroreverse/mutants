@@ -1,0 +1,25 @@
+{
+  "attempts": 28,
+  "accepted": [
+    {
+      "source": "src/nt_give_gold.c",
+      "change": "signed NT arithmetic at 505"
+    },
+    {
+      "source": "src/nt_fix_item.c",
+      "change": "signed NT arithmetic at 554"
+    },
+    {
+      "source": "src/nt_withdraw_takings.c",
+      "change": "signed NT arithmetic at 518"
+    },
+    {
+      "source": "src/nt_deposit_takings.c",
+      "change": "signed NT arithmetic at 517"
+    },
+    {
+      "source": "src/nt_cure_poison.c",
+      "change": "signed NT arithmetic at 400"
+    }
+  ]
+}

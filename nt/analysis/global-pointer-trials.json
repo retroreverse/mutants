@@ -1,0 +1,37 @@
+[
+  {
+    "source": "src/nt_show_status_screen.c",
+    "global_name": "cur_plr",
+    "old_score": 48710,
+    "new_score": 48709,
+    "exact": false
+  },
+  {
+    "source": "src/nt_sell_item.c",
+    "global_name": "word_buf",
+    "old_score": 23114,
+    "new_score": 20731,
+    "exact": false
+  },
+  {
+    "source": "src/nt_steal_item_or_cash.c",
+    "global_name": "cur_plr",
+    "old_score": 25018,
+    "new_score": 25015,
+    "exact": false
+  },
+  {
+    "source": "src/nt_check_sum_answer.c",
+    "global_name": "cur_plr",
+    "old_score": 24662,
+    "new_score": 20468,
+    "exact": false
+  },
+  {
+    "source": "src/nt_init__mutants.c",
+    "global_name": "level_tab",
+    "old_score": 69466,
+    "new_score": 65585,
+    "exact": false
+  }
+]

@@ -1,0 +1,3252 @@
+[
+  {
+    "symbol": "_str_0041a648",
+    "va": 4302408,
+    "function": "move_player"
+  },
+  {
+    "symbol": "_str_0041a65e",
+    "va": 4302430,
+    "function": "move_player"
+  },
+  {
+    "symbol": "_str_0041a694",
+    "va": 4302484,
+    "function": "move_player"
+  },
+  {
+    "symbol": "_str_004180d0",
+    "va": 4292816,
+    "function": "move_player"
+  },
+  {
+    "symbol": "_str_0041a6bf",
+    "va": 4302527,
+    "function": "show_map"
+  },
+  {
+    "symbol": "_str_0041a6ce",
+    "va": 4302542,
+    "function": "show_map"
+  },
+  {
+    "symbol": "_str_0041a6d1",
+    "va": 4302545,
+    "function": "show_map"
+  },
+  {
+    "symbol": "_str_00418208",
+    "va": 4293128,
+    "function": "show_map"
+  },
+  {
+    "symbol": "_str_0041a6d5",
+    "va": 4302549,
+    "function": "show_map"
+  },
+  {
+    "symbol": "_str_0041a705",
+    "va": 4302597,
+    "function": "quit_game"
+  },
+  {
+    "symbol": "_str_0041a734",
+    "va": 4302644,
+    "function": "look_around"
+  },
+  {
+    "symbol": "_str_0041a737",
+    "va": 4302647,
+    "function": "look_around"
+  },
+  {
+    "symbol": "_str_0041a73f",
+    "va": 4302655,
+    "function": "look_around"
+  },
+  {
+    "symbol": "_str_0041a747",
+    "va": 4302663,
+    "function": "look_around"
+  },
+  {
+    "symbol": "_str_0041a74c",
+    "va": 4302668,
+    "function": "look_around"
+  },
+  {
+    "symbol": "_str_0041a4a2",
+    "va": 4301986,
+    "function": "describe_place"
+  },
+  {
+    "symbol": "_str_00419e8d",
+    "va": 4300429,
+    "function": "describe_place"
+  },
+  {
+    "symbol": "_str_00419e8a",
+    "va": 4300426,
+    "function": "describe_place"
+  },
+  {
+    "symbol": "_str_0041a770",
+    "va": 4302704,
+    "function": "describe_place"
+  },
+  {
+    "symbol": "_str_0041a788",
+    "va": 4302728,
+    "function": "describe_place"
+  },
+  {
+    "symbol": "_str_0041a790",
+    "va": 4302736,
+    "function": "describe_place"
+  },
+  {
+    "symbol": "_str_00419ea6",
+    "va": 4300454,
+    "function": "describe_place"
+  },
+  {
+    "symbol": "_str_0041a7ae",
+    "va": 4302766,
+    "function": "describe_place"
+  },
+  {
+    "symbol": "_str_0041a7b6",
+    "va": 4302774,
+    "function": "describe_place"
+  },
+  {
+    "symbol": "_str_0041a7ce",
+    "va": 4302798,
+    "function": "describe_place"
+  },
+  {
+    "symbol": "_str_0041a7e6",
+    "va": 4302822,
+    "function": "describe_place"
+  },
+  {
+    "symbol": "_str_0041a802",
+    "va": 4302850,
+    "function": "describe_place"
+  },
+  {
+    "symbol": "_str_0041a81d",
+    "va": 4302877,
+    "function": "scan_place_occupants"
+  },
+  {
+    "symbol": "_str_0041a820",
+    "va": 4302880,
+    "function": "scan_place_occupants"
+  },
+  {
+    "symbol": "_str_0041a749",
+    "va": 4302665,
+    "function": "scan_place_occupants"
+  },
+  {
+    "symbol": "_str_0041a6cf",
+    "va": 4302543,
+    "function": "scan_place_occupants"
+  },
+  {
+    "symbol": "_str_0041a824",
+    "va": 4302884,
+    "function": "scan_place_occupants"
+  },
+  {
+    "symbol": "_str_0041a829",
+    "va": 4302889,
+    "function": "scan_place_occupants"
+  },
+  {
+    "symbol": "_str_0041a83d",
+    "va": 4302909,
+    "function": "scan_place_occupants"
+  },
+  {
+    "symbol": "_str_0041a847",
+    "va": 4302919,
+    "function": "scan_place_occupants"
+  },
+  {
+    "symbol": "_str_0041a734",
+    "va": 4302644,
+    "function": "scan_place_occupants"
+  },
+  {
+    "symbol": "_str_0041a850",
+    "va": 4302928,
+    "function": "scan_place_occupants"
+  },
+  {
+    "symbol": "_str_0041a73b",
+    "va": 4302651,
+    "function": "scan_place_occupants"
+  },
+  {
+    "symbol": "_str_0041a855",
+    "va": 4302933,
+    "function": "scan_place_occupants"
+  },
+  {
+    "symbol": "_str_0041a85b",
+    "va": 4302939,
+    "function": "scan_place_occupants"
+  },
+  {
+    "symbol": "_str_0041a860",
+    "va": 4302944,
+    "function": "scan_place_occupants"
+  },
+  {
+    "symbol": "_str_00418208",
+    "va": 4293128,
+    "function": "show_status_screen"
+  },
+  {
+    "symbol": "_str_0041a865",
+    "va": 4302949,
+    "function": "show_status_screen"
+  },
+  {
+    "symbol": "_str_0041a7ae",
+    "va": 4302766,
+    "function": "show_status_screen"
+  },
+  {
+    "symbol": "_str_00419ea6",
+    "va": 4300454,
+    "function": "show_status_screen"
+  },
+  {
+    "symbol": "_str_0041a878",
+    "va": 4302968,
+    "function": "show_status_screen"
+  },
+  {
+    "symbol": "_str_0041a893",
+    "va": 4302995,
+    "function": "show_status_screen"
+  },
+  {
+    "symbol": "_str_0041a8c3",
+    "va": 4303043,
+    "function": "show_status_screen"
+  },
+  {
+    "symbol": "_str_0041a8f3",
+    "va": 4303091,
+    "function": "show_status_screen"
+  },
+  {
+    "symbol": "_str_0041a913",
+    "va": 4303123,
+    "function": "show_status_screen"
+  },
+  {
+    "symbol": "_str_00419e8d",
+    "va": 4300429,
+    "function": "show_status_screen"
+  },
+  {
+    "symbol": "_str_0041a920",
+    "va": 4303136,
+    "function": "show_status_screen"
+  },
+  {
+    "symbol": "_str_00419f08",
+    "va": 4300552,
+    "function": "show_status_screen"
+  },
+  {
+    "symbol": "_str_0041a94e",
+    "va": 4303182,
+    "function": "show_status_screen"
+  },
+  {
+    "symbol": "_str_0041a968",
+    "va": 4303208,
+    "function": "show_status_screen"
+  },
+  {
+    "symbol": "_str_0041a982",
+    "va": 4303234,
+    "function": "show_status_screen"
+  },
+  {
+    "symbol": "_str_0041a995",
+    "va": 4303253,
+    "function": "show_status_screen"
+  },
+  {
+    "symbol": "_str_0041a99b",
+    "va": 4303259,
+    "function": "show_status_screen"
+  },
+  {
+    "symbol": "_str_0041a9a6",
+    "va": 4303270,
+    "function": "show_status_screen"
+  },
+  {
+    "symbol": "_str_0041a9bf",
+    "va": 4303295,
+    "function": "show_status_screen"
+  },
+  {
+    "symbol": "_str_0041a9db",
+    "va": 4303323,
+    "function": "show_status_screen"
+  },
+  {
+    "symbol": "_str_0041a9f7",
+    "va": 4303351,
+    "function": "show_status_screen"
+  },
+  {
+    "symbol": "_str_0041aa14",
+    "va": 4303380,
+    "function": "show_status_screen"
+  },
+  {
+    "symbol": "_str_0041aa2a",
+    "va": 4303402,
+    "function": "show_status_screen"
+  },
+  {
+    "symbol": "_str_0041a7a6",
+    "va": 4302758,
+    "function": "list_inventory"
+  },
+  {
+    "symbol": "_str_0041a734",
+    "va": 4302644,
+    "function": "list_inventory"
+  },
+  {
+    "symbol": "_str_0041aa43",
+    "va": 4303427,
+    "function": "list_inventory"
+  },
+  {
+    "symbol": "_str_0041aa47",
+    "va": 4303431,
+    "function": "list_inventory"
+  },
+  {
+    "symbol": "_str_0041a81d",
+    "va": 4302877,
+    "function": "list_inventory"
+  },
+  {
+    "symbol": "_str_0041a99d",
+    "va": 4303261,
+    "function": "list_inventory"
+  },
+  {
+    "symbol": "_str_0041a762",
+    "va": 4302690,
+    "function": "list_inventory"
+  },
+  {
+    "symbol": "_str_0041a7ae",
+    "va": 4302766,
+    "function": "list_inventory"
+  },
+  {
+    "symbol": "_str_0041aa4d",
+    "va": 4303437,
+    "function": "list_inventory"
+  },
+  {
+    "symbol": "_str_0041aa51",
+    "va": 4303441,
+    "function": "list_inventory"
+  },
+  {
+    "symbol": "_str_0041aa55",
+    "va": 4303445,
+    "function": "list_room_items"
+  },
+  {
+    "symbol": "_str_0041aa47",
+    "va": 4303431,
+    "function": "list_room_items"
+  },
+  {
+    "symbol": "_str_0041a81d",
+    "va": 4302877,
+    "function": "list_room_items"
+  },
+  {
+    "symbol": "_str_0041a7a6",
+    "va": 4302758,
+    "function": "list_room_items"
+  },
+  {
+    "symbol": "_str_0041a7ae",
+    "va": 4302766,
+    "function": "list_room_items"
+  },
+  {
+    "symbol": "_str_0041aa5b",
+    "va": 4303451,
+    "function": "drop_item"
+  },
+  {
+    "symbol": "_str_0041aa4d",
+    "va": 4303437,
+    "function": "drop_item"
+  },
+  {
+    "symbol": "_str_0041aa51",
+    "va": 4303441,
+    "function": "drop_item"
+  },
+  {
+    "symbol": "_str_0041aa6e",
+    "va": 4303470,
+    "function": "get_item"
+  },
+  {
+    "symbol": "_str_0041aa72",
+    "va": 4303474,
+    "function": "get_item"
+  },
+  {
+    "symbol": "_str_0041aa8c",
+    "va": 4303500,
+    "function": "throw_item"
+  },
+  {
+    "symbol": "_str_0041aa4d",
+    "va": 4303437,
+    "function": "throw_item"
+  },
+  {
+    "symbol": "_str_0041aa51",
+    "va": 4303441,
+    "function": "throw_item"
+  },
+  {
+    "symbol": "_str_0041aa8f",
+    "va": 4303503,
+    "function": "start_combat"
+  },
+  {
+    "symbol": "_str_0041a94a",
+    "va": 4303178,
+    "function": "give_gold"
+  },
+  {
+    "symbol": "_str_0041aa4d",
+    "va": 4303437,
+    "function": "wield_item"
+  },
+  {
+    "symbol": "_str_0041aa51",
+    "va": 4303441,
+    "function": "wield_item"
+  },
+  {
+    "symbol": "_str_0041aaa4",
+    "va": 4303524,
+    "function": "list_known_spells"
+  },
+  {
+    "symbol": "_str_0041a65c",
+    "va": 4302428,
+    "function": "list_known_spells"
+  },
+  {
+    "symbol": "_str_0041aab1",
+    "va": 4303537,
+    "function": "wear_armour"
+  },
+  {
+    "symbol": "_str_0041aa4d",
+    "va": 4303437,
+    "function": "wear_armour"
+  },
+  {
+    "symbol": "_str_0041aa51",
+    "va": 4303441,
+    "function": "wear_armour"
+  },
+  {
+    "symbol": "_str_0041aa4d",
+    "va": 4303437,
+    "function": "remove_armour"
+  },
+  {
+    "symbol": "_str_0041aa51",
+    "va": 4303441,
+    "function": "remove_armour"
+  },
+  {
+    "symbol": "_str_0041aade",
+    "va": 4303582,
+    "function": "sell_item"
+  },
+  {
+    "symbol": "_str_0041aae4",
+    "va": 4303588,
+    "function": "sell_item"
+  },
+  {
+    "symbol": "_str_0041ab1e",
+    "va": 4303646,
+    "function": "sell_item"
+  },
+  {
+    "symbol": "_str_0041a94a",
+    "va": 4303178,
+    "function": "sell_item"
+  },
+  {
+    "symbol": "_str_0041ab43",
+    "va": 4303683,
+    "function": "sell_item"
+  },
+  {
+    "symbol": "_str_0041ab5b",
+    "va": 4303707,
+    "function": "sell_item"
+  },
+  {
+    "symbol": "_str_0041ab68",
+    "va": 4303720,
+    "function": "sell_item"
+  },
+  {
+    "symbol": "_str_0041a94a",
+    "va": 4303178,
+    "function": "appraise_item"
+  },
+  {
+    "symbol": "_str_0041a94a",
+    "va": 4303178,
+    "function": "fix_cost_quote"
+  },
+  {
+    "symbol": "_str_0041a94a",
+    "va": 4303178,
+    "function": "fix_item"
+  },
+  {
+    "symbol": "_str_0041ab93",
+    "va": 4303763,
+    "function": "buy_item"
+  },
+  {
+    "symbol": "_str_0041ab9b",
+    "va": 4303771,
+    "function": "buy_item"
+  },
+  {
+    "symbol": "_str_0041aade",
+    "va": 4303582,
+    "function": "buy_item"
+  },
+  {
+    "symbol": "_str_0041aba0",
+    "va": 4303776,
+    "function": "buy_item"
+  },
+  {
+    "symbol": "_str_0041aba9",
+    "va": 4303785,
+    "function": "buy_item"
+  },
+  {
+    "symbol": "_str_0041abce",
+    "va": 4303822,
+    "function": "buy_item"
+  },
+  {
+    "symbol": "_str_0041abd3",
+    "va": 4303827,
+    "function": "buy_item"
+  },
+  {
+    "symbol": "_str_0041a94a",
+    "va": 4303178,
+    "function": "buy_item"
+  },
+  {
+    "symbol": "_str_0041abe3",
+    "va": 4303843,
+    "function": "buy_item"
+  },
+  {
+    "symbol": "_str_0041ac00",
+    "va": 4303872,
+    "function": "buy_item"
+  },
+  {
+    "symbol": "_str_0041ac1a",
+    "va": 4303898,
+    "function": "buy_item"
+  },
+  {
+    "symbol": "_str_0041ac1f",
+    "va": 4303903,
+    "function": "buy_item"
+  },
+  {
+    "symbol": "_str_0041a65c",
+    "va": 4302428,
+    "function": "buy_item"
+  },
+  {
+    "symbol": "_str_0041a94a",
+    "va": 4303178,
+    "function": "report_store"
+  },
+  {
+    "symbol": "_str_0041aba0",
+    "va": 4303776,
+    "function": "report_store"
+  },
+  {
+    "symbol": "_str_0041ac32",
+    "va": 4303922,
+    "function": "report_store"
+  },
+  {
+    "symbol": "_str_0041ac47",
+    "va": 4303943,
+    "function": "report_store"
+  },
+  {
+    "symbol": "_str_0041ac61",
+    "va": 4303969,
+    "function": "report_store"
+  },
+  {
+    "symbol": "_str_0041ac69",
+    "va": 4303977,
+    "function": "unstock_item"
+  },
+  {
+    "symbol": "_str_0041ac84",
+    "va": 4304004,
+    "function": "unstock_item"
+  },
+  {
+    "symbol": "_str_0041a65c",
+    "va": 4302428,
+    "function": "unstock_item"
+  },
+  {
+    "symbol": "_str_0041ac8f",
+    "va": 4304015,
+    "function": "unstock_item"
+  },
+  {
+    "symbol": "_str_0041ac9d",
+    "va": 4304029,
+    "function": "unstock_item"
+  },
+  {
+    "symbol": "_str_0041a94a",
+    "va": 4303178,
+    "function": "set_markup_rate"
+  },
+  {
+    "symbol": "_str_0041a94a",
+    "va": 4303178,
+    "function": "set_markdown_rate"
+  },
+  {
+    "symbol": "_str_0041a94a",
+    "va": 4303178,
+    "function": "withdraw_takings"
+  },
+  {
+    "symbol": "_str_0041a94a",
+    "va": 4303178,
+    "function": "deposit_takings"
+  },
+  {
+    "symbol": "_str_0041aca0",
+    "va": 4304032,
+    "function": "bury_character"
+  },
+  {
+    "symbol": "_str_0041acc1",
+    "va": 4304065,
+    "function": "speak_to_room"
+  },
+  {
+    "symbol": "_str_0041a73b",
+    "va": 4302651,
+    "function": "speak_to_room"
+  },
+  {
+    "symbol": "_str_0041a65c",
+    "va": 4302428,
+    "function": "speak_to_room"
+  },
+  {
+    "symbol": "_str_0041acca",
+    "va": 4304074,
+    "function": "speak_to_room"
+  },
+  {
+    "symbol": "_str_0041acd7",
+    "va": 4304087,
+    "function": "resurrect_character"
+  },
+  {
+    "symbol": "_str_0041acf8",
+    "va": 4304120,
+    "function": "resurrect_character"
+  },
+  {
+    "symbol": "_str_0041ad19",
+    "va": 4304153,
+    "function": "resurrect_character"
+  },
+  {
+    "symbol": "_str_0041a94a",
+    "va": 4303178,
+    "function": "resurrect_character"
+  },
+  {
+    "symbol": "_str_0041a94a",
+    "va": 4303178,
+    "function": "convert_item"
+  },
+  {
+    "symbol": "_str_0041a65d",
+    "va": 4302429,
+    "function": "post_shop_sign"
+  },
+  {
+    "symbol": "_str_0041a6cf",
+    "va": 4302543,
+    "function": "post_shop_sign"
+  },
+  {
+    "symbol": "_str_0041a734",
+    "va": 4302644,
+    "function": "heal_spell"
+  },
+  {
+    "symbol": "_str_0041ad3a",
+    "va": 4304186,
+    "function": "heal_spell"
+  },
+  {
+    "symbol": "_str_0041ad59",
+    "va": 4304217,
+    "function": "heal_spell"
+  },
+  {
+    "symbol": "_str_0041a734",
+    "va": 4302644,
+    "function": "time_travel"
+  },
+  {
+    "symbol": "_str_0041ad70",
+    "va": 4304240,
+    "function": "steal_item_or_cash"
+  },
+  {
+    "symbol": "_str_0041ad83",
+    "va": 4304259,
+    "function": "steal_item_or_cash"
+  },
+  {
+    "symbol": "_str_0041adbd",
+    "va": 4304317,
+    "function": "steal_item_or_cash"
+  },
+  {
+    "symbol": "_str_0041a734",
+    "va": 4302644,
+    "function": "steal_item_or_cash"
+  },
+  {
+    "symbol": "_str_0041adeb",
+    "va": 4304363,
+    "function": "steal_item_or_cash"
+  },
+  {
+    "symbol": "_str_0041adee",
+    "va": 4304366,
+    "function": "steal_item_or_cash"
+  },
+  {
+    "symbol": "_str_0041ae24",
+    "va": 4304420,
+    "function": "steal_item_or_cash"
+  },
+  {
+    "symbol": "_str_0041a94a",
+    "va": 4303178,
+    "function": "steal_item_or_cash"
+  },
+  {
+    "symbol": "_str_0041ae32",
+    "va": 4304434,
+    "function": "steal_item_or_cash"
+  },
+  {
+    "symbol": "_str_0041ae5c",
+    "va": 4304476,
+    "function": "steal_item_or_cash"
+  },
+  {
+    "symbol": "_str_0041a858",
+    "va": 4302936,
+    "function": "telepath_message"
+  },
+  {
+    "symbol": "_str_0041a6cf",
+    "va": 4302543,
+    "function": "telepath_message"
+  },
+  {
+    "symbol": "_str_0041ae89",
+    "va": 4304521,
+    "function": "telepath_message"
+  },
+  {
+    "symbol": "_str_0041aeaf",
+    "va": 4304559,
+    "function": "secure_shop_ions"
+  },
+  {
+    "symbol": "_str_0041a94a",
+    "va": 4303178,
+    "function": "secure_shop_ions"
+  },
+  {
+    "symbol": "_str_0041aeaf",
+    "va": 4304559,
+    "function": "unsecure_shop_ions"
+  },
+  {
+    "symbol": "_str_0041aecf",
+    "va": 4304591,
+    "function": "unsecure_shop_ions"
+  },
+  {
+    "symbol": "_str_0041a94a",
+    "va": 4303178,
+    "function": "unsecure_shop_ions"
+  },
+  {
+    "symbol": "_str_0041af15",
+    "va": 4304661,
+    "function": "list_own_stores"
+  },
+  {
+    "symbol": "_str_0041af41",
+    "va": 4304705,
+    "function": "list_own_stores"
+  },
+  {
+    "symbol": "_str_0041af46",
+    "va": 4304710,
+    "function": "list_own_stores"
+  },
+  {
+    "symbol": "_str_0041af4d",
+    "va": 4304717,
+    "function": "list_own_stores"
+  },
+  {
+    "symbol": "_str_0041a94a",
+    "va": 4303178,
+    "function": "list_own_stores"
+  },
+  {
+    "symbol": "_str_0041af78",
+    "va": 4304760,
+    "function": "list_own_stores"
+  },
+  {
+    "symbol": "_str_0041afa3",
+    "va": 4304803,
+    "function": "list_own_stores"
+  },
+  {
+    "symbol": "_str_0041afcb",
+    "va": 4304843,
+    "function": "show_high_scores"
+  },
+  {
+    "symbol": "_str_0041a7ae",
+    "va": 4302766,
+    "function": "show_high_scores"
+  },
+  {
+    "symbol": "_str_0041b006",
+    "va": 4304902,
+    "function": "show_high_scores"
+  },
+  {
+    "symbol": "_str_00419ea6",
+    "va": 4300454,
+    "function": "show_high_scores"
+  },
+  {
+    "symbol": "_str_0041b041",
+    "va": 4304961,
+    "function": "show_high_scores"
+  },
+  {
+    "symbol": "_str_00419e95",
+    "va": 4300437,
+    "function": "show_high_scores"
+  },
+  {
+    "symbol": "_str_00419e8d",
+    "va": 4300429,
+    "function": "show_high_scores"
+  },
+  {
+    "symbol": "_str_0041b04c",
+    "va": 4304972,
+    "function": "show_high_scores"
+  },
+  {
+    "symbol": "_str_00419f08",
+    "va": 4300552,
+    "function": "show_high_scores"
+  },
+  {
+    "symbol": "_str_0041b067",
+    "va": 4304999,
+    "function": "show_help"
+  },
+  {
+    "symbol": "_str_00419e8d",
+    "va": 4300429,
+    "function": "show_help"
+  },
+  {
+    "symbol": "_str_0041b075",
+    "va": 4305013,
+    "function": "show_help"
+  },
+  {
+    "symbol": "_str_00419ea6",
+    "va": 4300454,
+    "function": "show_help"
+  },
+  {
+    "symbol": "_str_00418208",
+    "va": 4293128,
+    "function": "show_help"
+  },
+  {
+    "symbol": "_str_00419e8a",
+    "va": 4300426,
+    "function": "show_help"
+  },
+  {
+    "symbol": "_str_0041a7ae",
+    "va": 4302766,
+    "function": "show_help"
+  },
+  {
+    "symbol": "_str_00419e95",
+    "va": 4300437,
+    "function": "show_help"
+  },
+  {
+    "symbol": "_str_004183b8",
+    "va": 4293560,
+    "function": "show_help"
+  },
+  {
+    "symbol": "_str_0041b086",
+    "va": 4305030,
+    "function": "show_help"
+  },
+  {
+    "symbol": "_str_00418664",
+    "va": 4294244,
+    "function": "show_help"
+  },
+  {
+    "symbol": "_str_0041b08e",
+    "va": 4305038,
+    "function": "show_help"
+  },
+  {
+    "symbol": "_str_0041b095",
+    "va": 4305045,
+    "function": "show_help"
+  },
+  {
+    "symbol": "_str_0041b09e",
+    "va": 4305054,
+    "function": "show_help"
+  },
+  {
+    "symbol": "_str_0041ac61",
+    "va": 4303969,
+    "function": "show_help"
+  },
+  {
+    "symbol": "_str_0041b0a4",
+    "va": 4305060,
+    "function": "show_help"
+  },
+  {
+    "symbol": "_str_0041b0ba",
+    "va": 4305082,
+    "function": "show_help"
+  },
+  {
+    "symbol": "_str_0041b0d3",
+    "va": 4305107,
+    "function": "show_help"
+  },
+  {
+    "symbol": "_str_0041b0ec",
+    "va": 4305132,
+    "function": "show_help"
+  },
+  {
+    "symbol": "_str_0041b105",
+    "va": 4305157,
+    "function": "show_help"
+  },
+  {
+    "symbol": "_str_0041b11e",
+    "va": 4305182,
+    "function": "show_help"
+  },
+  {
+    "symbol": "_str_0041b137",
+    "va": 4305207,
+    "function": "show_help"
+  },
+  {
+    "symbol": "_str_0041b150",
+    "va": 4305232,
+    "function": "show_help"
+  },
+  {
+    "symbol": "_str_0041b169",
+    "va": 4305257,
+    "function": "show_help"
+  },
+  {
+    "symbol": "_str_0041802a",
+    "va": 4292650,
+    "function": "show_help"
+  },
+  {
+    "symbol": "_str_0041b1ad",
+    "va": 4305325,
+    "function": "show_help"
+  },
+  {
+    "symbol": "_str_0041b1b8",
+    "va": 4305336,
+    "function": "show_help"
+  },
+  {
+    "symbol": "_str_00419f08",
+    "va": 4300552,
+    "function": "show_help"
+  },
+  {
+    "symbol": "_str_0041b1bf",
+    "va": 4305343,
+    "function": "show_help"
+  },
+  {
+    "symbol": "_str_00419ff3",
+    "va": 4300787,
+    "function": "show_help"
+  },
+  {
+    "symbol": "_str_00418194",
+    "va": 4293012,
+    "function": "show_help"
+  },
+  {
+    "symbol": "_str_0041b1ca",
+    "va": 4305354,
+    "function": "show_help"
+  },
+  {
+    "symbol": "_str_0041b1d3",
+    "va": 4305363,
+    "function": "show_help"
+  },
+  {
+    "symbol": "_str_0041b1f3",
+    "va": 4305395,
+    "function": "show_help"
+  },
+  {
+    "symbol": "_str_0041b21d",
+    "va": 4305437,
+    "function": "toggle_blurbs"
+  },
+  {
+    "symbol": "_str_0041b232",
+    "va": 4305458,
+    "function": "toggle_blurbs"
+  },
+  {
+    "symbol": "_str_0041b235",
+    "va": 4305461,
+    "function": "toggle_blurbs"
+  },
+  {
+    "symbol": "_str_0041b239",
+    "va": 4305465,
+    "function": "toggle_deaf"
+  },
+  {
+    "symbol": "_str_0041b243",
+    "va": 4305475,
+    "function": "toggle_deaf"
+  },
+  {
+    "symbol": "_str_0041b24f",
+    "va": 4305487,
+    "function": "toggle_deaf"
+  },
+  {
+    "symbol": "_str_0041a94a",
+    "va": 4303178,
+    "function": "show_score"
+  },
+  {
+    "symbol": "_str_0041a734",
+    "va": 4302644,
+    "function": "show_score"
+  },
+  {
+    "symbol": "_str_0041b261",
+    "va": 4305505,
+    "function": "buy_credits"
+  },
+  {
+    "symbol": "_str_0041b268",
+    "va": 4305512,
+    "function": "buy_credits"
+  },
+  {
+    "symbol": "_str_0041b28d",
+    "va": 4305549,
+    "function": "buy_credits"
+  },
+  {
+    "symbol": "_str_0041a94a",
+    "va": 4303178,
+    "function": "buy_credits"
+  },
+  {
+    "symbol": "_str_0041b2b5",
+    "va": 4305589,
+    "function": "buy_credits"
+  },
+  {
+    "symbol": "_str_0041b2bd",
+    "va": 4305597,
+    "function": "buy_ions"
+  },
+  {
+    "symbol": "_str_0041b2c1",
+    "va": 4305601,
+    "function": "buy_ions"
+  },
+  {
+    "symbol": "_str_0041b2f7",
+    "va": 4305655,
+    "function": "buy_ions"
+  },
+  {
+    "symbol": "_str_0041a94a",
+    "va": 4303178,
+    "function": "buy_ions"
+  },
+  {
+    "symbol": "_str_0041b1ee",
+    "va": 4305390,
+    "function": "buy_ions"
+  },
+  {
+    "symbol": "_str_0041a94a",
+    "va": 4303178,
+    "function": "cure_poison"
+  },
+  {
+    "symbol": "_str_0041b327",
+    "va": 4305703,
+    "function": "scan_year_slots"
+  },
+  {
+    "symbol": "_str_0041a640",
+    "va": 4302400,
+    "function": "point_staff"
+  },
+  {
+    "symbol": "_str_0041a644",
+    "va": 4302404,
+    "function": "point_staff"
+  },
+  {
+    "symbol": "_str_0041a588",
+    "va": 4302216,
+    "function": "cast_spell"
+  },
+  {
+    "symbol": "_str_0041a58c",
+    "va": 4302220,
+    "function": "cast_spell"
+  },
+  {
+    "symbol": "_str_0041a590",
+    "va": 4302224,
+    "function": "cast_spell"
+  },
+  {
+    "symbol": "_str_0041a593",
+    "va": 4302227,
+    "function": "spell_enchantment"
+  },
+  {
+    "symbol": "_str_0041a597",
+    "va": 4302231,
+    "function": "spell_clone"
+  },
+  {
+    "symbol": "_str_0041a593",
+    "va": 4302227,
+    "function": "spell_clone"
+  },
+  {
+    "symbol": "_str_0041a59a",
+    "va": 4302234,
+    "function": "spell_lightning_bolt"
+  },
+  {
+    "symbol": "_str_0041a59e",
+    "va": 4302238,
+    "function": "spell_search"
+  },
+  {
+    "symbol": "_str_0041a5b6",
+    "va": 4302262,
+    "function": "spell_search"
+  },
+  {
+    "symbol": "_str_0041a5dc",
+    "va": 4302300,
+    "function": "spell_find"
+  },
+  {
+    "symbol": "_str_0041a5e3",
+    "va": 4302307,
+    "function": "spell_find"
+  },
+  {
+    "symbol": "_str_0041a5f0",
+    "va": 4302320,
+    "function": "spell_find"
+  },
+  {
+    "symbol": "_str_0041a5fa",
+    "va": 4302330,
+    "function": "spell_find"
+  },
+  {
+    "symbol": "_str_0041a604",
+    "va": 4302340,
+    "function": "spell_find"
+  },
+  {
+    "symbol": "_str_0041a60f",
+    "va": 4302351,
+    "function": "spell_find"
+  },
+  {
+    "symbol": "_str_0041a5b4",
+    "va": 4302260,
+    "function": "spell_find"
+  },
+  {
+    "symbol": "_str_0041a61a",
+    "va": 4302362,
+    "function": "spell_find"
+  },
+  {
+    "symbol": "_str_0041a588",
+    "va": 4302216,
+    "function": "read_scroll"
+  },
+  {
+    "symbol": "_str_0041a58c",
+    "va": 4302220,
+    "function": "read_scroll"
+  },
+  {
+    "symbol": "_str_0041beb0",
+    "va": 4308656,
+    "function": "hatch_monster"
+  },
+  {
+    "symbol": "_str_0041beb8",
+    "va": 4308664,
+    "function": "hatch_monster"
+  },
+  {
+    "symbol": "_str_0041bebb",
+    "va": 4308667,
+    "function": "hatch_monster"
+  },
+  {
+    "symbol": "_str_0041bebe",
+    "va": 4308670,
+    "function": "monster_clock_timer"
+  },
+  {
+    "symbol": "_str_0041beea",
+    "va": 4308714,
+    "function": "monster_get_item"
+  },
+  {
+    "symbol": "_str_0041beee",
+    "va": 4308718,
+    "function": "monster_drop_item"
+  },
+  {
+    "symbol": "_str_0041bef3",
+    "va": 4308723,
+    "function": "monster_wander_pick_target"
+  },
+  {
+    "symbol": "_str_0041bef7",
+    "va": 4308727,
+    "function": "monster_wander_pick_target"
+  },
+  {
+    "symbol": "_str_0041befc",
+    "va": 4308732,
+    "function": "monster_wander_pick_target"
+  },
+  {
+    "symbol": "_str_0041bf01",
+    "va": 4308737,
+    "function": "monster_wander_pick_target"
+  },
+  {
+    "symbol": "_str_0041bf06",
+    "va": 4308742,
+    "function": "monster_walk_to_user"
+  },
+  {
+    "symbol": "_str_0041bf17",
+    "va": 4308759,
+    "function": "monster_walk_to_user"
+  },
+  {
+    "symbol": "_str_0041bf30",
+    "va": 4308784,
+    "function": "monster_flee_from_user"
+  },
+  {
+    "symbol": "_str_0041bf55",
+    "va": 4308821,
+    "function": "monster_attack_or_wield"
+  },
+  {
+    "symbol": "_str_0041bf65",
+    "va": 4308837,
+    "function": "monster_attack_or_wield"
+  },
+  {
+    "symbol": "_str_0041bf74",
+    "va": 4308852,
+    "function": "monster_attack_or_wield"
+  },
+  {
+    "symbol": "_str_0041bf7a",
+    "va": 4308858,
+    "function": "monster_take_off_armour"
+  },
+  {
+    "symbol": "_str_0041bf81",
+    "va": 4308865,
+    "function": "monster_wear_armour"
+  },
+  {
+    "symbol": "_str_0041bf86",
+    "va": 4308870,
+    "function": "monster_convert_item"
+  },
+  {
+    "symbol": "_str_0041bf8e",
+    "va": 4308878,
+    "function": "monster_convert_item"
+  },
+  {
+    "symbol": "_str_0041bf94",
+    "va": 4308884,
+    "function": "monster_cast_spell"
+  },
+  {
+    "symbol": "_str_0041bf99",
+    "va": 4308889,
+    "function": "monster_freed_confused"
+  },
+  {
+    "symbol": "_str_0041bfbe",
+    "va": 4308926,
+    "function": "monster_freed_confused"
+  },
+  {
+    "symbol": "_str_0041bfc2",
+    "va": 4308930,
+    "function": "monster_freed_confused"
+  },
+  {
+    "symbol": "_str_0041bfc6",
+    "va": 4308934,
+    "function": "monster_show_mood"
+  },
+  {
+    "symbol": "_str_0041bfe2",
+    "va": 4308962,
+    "function": "monster_show_mood"
+  },
+  {
+    "symbol": "_str_0041bff3",
+    "va": 4308979,
+    "function": "monster_show_mood"
+  },
+  {
+    "symbol": "_str_0041bffd",
+    "va": 4308989,
+    "function": "monster_show_mood"
+  },
+  {
+    "symbol": "_str_0041c00d",
+    "va": 4309005,
+    "function": "monster_show_mood"
+  },
+  {
+    "symbol": "_str_0041c023",
+    "va": 4309027,
+    "function": "monster_show_mood"
+  },
+  {
+    "symbol": "_str_0041c03e",
+    "va": 4309054,
+    "function": "monster_show_mood"
+  },
+  {
+    "symbol": "_str_0041c057",
+    "va": 4309079,
+    "function": "monster_show_mood"
+  },
+  {
+    "symbol": "_str_0041c06d",
+    "va": 4309101,
+    "function": "monster_show_mood"
+  },
+  {
+    "symbol": "_str_0041c081",
+    "va": 4309121,
+    "function": "monster_show_mood"
+  },
+  {
+    "symbol": "_str_0041c091",
+    "va": 4309137,
+    "function": "monster_show_mood"
+  },
+  {
+    "symbol": "_str_0041c09f",
+    "va": 4309151,
+    "function": "monster_show_mood"
+  },
+  {
+    "symbol": "_str_0041c0ad",
+    "va": 4309165,
+    "function": "monster_show_mood"
+  },
+  {
+    "symbol": "_str_0041c0b5",
+    "va": 4309173,
+    "function": "monster_show_mood"
+  },
+  {
+    "symbol": "_str_0041c0c8",
+    "va": 4309192,
+    "function": "monster_show_mood"
+  },
+  {
+    "symbol": "_str_0041c0d5",
+    "va": 4309205,
+    "function": "monster_show_mood"
+  },
+  {
+    "symbol": "_str_0041c0f6",
+    "va": 4309238,
+    "function": "monster_show_mood"
+  },
+  {
+    "symbol": "_str_0041c10d",
+    "va": 4309261,
+    "function": "monster_show_mood"
+  },
+  {
+    "symbol": "_str_0041c117",
+    "va": 4309271,
+    "function": "monster_show_mood"
+  },
+  {
+    "symbol": "_str_0041c12e",
+    "va": 4309294,
+    "function": "monster_show_mood"
+  },
+  {
+    "symbol": "_str_0041c146",
+    "va": 4309318,
+    "function": "monster_show_mood"
+  },
+  {
+    "symbol": "_str_0041c150",
+    "va": 4309328,
+    "function": "monster_show_mood"
+  },
+  {
+    "symbol": "_str_0041c15a",
+    "va": 4309338,
+    "function": "monster_point_staff"
+  },
+  {
+    "symbol": "_str_0041c17a",
+    "va": 4309370,
+    "function": "monster_point_staff"
+  },
+  {
+    "symbol": "_str_0041c17f",
+    "va": 4309375,
+    "function": "monster_point_staff"
+  },
+  {
+    "symbol": "_str_0041c184",
+    "va": 4309380,
+    "function": "monster_point_staff"
+  },
+  {
+    "symbol": "_str_0041c189",
+    "va": 4309385,
+    "function": "monster_point_staff"
+  },
+  {
+    "symbol": "_str_0041c18f",
+    "va": 4309391,
+    "function": "monster_point_staff"
+  },
+  {
+    "symbol": "_str_0041c195",
+    "va": 4309397,
+    "function": "monster_point_staff"
+  },
+  {
+    "symbol": "_str_0041bebe",
+    "va": 4308670,
+    "function": "monster_listed_turn"
+  },
+  {
+    "symbol": "_str_0041c19b",
+    "va": 4309403,
+    "function": "monster_escape_master"
+  },
+  {
+    "symbol": "_str_0041c1b3",
+    "va": 4309427,
+    "function": "monster_portal_defender"
+  },
+  {
+    "symbol": "_str_0041bcdc",
+    "va": 4308188,
+    "function": "send_rip_line"
+  },
+  {
+    "symbol": "_str_0041bcfe",
+    "va": 4308222,
+    "function": "send_rip_line"
+  },
+  {
+    "symbol": "_str_0041bd02",
+    "va": 4308226,
+    "function": "init_rip"
+  },
+  {
+    "symbol": "_str_0041bd27",
+    "va": 4308263,
+    "function": "init_rip"
+  },
+  {
+    "symbol": "_str_0041bd47",
+    "va": 4308295,
+    "function": "send_rip_reset_windows"
+  },
+  {
+    "symbol": "_str_0041bd4b",
+    "va": 4308299,
+    "function": "send_rip_text_window"
+  },
+  {
+    "symbol": "_str_0041bd5a",
+    "va": 4308314,
+    "function": "send_rip_text_window"
+  },
+  {
+    "symbol": "_str_0041bd5d",
+    "va": 4308317,
+    "function": "send_rip_viewport"
+  },
+  {
+    "symbol": "_str_0041bd69",
+    "va": 4308329,
+    "function": "send_rip_kill_fields"
+  },
+  {
+    "symbol": "_str_0041bd6e",
+    "va": 4308334,
+    "function": "send_rip_button"
+  },
+  {
+    "symbol": "_str_0041bd87",
+    "va": 4308359,
+    "function": "send_rip_button_style"
+  },
+  {
+    "symbol": "_str_0041bdba",
+    "va": 4308410,
+    "function": "send_rip_button_style"
+  },
+  {
+    "symbol": "_str_0041bde3",
+    "va": 4308451,
+    "function": "send_rip_button_style"
+  },
+  {
+    "symbol": "_str_0041be0c",
+    "va": 4308492,
+    "function": "send_rip_rectangle"
+  },
+  {
+    "symbol": "_str_0041be18",
+    "va": 4308504,
+    "function": "send_rip_bar"
+  },
+  {
+    "symbol": "_str_0041be24",
+    "va": 4308516,
+    "function": "send_rip_move"
+  },
+  {
+    "symbol": "_str_0041be2c",
+    "va": 4308524,
+    "function": "send_rip_text"
+  },
+  {
+    "symbol": "_str_0041be32",
+    "va": 4308530,
+    "function": "send_rip_font_style"
+  },
+  {
+    "symbol": "_str_0041be3e",
+    "va": 4308542,
+    "function": "send_rip_color"
+  },
+  {
+    "symbol": "_str_0041be44",
+    "va": 4308548,
+    "function": "add_menu_button"
+  },
+  {
+    "symbol": "_str_0041be49",
+    "va": 4308553,
+    "function": "clear_menu_buttons"
+  },
+  {
+    "symbol": "_str_0041bc88",
+    "va": 4308104,
+    "function": "blank_menu_buttons"
+  },
+  {
+    "symbol": "_str_0041be4f",
+    "va": 4308559,
+    "function": "send_rip_query"
+  },
+  {
+    "symbol": "_str_0041ba78",
+    "va": 4307576,
+    "function": "sys_command"
+  },
+  {
+    "symbol": "_str_0041baa0",
+    "va": 4307616,
+    "function": "list_sysop_commands"
+  },
+  {
+    "symbol": "_str_0041bad9",
+    "va": 4307673,
+    "function": "list_sysop_commands"
+  },
+  {
+    "symbol": "_str_0041badb",
+    "va": 4307675,
+    "function": "list_sysop_commands"
+  },
+  {
+    "symbol": "_str_0041bae2",
+    "va": 4307682,
+    "function": "list_sysop_commands"
+  },
+  {
+    "symbol": "_str_0041baea",
+    "va": 4307690,
+    "function": "sys_sale"
+  },
+  {
+    "symbol": "_str_0041bb09",
+    "va": 4307721,
+    "function": "sys_report"
+  },
+  {
+    "symbol": "_str_0041bb19",
+    "va": 4307737,
+    "function": "sys_report"
+  },
+  {
+    "symbol": "_str_0041bb1d",
+    "va": 4307741,
+    "function": "sys_kill"
+  },
+  {
+    "symbol": "_str_0041bb30",
+    "va": 4307760,
+    "function": "sys_spell"
+  },
+  {
+    "symbol": "_str_0041bb4e",
+    "va": 4307790,
+    "function": "sys_spell"
+  },
+  {
+    "symbol": "_str_0041bb5c",
+    "va": 4307804,
+    "function": "sys_trade"
+  },
+  {
+    "symbol": "_str_0041bb69",
+    "va": 4307817,
+    "function": "sys_trade"
+  },
+  {
+    "symbol": "_str_0041bb89",
+    "va": 4307849,
+    "function": "sys_trade"
+  },
+  {
+    "symbol": "_str_0041bb9d",
+    "va": 4307869,
+    "function": "sys_maint"
+  },
+  {
+    "symbol": "_str_0041bbbb",
+    "va": 4307899,
+    "function": "sys_maint"
+  },
+  {
+    "symbol": "_str_0041bbdb",
+    "va": 4307931,
+    "function": "sys_item"
+  },
+  {
+    "symbol": "_str_0041bbde",
+    "va": 4307934,
+    "function": "sys_walk"
+  },
+  {
+    "symbol": "_str_0041bbf9",
+    "va": 4307961,
+    "function": "sys_walk"
+  },
+  {
+    "symbol": "_str_0041bbfc",
+    "va": 4307964,
+    "function": "sys_walk"
+  },
+  {
+    "symbol": "_str_0041bc00",
+    "va": 4307968,
+    "function": "sys_edit"
+  },
+  {
+    "symbol": "_str_0041bc02",
+    "va": 4307970,
+    "function": "sys_edit"
+  },
+  {
+    "symbol": "_str_0041bc06",
+    "va": 4307974,
+    "function": "sys_edit"
+  },
+  {
+    "symbol": "_str_0041bc0a",
+    "va": 4307978,
+    "function": "sys_edit"
+  },
+  {
+    "symbol": "_str_0041bc0e",
+    "va": 4307982,
+    "function": "sys_edit"
+  },
+  {
+    "symbol": "_str_0041bc12",
+    "va": 4307986,
+    "function": "sys_edit"
+  },
+  {
+    "symbol": "_str_0041bc16",
+    "va": 4307990,
+    "function": "sys_edit"
+  },
+  {
+    "symbol": "_str_0041bc1a",
+    "va": 4307994,
+    "function": "sys_edit"
+  },
+  {
+    "symbol": "_str_0041bc1e",
+    "va": 4307998,
+    "function": "sys_edit"
+  },
+  {
+    "symbol": "_str_0041bc22",
+    "va": 4308002,
+    "function": "sys_edit"
+  },
+  {
+    "symbol": "_str_0041bc26",
+    "va": 4308006,
+    "function": "sys_edit"
+  },
+  {
+    "symbol": "_str_0041bc2a",
+    "va": 4308010,
+    "function": "sys_edit"
+  },
+  {
+    "symbol": "_str_0041bc2e",
+    "va": 4308014,
+    "function": "sys_edit"
+  },
+  {
+    "symbol": "_str_0041bc00",
+    "va": 4307968,
+    "function": "sys_desc"
+  },
+  {
+    "symbol": "_str_0041bbbb",
+    "va": 4307899,
+    "function": "sys_renew"
+  },
+  {
+    "symbol": "_str_0041bc32",
+    "va": 4308018,
+    "function": "sys_gate"
+  },
+  {
+    "symbol": "_str_0041bc57",
+    "va": 4308055,
+    "function": "sys_boost"
+  },
+  {
+    "symbol": "_str_0041bb19",
+    "va": 4307737,
+    "function": "sys_boost"
+  },
+  {
+    "symbol": "_str_0041bc6d",
+    "va": 4308077,
+    "function": "sys_boost"
+  },
+  {
+    "symbol": "_str_00419dec",
+    "va": 4300268,
+    "function": "room_key_text"
+  },
+  {
+    "symbol": "_str_00419ded",
+    "va": 4300269,
+    "function": "ing_form_of_word"
+  },
+  {
+    "symbol": "_str_00419df3",
+    "va": 4300275,
+    "function": "ing_form_of_word"
+  },
+  {
+    "symbol": "_str_00419dfe",
+    "va": 4300286,
+    "function": "ing_form_of_word"
+  },
+  {
+    "symbol": "_str_00419e17",
+    "va": 4300311,
+    "function": "list_account_players"
+  },
+  {
+    "symbol": "_str_00419e19",
+    "va": 4300313,
+    "function": "list_account_players"
+  },
+  {
+    "symbol": "_str_00419e45",
+    "va": 4300357,
+    "function": "list_account_players"
+  },
+  {
+    "symbol": "_str_00419e5c",
+    "va": 4300380,
+    "function": "list_account_players"
+  },
+  {
+    "symbol": "_str_00419eae",
+    "va": 4300462,
+    "function": "reply_what"
+  },
+  {
+    "symbol": "_str_00419eb5",
+    "va": 4300469,
+    "function": "init_user_map_grid"
+  },
+  {
+    "symbol": "_str_00419dea",
+    "va": 4300266,
+    "function": "hit_with_weapon"
+  },
+  {
+    "symbol": "_str_00419ec0",
+    "va": 4300480,
+    "function": "hit_with_weapon"
+  },
+  {
+    "symbol": "_str_00419dea",
+    "va": 4300266,
+    "function": "special_attack_hit"
+  },
+  {
+    "symbol": "_str_00419ec7",
+    "va": 4300487,
+    "function": "special_attack_hit"
+  },
+  {
+    "symbol": "_str_00419ed7",
+    "va": 4300503,
+    "function": "process_death"
+  },
+  {
+    "symbol": "_str_00419ee6",
+    "va": 4300518,
+    "function": "process_death"
+  },
+  {
+    "symbol": "_str_00419eea",
+    "va": 4300522,
+    "function": "process_death"
+  },
+  {
+    "symbol": "_str_00419eee",
+    "va": 4300526,
+    "function": "process_death"
+  },
+  {
+    "symbol": "_str_00419ef5",
+    "va": 4300533,
+    "function": "process_death"
+  },
+  {
+    "symbol": "_str_00419efc",
+    "va": 4300540,
+    "function": "process_death"
+  },
+  {
+    "symbol": "_str_00419f02",
+    "va": 4300546,
+    "function": "process_death"
+  },
+  {
+    "symbol": "_str_00419f08",
+    "va": 4300552,
+    "function": "process_death"
+  },
+  {
+    "symbol": "_str_00419f0c",
+    "va": 4300556,
+    "function": "flush_starred_output"
+  },
+  {
+    "symbol": "_str_00419e95",
+    "va": 4300437,
+    "function": "flush_starred_output"
+  },
+  {
+    "symbol": "_str_00419f0e",
+    "va": 4300558,
+    "function": "broadcast_to_room"
+  },
+  {
+    "symbol": "_str_00419f13",
+    "va": 4300563,
+    "function": "announce_noise"
+  },
+  {
+    "symbol": "_str_00419f1a",
+    "va": 4300570,
+    "function": "announce_noise"
+  },
+  {
+    "symbol": "_str_00419f20",
+    "va": 4300576,
+    "function": "announce_noise"
+  },
+  {
+    "symbol": "_str_00419c3c",
+    "va": 4299836,
+    "function": "announce_noise"
+  },
+  {
+    "symbol": "_str_00419ef3",
+    "va": 4300531,
+    "function": "announce_noise"
+  },
+  {
+    "symbol": "_str_00419f26",
+    "va": 4300582,
+    "function": "announce_noise"
+  },
+  {
+    "symbol": "_str_00419f2b",
+    "va": 4300587,
+    "function": "announce_noise"
+  },
+  {
+    "symbol": "_str_00419f30",
+    "va": 4300592,
+    "function": "announce_noise"
+  },
+  {
+    "symbol": "_str_00419f35",
+    "va": 4300597,
+    "function": "announce_noise"
+  },
+  {
+    "symbol": "_str_00419f3a",
+    "va": 4300602,
+    "function": "announce_noise"
+  },
+  {
+    "symbol": "_str_00419f40",
+    "va": 4300608,
+    "function": "user_status_timer"
+  },
+  {
+    "symbol": "_str_00419f5f",
+    "va": 4300639,
+    "function": "show_memorized_spell"
+  },
+  {
+    "symbol": "_str_00419f73",
+    "va": 4300659,
+    "function": "show_memorized_spell"
+  },
+  {
+    "symbol": "_str_00419f78",
+    "va": 4300664,
+    "function": "show_memorized_spell"
+  },
+  {
+    "symbol": "_str_00419f80",
+    "va": 4300672,
+    "function": "show_memorized_spell"
+  },
+  {
+    "symbol": "_str_00419f87",
+    "va": 4300679,
+    "function": "show_memorized_spell"
+  },
+  {
+    "symbol": "_str_00419e17",
+    "va": 4300311,
+    "function": "show_memorized_spell"
+  },
+  {
+    "symbol": "_str_00419f97",
+    "va": 4300695,
+    "function": "drop_items_on_death"
+  },
+  {
+    "symbol": "_str_00419e0a",
+    "va": 4300298,
+    "function": "tell_player_or_store"
+  },
+  {
+    "symbol": "_str_00419fbc",
+    "va": 4300732,
+    "function": "tell_player_or_store"
+  },
+  {
+    "symbol": "_str_00419fc1",
+    "va": 4300737,
+    "function": "tell_player_or_store"
+  },
+  {
+    "symbol": "_str_00419ff3",
+    "va": 4300787,
+    "function": "tell_player_or_store"
+  },
+  {
+    "symbol": "_str_00419fbc",
+    "va": 4300732,
+    "function": "deliver_stored_notes"
+  },
+  {
+    "symbol": "_str_00419ff3",
+    "va": 4300787,
+    "function": "deliver_stored_notes"
+  },
+  {
+    "symbol": "_str_00419ff7",
+    "va": 4300791,
+    "function": "open_exits_to_new_place"
+  },
+  {
+    "symbol": "_str_0041a012",
+    "va": 4300818,
+    "function": "open_exits_to_new_place"
+  },
+  {
+    "symbol": "_str_0041a034",
+    "va": 4300852,
+    "function": "open_exits_to_new_place"
+  },
+  {
+    "symbol": "_str_0041a055",
+    "va": 4300885,
+    "function": "open_exits_to_new_place"
+  },
+  {
+    "symbol": "_str_0041a075",
+    "va": 4300917,
+    "function": "open_exits_to_new_place"
+  },
+  {
+    "symbol": "_str_0041a09f",
+    "va": 4300959,
+    "function": "open_exits_to_new_place"
+  },
+  {
+    "symbol": "_str_0041a0b7",
+    "va": 4300983,
+    "function": "open_exits_to_new_place"
+  },
+  {
+    "symbol": "_str_0041a0d6",
+    "va": 4301014,
+    "function": "open_exits_to_new_place"
+  },
+  {
+    "symbol": "_str_0041a0fa",
+    "va": 4301050,
+    "function": "open_exits_to_new_place"
+  },
+  {
+    "symbol": "_str_0041a11e",
+    "va": 4301086,
+    "function": "open_exits_to_new_place"
+  },
+  {
+    "symbol": "_str_0041a13a",
+    "va": 4301114,
+    "function": "open_exits_to_new_place"
+  },
+  {
+    "symbol": "_str_0041a158",
+    "va": 4301144,
+    "function": "open_exits_to_new_place"
+  },
+  {
+    "symbol": "_str_0041a17b",
+    "va": 4301179,
+    "function": "open_exits_to_new_place"
+  },
+  {
+    "symbol": "_str_0041a199",
+    "va": 4301209,
+    "function": "open_exits_to_new_place"
+  },
+  {
+    "symbol": "_str_0041a1c5",
+    "va": 4301253,
+    "function": "open_exits_to_new_place"
+  },
+  {
+    "symbol": "_str_00419c64",
+    "va": 4299876,
+    "function": "open_exits_to_new_place"
+  },
+  {
+    "symbol": "_str_0041a1ec",
+    "va": 4301292,
+    "function": "open_exits_to_new_place"
+  },
+  {
+    "symbol": "_str_00419e0a",
+    "va": 4300298,
+    "function": "open_exits_to_new_place"
+  },
+  {
+    "symbol": "_str_0041a200",
+    "va": 4301312,
+    "function": "open_exits_to_new_place"
+  },
+  {
+    "symbol": "_str_0041a21e",
+    "va": 4301342,
+    "function": "save_player_record"
+  },
+  {
+    "symbol": "_str_0041a22b",
+    "va": 4301355,
+    "function": "save_player_record"
+  },
+  {
+    "symbol": "_str_0041a245",
+    "va": 4301381,
+    "function": "put_room_up_for_sale"
+  },
+  {
+    "symbol": "_str_00419f15",
+    "va": 4300565,
+    "function": "put_room_up_for_sale"
+  },
+  {
+    "symbol": "_str_0041a24e",
+    "va": 4301390,
+    "function": "put_room_up_for_sale"
+  },
+  {
+    "symbol": "_str_00419f13",
+    "va": 4300563,
+    "function": "put_room_up_for_sale"
+  },
+  {
+    "symbol": "_str_0041a26b",
+    "va": 4301419,
+    "function": "punish_battle_exit"
+  },
+  {
+    "symbol": "_str_0041a2bc",
+    "va": 4301500,
+    "function": "send_telepathic_blurb"
+  },
+  {
+    "symbol": "_str_0041a2d6",
+    "va": 4301526,
+    "function": "find_year_record"
+  },
+  {
+    "symbol": "_str_0041a302",
+    "va": 4301570,
+    "function": "respawn_monster_as_egg"
+  },
+  {
+    "symbol": "_str_00419dea",
+    "va": 4300266,
+    "function": "start_sum_challenge"
+  },
+  {
+    "symbol": "_str_0041a308",
+    "va": 4301576,
+    "function": "start_sum_challenge"
+  },
+  {
+    "symbol": "_str_0041a30f",
+    "va": 4301583,
+    "function": "check_sum_answer"
+  },
+  {
+    "symbol": "_str_0041a312",
+    "va": 4301586,
+    "function": "check_sum_answer"
+  },
+  {
+    "symbol": "_str_0041a31d",
+    "va": 4301597,
+    "function": "check_sum_answer"
+  },
+  {
+    "symbol": "_str_0041a344",
+    "va": 4301636,
+    "function": "show_sum_question"
+  },
+  {
+    "symbol": "_str_0041a34e",
+    "va": 4301646,
+    "function": "show_sum_question"
+  },
+  {
+    "symbol": "_str_0041a358",
+    "va": 4301656,
+    "function": "show_sum_question"
+  },
+  {
+    "symbol": "_str_0041a362",
+    "va": 4301666,
+    "function": "show_sum_question"
+  },
+  {
+    "symbol": "_str_0041a36c",
+    "va": 4301676,
+    "function": "show_sum_question"
+  },
+  {
+    "symbol": "_str_0041a376",
+    "va": 4301686,
+    "function": "show_sum_question"
+  },
+  {
+    "symbol": "_str_0041a380",
+    "va": 4301696,
+    "function": "show_sum_question"
+  },
+  {
+    "symbol": "_str_0041a38a",
+    "va": 4301706,
+    "function": "show_sum_question"
+  },
+  {
+    "symbol": "_str_0041a394",
+    "va": 4301716,
+    "function": "show_sum_question"
+  },
+  {
+    "symbol": "_str_0041a39e",
+    "va": 4301726,
+    "function": "show_sum_question"
+  },
+  {
+    "symbol": "_str_0041a3a8",
+    "va": 4301736,
+    "function": "show_sum_question"
+  },
+  {
+    "symbol": "_str_0041a3b2",
+    "va": 4301746,
+    "function": "show_sum_question"
+  },
+  {
+    "symbol": "_str_0041a3bc",
+    "va": 4301756,
+    "function": "show_sum_question"
+  },
+  {
+    "symbol": "_str_0041a3c6",
+    "va": 4301766,
+    "function": "show_sum_question"
+  },
+  {
+    "symbol": "_str_0041a3d1",
+    "va": 4301777,
+    "function": "show_sum_question"
+  },
+  {
+    "symbol": "_str_0041a3dc",
+    "va": 4301788,
+    "function": "show_sum_question"
+  },
+  {
+    "symbol": "_str_0041a3e7",
+    "va": 4301799,
+    "function": "show_sum_question"
+  },
+  {
+    "symbol": "_str_0041a3f2",
+    "va": 4301810,
+    "function": "show_sum_question"
+  },
+  {
+    "symbol": "_str_0041a3fd",
+    "va": 4301821,
+    "function": "show_sum_question"
+  },
+  {
+    "symbol": "_str_0041a408",
+    "va": 4301832,
+    "function": "show_sum_question"
+  },
+  {
+    "symbol": "_str_0041a413",
+    "va": 4301843,
+    "function": "show_sum_question"
+  },
+  {
+    "symbol": "_str_0041a41e",
+    "va": 4301854,
+    "function": "show_sum_question"
+  },
+  {
+    "symbol": "_str_0041a429",
+    "va": 4301865,
+    "function": "show_sum_question"
+  },
+  {
+    "symbol": "_str_0041a434",
+    "va": 4301876,
+    "function": "show_sum_question"
+  },
+  {
+    "symbol": "_str_0041a43f",
+    "va": 4301887,
+    "function": "show_sum_question"
+  },
+  {
+    "symbol": "_str_0041a44a",
+    "va": 4301898,
+    "function": "show_sum_question"
+  },
+  {
+    "symbol": "_str_0041a455",
+    "va": 4301909,
+    "function": "show_sum_question"
+  },
+  {
+    "symbol": "_str_0041a460",
+    "va": 4301920,
+    "function": "show_sum_question"
+  },
+  {
+    "symbol": "_str_0041a46b",
+    "va": 4301931,
+    "function": "show_sum_question"
+  },
+  {
+    "symbol": "_str_0041a478",
+    "va": 4301944,
+    "function": "show_sum_question"
+  },
+  {
+    "symbol": "_str_0041a485",
+    "va": 4301957,
+    "function": "show_sum_question"
+  },
+  {
+    "symbol": "_str_0041a491",
+    "va": 4301969,
+    "function": "show_sum_question"
+  },
+  {
+    "symbol": "_str_00419f17",
+    "va": 4300567,
+    "function": "show_sum_question"
+  },
+  {
+    "symbol": "_str_0041a49d",
+    "va": 4301981,
+    "function": "show_sum_question"
+  },
+  {
+    "symbol": "_str_00419e8a",
+    "va": 4300426,
+    "function": "show_sum_question"
+  },
+  {
+    "symbol": "_str_0041a4a2",
+    "va": 4301986,
+    "function": "show_sum_question"
+  },
+  {
+    "symbol": "_str_0041a4a8",
+    "va": 4301992,
+    "function": "show_sum_question"
+  },
+  {
+    "symbol": "_str_0041a4ef",
+    "va": 4302063,
+    "function": "show_sum_question"
+  },
+  {
+    "symbol": "_str_0041a52b",
+    "va": 4302123,
+    "function": "show_sum_question"
+  },
+  {
+    "symbol": "_str_0041a56a",
+    "va": 4302186,
+    "function": "show_sum_question"
+  },
+  {
+    "symbol": "_str_0041b440",
+    "va": 4305984,
+    "function": "init__mutants"
+  },
+  {
+    "symbol": "_str_0041b44b",
+    "va": 4305995,
+    "function": "init__mutants"
+  },
+  {
+    "symbol": "_str_0041b457",
+    "va": 4306007,
+    "function": "init__mutants"
+  },
+  {
+    "symbol": "_str_0041b463",
+    "va": 4306019,
+    "function": "init__mutants"
+  },
+  {
+    "symbol": "_str_0041b46f",
+    "va": 4306031,
+    "function": "init__mutants"
+  },
+  {
+    "symbol": "_str_0041b47c",
+    "va": 4306044,
+    "function": "init__mutants"
+  },
+  {
+    "symbol": "_str_0041b489",
+    "va": 4306057,
+    "function": "init__mutants"
+  },
+  {
+    "symbol": "_str_0041b496",
+    "va": 4306070,
+    "function": "init__mutants"
+  },
+  {
+    "symbol": "_str_0041b4a2",
+    "va": 4306082,
+    "function": "init__mutants"
+  },
+  {
+    "symbol": "_str_0041b4ae",
+    "va": 4306094,
+    "function": "init__mutants"
+  },
+  {
+    "symbol": "_str_0041b4c2",
+    "va": 4306114,
+    "function": "init__mutants"
+  },
+  {
+    "symbol": "_str_0041b4e3",
+    "va": 4306147,
+    "function": "init__mutants"
+  },
+  {
+    "symbol": "_str_0041b4f4",
+    "va": 4306164,
+    "function": "init__mutants"
+  },
+  {
+    "symbol": "_str_0041b51d",
+    "va": 4306205,
+    "function": "init__mutants"
+  },
+  {
+    "symbol": "_str_0041b520",
+    "va": 4306208,
+    "function": "init__mutants"
+  },
+  {
+    "symbol": "_str_0041b540",
+    "va": 4306240,
+    "function": "init__mutants"
+  },
+  {
+    "symbol": "_str_0041b55e",
+    "va": 4306270,
+    "function": "mutants_logon"
+  },
+  {
+    "symbol": "_str_0041b566",
+    "va": 4306278,
+    "function": "mutants_midnight_cleanup"
+  },
+  {
+    "symbol": "_str_0041b576",
+    "va": 4306294,
+    "function": "mutants_midnight_cleanup"
+  },
+  {
+    "symbol": "_str_0041b584",
+    "va": 4306308,
+    "function": "mutants_midnight_cleanup"
+  },
+  {
+    "symbol": "_str_0041b58d",
+    "va": 4306317,
+    "function": "mutants_midnight_cleanup"
+  },
+  {
+    "symbol": "_str_0041b5a1",
+    "va": 4306337,
+    "function": "mutants_midnight_cleanup"
+  },
+  {
+    "symbol": "_str_0041b5d8",
+    "va": 4306392,
+    "function": "mutants_midnight_cleanup"
+  },
+  {
+    "symbol": "_str_0041b603",
+    "va": 4306435,
+    "function": "mutants_midnight_cleanup"
+  },
+  {
+    "symbol": "_str_0041b44a",
+    "va": 4305994,
+    "function": "mutants_input"
+  },
+  {
+    "symbol": "_str_0041b51b",
+    "va": 4306203,
+    "function": "mutants_input"
+  },
+  {
+    "symbol": "_str_0041b619",
+    "va": 4306457,
+    "function": "mutants_input"
+  },
+  {
+    "symbol": "_str_0041b61e",
+    "va": 4306462,
+    "function": "mutants_input"
+  },
+  {
+    "symbol": "_str_0041b645",
+    "va": 4306501,
+    "function": "main_menu_choice"
+  },
+  {
+    "symbol": "_str_0041b663",
+    "va": 4306531,
+    "function": "main_menu_choice"
+  },
+  {
+    "symbol": "_str_0041b697",
+    "va": 4306583,
+    "function": "main_menu_choice"
+  },
+  {
+    "symbol": "_str_0041b6c5",
+    "va": 4306629,
+    "function": "run_game_command"
+  },
+  {
+    "symbol": "_str_0041b6ca",
+    "va": 4306634,
+    "function": "run_game_command"
+  },
+  {
+    "symbol": "_str_0041b6e3",
+    "va": 4306659,
+    "function": "run_game_command"
+  },
+  {
+    "symbol": "_str_0041b718",
+    "va": 4306712,
+    "function": "run_game_command"
+  },
+  {
+    "symbol": "_str_0041b74e",
+    "va": 4306766,
+    "function": "run_game_command"
+  },
+  {
+    "symbol": "_str_0041b785",
+    "va": 4306821,
+    "function": "run_game_command"
+  },
+  {
+    "symbol": "_str_0041b7ad",
+    "va": 4306861,
+    "function": "run_game_command"
+  },
+  {
+    "symbol": "_str_0041b7b0",
+    "va": 4306864,
+    "function": "run_game_command"
+  },
+  {
+    "symbol": "_str_00418208",
+    "va": 4293128,
+    "function": "draw_rip_main_menu"
+  },
+  {
+    "symbol": "_str_0041802a",
+    "va": 4292650,
+    "function": "draw_rip_main_menu"
+  },
+  {
+    "symbol": "_str_0041b7b8",
+    "va": 4306872,
+    "function": "draw_rip_main_menu"
+  },
+  {
+    "symbol": "_str_0041b7c8",
+    "va": 4306888,
+    "function": "draw_rip_main_menu"
+  },
+  {
+    "symbol": "_str_0041b7e3",
+    "va": 4306915,
+    "function": "draw_rip_main_menu"
+  },
+  {
+    "symbol": "_str_0041b7f1",
+    "va": 4306929,
+    "function": "draw_rip_main_menu"
+  },
+  {
+    "symbol": "_str_0041b7f5",
+    "va": 4306933,
+    "function": "draw_rip_main_menu"
+  },
+  {
+    "symbol": "_str_0041b801",
+    "va": 4306945,
+    "function": "draw_rip_main_menu"
+  },
+  {
+    "symbol": "_str_0041b805",
+    "va": 4306949,
+    "function": "draw_rip_main_menu"
+  },
+  {
+    "symbol": "_str_0041b811",
+    "va": 4306961,
+    "function": "draw_rip_main_menu"
+  },
+  {
+    "symbol": "_str_0041b815",
+    "va": 4306965,
+    "function": "draw_rip_main_menu"
+  },
+  {
+    "symbol": "_str_0041b820",
+    "va": 4306976,
+    "function": "draw_rip_main_menu"
+  },
+  {
+    "symbol": "_str_0041b824",
+    "va": 4306980,
+    "function": "draw_rip_main_menu"
+  },
+  {
+    "symbol": "_str_0041b82f",
+    "va": 4306991,
+    "function": "draw_rip_main_menu"
+  },
+  {
+    "symbol": "_str_0041b833",
+    "va": 4306995,
+    "function": "draw_rip_main_menu"
+  },
+  {
+    "symbol": "_str_0041b838",
+    "va": 4307000,
+    "function": "draw_rip_main_menu"
+  },
+  {
+    "symbol": "_str_00418208",
+    "va": 4293128,
+    "function": "resetrip_command"
+  },
+  {
+    "symbol": "_str_0041802a",
+    "va": 4292650,
+    "function": "resetrip_command"
+  },
+  {
+    "symbol": "_str_0041b83c",
+    "va": 4307004,
+    "function": "resetrip_command"
+  },
+  {
+    "symbol": "_str_0041b846",
+    "va": 4307014,
+    "function": "resetrip_command"
+  },
+  {
+    "symbol": "_str_0041b84c",
+    "va": 4307020,
+    "function": "resetrip_command"
+  },
+  {
+    "symbol": "_str_0041b852",
+    "va": 4307026,
+    "function": "resetrip_command"
+  },
+  {
+    "symbol": "_str_0041b858",
+    "va": 4307032,
+    "function": "resetrip_command"
+  },
+  {
+    "symbol": "_str_0041b865",
+    "va": 4307045,
+    "function": "resetrip_command"
+  },
+  {
+    "symbol": "_str_0041b86b",
+    "va": 4307051,
+    "function": "resetrip_command"
+  },
+  {
+    "symbol": "_str_0041b870",
+    "va": 4307056,
+    "function": "resetrip_command"
+  },
+  {
+    "symbol": "_str_0041b876",
+    "va": 4307062,
+    "function": "resetrip_command"
+  },
+  {
+    "symbol": "_str_0041b87f",
+    "va": 4307071,
+    "function": "resetrip_command"
+  },
+  {
+    "symbol": "_str_0041b884",
+    "va": 4307076,
+    "function": "resetrip_command"
+  },
+  {
+    "symbol": "_str_0041b890",
+    "va": 4307088,
+    "function": "resetrip_command"
+  },
+  {
+    "symbol": "_str_0041b897",
+    "va": 4307095,
+    "function": "resetrip_command"
+  },
+  {
+    "symbol": "_str_0041b89e",
+    "va": 4307102,
+    "function": "resetrip_command"
+  },
+  {
+    "symbol": "_str_0041b8a6",
+    "va": 4307110,
+    "function": "resetrip_command"
+  },
+  {
+    "symbol": "_str_0041b8b1",
+    "va": 4307121,
+    "function": "resetrip_command"
+  },
+  {
+    "symbol": "_str_0041b8b8",
+    "va": 4307128,
+    "function": "resetrip_command"
+  },
+  {
+    "symbol": "_str_0041b8c6",
+    "va": 4307142,
+    "function": "resetrip_command"
+  },
+  {
+    "symbol": "_str_0041b8cd",
+    "va": 4307149,
+    "function": "resetrip_command"
+  },
+  {
+    "symbol": "_str_0041b8d2",
+    "va": 4307154,
+    "function": "resetrip_command"
+  },
+  {
+    "symbol": "_str_0041b8d9",
+    "va": 4307161,
+    "function": "resetrip_command"
+  },
+  {
+    "symbol": "_str_0041b8e0",
+    "va": 4307168,
+    "function": "resetrip_command"
+  },
+  {
+    "symbol": "_str_0041b8e8",
+    "va": 4307176,
+    "function": "resetrip_command"
+  },
+  {
+    "symbol": "_str_0041b8f0",
+    "va": 4307184,
+    "function": "resetrip_command"
+  },
+  {
+    "symbol": "_str_0041b8f9",
+    "va": 4307193,
+    "function": "resetrip_command"
+  },
+  {
+    "symbol": "_str_0041b8fe",
+    "va": 4307198,
+    "function": "resetrip_command"
+  },
+  {
+    "symbol": "_str_0041b904",
+    "va": 4307204,
+    "function": "resetrip_command"
+  },
+  {
+    "symbol": "_str_0041b90a",
+    "va": 4307210,
+    "function": "resetrip_command"
+  },
+  {
+    "symbol": "_str_0041b911",
+    "va": 4307217,
+    "function": "resetrip_command"
+  },
+  {
+    "symbol": "_str_0041b917",
+    "va": 4307223,
+    "function": "resetrip_command"
+  },
+  {
+    "symbol": "_str_0041b91e",
+    "va": 4307230,
+    "function": "resetrip_command"
+  },
+  {
+    "symbol": "_str_0041b923",
+    "va": 4307235,
+    "function": "resetrip_command"
+  },
+  {
+    "symbol": "_str_0041b929",
+    "va": 4307241,
+    "function": "resetrip_command"
+  },
+  {
+    "symbol": "_str_0041b934",
+    "va": 4307252,
+    "function": "resetrip_command"
+  },
+  {
+    "symbol": "_str_004193f2",
+    "va": 4297714,
+    "function": "resetrip_command"
+  },
+  {
+    "symbol": "_str_00419795",
+    "va": 4298645,
+    "function": "resetrip_command"
+  },
+  {
+    "symbol": "_str_0041928e",
+    "va": 4297358,
+    "function": "resetrip_command"
+  },
+  {
+    "symbol": "_str_0041ad17",
+    "va": 4304151,
+    "function": "resetrip_command"
+  },
+  {
+    "symbol": "_str_0041b943",
+    "va": 4307267,
+    "function": "resetrip_command"
+  },
+  {
+    "symbol": "_str_0041b945",
+    "va": 4307269,
+    "function": "resetrip_command"
+  },
+  {
+    "symbol": "_str_0041b947",
+    "va": 4307271,
+    "function": "resetrip_command"
+  },
+  {
+    "symbol": "_str_0041ad38",
+    "va": 4304184,
+    "function": "resetrip_command"
+  },
+  {
+    "symbol": "_str_00419e08",
+    "va": 4300296,
+    "function": "resetrip_command"
+  },
+  {
+    "symbol": "_str_0041a24c",
+    "va": 4301388,
+    "function": "resetrip_command"
+  },
+  {
+    "symbol": "_str_0041b7f2",
+    "va": 4306930,
+    "function": "resetrip_command"
+  },
+  {
+    "symbol": "_str_00418104",
+    "va": 4292868,
+    "function": "resetrip_command"
+  },
+  {
+    "symbol": "_str_00419bd5",
+    "va": 4299733,
+    "function": "resetrip_command"
+  },
+  {
+    "symbol": "_str_0041b94d",
+    "va": 4307277,
+    "function": "resetrip_command"
+  },
+  {
+    "symbol": "_str_0041b951",
+    "va": 4307281,
+    "function": "resetrip_command"
+  },
+  {
+    "symbol": "_str_0041b82f",
+    "va": 4306991,
+    "function": "resetrip_command"
+  },
+  {
+    "symbol": "_str_0041b854",
+    "va": 4307028,
+    "function": "resetrip_command"
+  },
+  {
+    "symbol": "_str_0041b2b3",
+    "va": 4305587,
+    "function": "resetrip_command"
+  },
+  {
+    "symbol": "_str_0041b820",
+    "va": 4306976,
+    "function": "resetrip_command"
+  },
+  {
+    "symbol": "_str_0041912a",
+    "va": 4297002,
+    "function": "resetrip_command"
+  },
+  {
+    "symbol": "_str_0041b957",
+    "va": 4307287,
+    "function": "resetrip_command"
+  },
+  {
+    "symbol": "_str_0041b53e",
+    "va": 4306238,
+    "function": "resetrip_command"
+  },
+  {
+    "symbol": "_str_0041b838",
+    "va": 4307000,
+    "function": "resetrip_command"
+  },
+  {
+    "symbol": "_str_0041955e",
+    "va": 4298078,
+    "function": "resetrip_command"
+  },
+  {
+    "symbol": "_str_0041b964",
+    "va": 4307300,
+    "function": "resetrip_command"
+  },
+  {
+    "symbol": "_str_0041b96e",
+    "va": 4307310,
+    "function": "resetrip_command"
+  },
+  {
+    "symbol": "_str_0041b974",
+    "va": 4307316,
+    "function": "echo_repeat_command"
+  },
+  {
+    "symbol": "_str_00419ee6",
+    "va": 4300518,
+    "function": "echo_repeat_command"
+  },
+  {
+    "symbol": "_str_00418208",
+    "va": 4293128,
+    "function": "echo_repeat_command"
+  },
+  {
+    "symbol": "_str_0041802a",
+    "va": 4292650,
+    "function": "draw_rip_character_menu"
+  },
+  {
+    "symbol": "_str_0041b989",
+    "va": 4307337,
+    "function": "draw_rip_character_menu"
+  },
+  {
+    "symbol": "_str_0041b990",
+    "va": 4307344,
+    "function": "draw_rip_character_menu"
+  },
+  {
+    "symbol": "_str_0041b995",
+    "va": 4307349,
+    "function": "draw_rip_character_menu"
+  },
+  {
+    "symbol": "_str_0041b99b",
+    "va": 4307355,
+    "function": "draw_rip_character_menu"
+  },
+  {
+    "symbol": "_str_0041b99f",
+    "va": 4307359,
+    "function": "draw_rip_character_menu"
+  },
+  {
+    "symbol": "_str_0041b9a6",
+    "va": 4307366,
+    "function": "draw_rip_character_menu"
+  },
+  {
+    "symbol": "_str_0041b9aa",
+    "va": 4307370,
+    "function": "draw_rip_character_menu"
+  },
+  {
+    "symbol": "_str_0041b9b1",
+    "va": 4307377,
+    "function": "draw_rip_character_menu"
+  },
+  {
+    "symbol": "_str_0041b9b5",
+    "va": 4307381,
+    "function": "draw_rip_character_menu"
+  },
+  {
+    "symbol": "_str_0041b9bd",
+    "va": 4307389,
+    "function": "draw_rip_character_menu"
+  },
+  {
+    "symbol": "_str_0041b9c1",
+    "va": 4307393,
+    "function": "draw_rip_character_menu"
+  },
+  {
+    "symbol": "_str_0041b9c6",
+    "va": 4307398,
+    "function": "draw_rip_character_menu"
+  },
+  {
+    "symbol": "_str_0041b9ca",
+    "va": 4307402,
+    "function": "draw_rip_character_menu"
+  },
+  {
+    "symbol": "_str_0041b9d4",
+    "va": 4307412,
+    "function": "draw_rip_character_menu"
+  },
+  {
+    "symbol": "_str_0041b9d8",
+    "va": 4307416,
+    "function": "draw_rip_character_menu"
+  },
+  {
+    "symbol": "_str_0041b9e3",
+    "va": 4307427,
+    "function": "draw_rip_character_menu"
+  },
+  {
+    "symbol": "_str_0041b9ef",
+    "va": 4307439,
+    "function": "draw_rip_character_menu"
+  },
+  {
+    "symbol": "_str_0041b9fb",
+    "va": 4307451,
+    "function": "draw_rip_character_menu"
+  },
+  {
+    "symbol": "_str_0041ba07",
+    "va": 4307463,
+    "function": "draw_rip_character_menu"
+  },
+  {
+    "symbol": "_str_0041ba13",
+    "va": 4307475,
+    "function": "draw_rip_character_menu"
+  },
+  {
+    "symbol": "_str_0041ba1f",
+    "va": 4307487,
+    "function": "draw_rip_character_menu"
+  },
+  {
+    "symbol": "_str_0041ba2c",
+    "va": 4307500,
+    "function": "draw_rip_character_menu"
+  },
+  {
+    "symbol": "_str_0041ba38",
+    "va": 4307512,
+    "function": "draw_rip_character_menu"
+  },
+  {
+    "symbol": "_str_0041ba42",
+    "va": 4307522,
+    "function": "draw_rip_character_menu"
+  },
+  {
+    "symbol": "_str_0041b833",
+    "va": 4306995,
+    "function": "draw_rip_character_menu"
+  },
+  {
+    "symbol": "_str_0041b838",
+    "va": 4307000,
+    "function": "draw_rip_character_menu"
+  },
+  {
+    "symbol": "_str_0041ba4b",
+    "va": 4307531,
+    "function": "rip_command"
+  },
+  {
+    "symbol": "_str_0041ba6f",
+    "va": 4307567,
+    "function": "open_game_file"
+  }
+]

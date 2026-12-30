@@ -1,0 +1,22 @@
+{
+  "status": "PASS",
+  "meaning": "Both fresh verification runs finished with identical reports and objects; completeness status remains authoritative in verification.json",
+  "verification_exit_codes": [
+    2,
+    2
+  ],
+  "strict_matches": 233,
+  "total_functions": 240,
+  "object_count": 236,
+  "negative_controls": 1624,
+  "dll_sha256": "d2fbff7ab9d03a38709f82f642e0a93c6335f78d03c57b67f4c4a113abc257a4",
+  "compiler_sha256": "34a8deaee43b94d2c2ef7919f59fb1161d64b8d9d36309f0f9bf9135b9c97370",
+  "compiler_config_sha256": "87a8bb8f807b5fd06626f4d8f932360ace072c7f82211d4f87d8833c2820ec00",
+  "dos_reference_sha256": "199d460932a6d47b66d1a6ba90253dd085ff025121c9c497b45fbf6c094176e3",
+  "source_files": 239,
+  "python_version": "3.12.10",
+  "dependencies": {
+    "pefile": "2024.8.26",
+    "capstone": "5.0.9"
+  }
+}

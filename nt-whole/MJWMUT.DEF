@@ -1,0 +1,4 @@
+LIBRARY MJWMUT
+EXPORTS
+    _init__mjwmut=_init__mutants @1
+    __DebuggerHookData @2

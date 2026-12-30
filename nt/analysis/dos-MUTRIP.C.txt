@@ -1,0 +1,220 @@
+
+#define MUTRIP_OWNER
+#include "gcomm.h"
+#include "majorbbs.h"
+#include "mutants.h"
+#include "mjwmutx.h"
+int rip_codes_made = 0; 
+int next_button_slot = 0; 
+int button_slot_x[10] = {510, 510, 510, 510, 510,
+                         510, 510, 510, 510, 510}; 
+int button_slot_y[10] = {0,   20,  40,  60,  80,
+                         100, 120, 140, 160, 180}; 
+extern int rip_on_for_user[256]; 
+char rip_codes[1300][3]; 
+STATIC void send_rip_line(            
+                          char* text) 
+{
+  char* line;
+  if (rip_codes_made == 0) {
+    catastro("RIP NOT INITIALIZED! USE INITRIP!");
+  }
+  if (rip_is_on()) {
+    line = spr("%s\r", text);
+    btuxmt(usrnum, line);
+  }
+}
+int rip_is_on(void) 
+{
+  return (rip_on_for_user[usrnum]);
+}
+void turn_rip_off(void) 
+{
+  rip_on_for_user[usrnum] = 0;
+}
+void init_rip(void) 
+{
+  char* digits = "0123456789ABCDEFGHIJKLMNOPQRSTUVWXYZ";
+  int i, hi, lo;
+  if (rip_codes_made == 1) {
+    catastro("RIP INITIALIZED MORE THAN ONCE!");
+  }
+  setmem(rip_codes, sizeof(rip_codes), 0);
+  hi = lo = 0;
+  for (i = 0; i < 1296; i++) {
+    rip_codes[i][0] = digits[hi];
+    rip_codes[i][1] = digits[lo];
+    rip_codes[i][2] = '\0';
+    lo++;
+    if (lo > 35) {
+      lo = 0;
+      hi++;
+    }
+  }
+  rip_codes_made = 1;
+  for (i = 0; i < 256; i++) {
+    rip_on_for_user[i] = 0;
+  }
+}
+void send_rip_reset_windows(void) 
+{
+  send_rip_line("!|*");
+}
+void send_rip_text_window(        
+                          int x0, 
+                          int y0, 
+                          int x1, 
+                          int y1, 
+                          int n)  
+{
+  char buf[50];
+  setmem(buf, 50, 0);
+  sprintf(buf, "!|w%s%s%s%s1%s", rip_codes[x0], rip_codes[y0], rip_codes[x1],
+          rip_codes[y1], spr("%d", n));
+  send_rip_line(buf);
+}
+STATIC void send_rip_viewport(        
+                              int x0, 
+                              int y0, 
+                              int x1, 
+                              int y1) 
+{
+  char buf[50];
+  setmem(buf, 50, 0);
+  sprintf(buf, "!|v%s%s%s%s", rip_codes[x0], rip_codes[y0], rip_codes[x1],
+          rip_codes[y1]);
+  send_rip_line(buf);
+}
+void send_rip_kill_fields(void) 
+{
+  send_rip_line("!|1K");
+}
+void send_rip_button(               
+                     int x0,        
+                     int y0,        
+                     int x1,        
+                     int y1,        
+                     char* label,   
+                     char* command) 
+{
+  char buf[256];
+  setmem(buf, 256, 0);
+  sprintf(buf, "!|1U%s%s%s%s0000<>%s<>%s", rip_codes[x0], rip_codes[y0],
+          rip_codes[x1], rip_codes[y1], label, command);
+  send_rip_line(buf);
+}
+void send_rip_button_style(           
+                           int style, 
+                           int pos)   
+{
+  char buf[120];
+  setmem(buf, 120, 0);
+  switch (style) {
+    case 0:
+      sprintf(buf, "!|1B3C0K02010Q030E000F08%s0000000000003C|Y00000100",
+              rip_codes[pos]);
+      break;
+    case 1:
+      sprintf(buf, "!|1B00000200LC030F000F08%s00000F07000000", rip_codes[pos]);
+      break;
+    case 2:
+      sprintf(buf, "!|1B0A0A020302020E000F08%s00000000000008", rip_codes[pos]);
+      break;
+  }
+  send_rip_line(buf);
+}
+STATIC void send_rip_rectangle(
+                               int x0, 
+                               int y0, 
+                               int x1, 
+                               int y1) 
+{
+  char buf[50];
+  setmem(buf, 50, 0);
+  sprintf(buf, "!|B%s%s%s%s", rip_codes[x0], rip_codes[y0], rip_codes[x1],
+          rip_codes[y1]);
+  send_rip_line(buf);
+}
+void send_rip_bar(        
+                  int x0, 
+                  int y0, 
+                  int x1, 
+                  int y1) 
+{
+  char buf[50];
+  setmem(buf, 50, 0);
+  sprintf(buf, "!|R%s%s%s%s", rip_codes[x0], rip_codes[y0], rip_codes[x1],
+          rip_codes[y1]);
+  send_rip_line(buf);
+}
+void send_rip_move(       
+                   int x, 
+                   int y) 
+{
+  char buf[50];
+  setmem(buf, 50, 0);
+  sprintf(buf, "!|m%s%s", rip_codes[x], rip_codes[y]);
+  send_rip_line(buf);
+}
+void send_rip_text(            
+                   char* text) 
+{
+  char buf[120];
+  setmem(buf, 120, 0);
+  sprintf(buf, "!|T%s", text);
+  send_rip_line(buf);
+}
+void send_rip_font_style(          
+                         int font, 
+                         int direction, 
+                         int size) 
+{
+  char buf[50];
+  setmem(buf, 50, 0);
+  sprintf(buf, "!|Y%s%s%s00", rip_codes[font], rip_codes[direction],
+          rip_codes[size]);
+  send_rip_line(buf);
+}
+void send_rip_color(           
+                    int color) 
+{
+  char buf[50];
+  setmem(buf, 50, 0);
+  sprintf(buf, "!|c%s", rip_codes[color]);
+  send_rip_line(buf);
+}
+void add_menu_button(            
+                     char* text) 
+{
+  char command[30];
+  setmem(command, 30, 0);
+  sprintf(command, "%s^M", text);
+  send_rip_button(button_slot_x[next_button_slot],
+                  button_slot_y[next_button_slot], 0, 0, text, command);
+  next_button_slot++;
+  if (next_button_slot > 9) {
+    next_button_slot = 0;
+  }
+}
+void clear_menu_buttons(void) 
+{
+  send_rip_kill_fields();
+  send_rip_query("$RMF$");
+  next_button_slot = 0;
+}
+void blank_menu_buttons(void) 
+{
+  int i;
+  for (i = next_button_slot; i < 10; i++) {
+    add_menu_button("");
+  }
+}
+void send_rip_query(            
+                    char* text) 
+{
+  char buf[50];
+  setmem(buf, 50, 0);
+  sprintf(buf, "!|1%c0000%s", 27, text);
+  send_rip_line(buf);
+}
+int rip_on_for_user[256]; 

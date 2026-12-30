@@ -1,0 +1,50 @@
+{
+  "target": "/home/retroreverse/agent/wgmod/wg312-recovery/wgmut-review/unpacked/MJWMUT.DLL",
+  "candidate": "/home/retroreverse/agent/dedos/reconstructions/mutants-nt-decomp/build/whole-dll/mjwmut.DLL",
+  "target_sha256": "d2fbff7ab9d03a38709f82f642e0a93c6335f78d03c57b67f4c4a113abc257a4",
+  "candidate_sha256": "d2fbff7ab9d03a38709f82f642e0a93c6335f78d03c57b67f4c4a113abc257a4",
+  "target_bytes": 126976,
+  "candidate_bytes": 126976,
+  "whole_file_byte_differences": 0,
+  "identical": true,
+  "target_timestamp": "0x571a2266",
+  "candidate_timestamp": "0x571a2266",
+  "regions": [
+    {
+      "name": "PE header",
+      "target_bytes": 1536,
+      "candidate_bytes": 1536,
+      "byte_differences": 0
+    },
+    {
+      "name": "CODE",
+      "target_bytes": 92160,
+      "candidate_bytes": 92160,
+      "byte_differences": 0
+    },
+    {
+      "name": "DATA",
+      "target_bytes": 17408,
+      "candidate_bytes": 17408,
+      "byte_differences": 0
+    },
+    {
+      "name": ".idata",
+      "target_bytes": 2560,
+      "candidate_bytes": 2560,
+      "byte_differences": 0
+    },
+    {
+      "name": ".edata",
+      "target_bytes": 512,
+      "candidate_bytes": 512,
+      "byte_differences": 0
+    },
+    {
+      "name": ".reloc",
+      "target_bytes": 9216,
+      "candidate_bytes": 9216,
+      "byte_differences": 0
+    }
+  ]
+}

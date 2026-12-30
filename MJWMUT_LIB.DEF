@@ -1,6 +1,0 @@
-; Filename: MJWMUT_LIB.DEF
-LIBRARY MJWMUT.DLL
-; *** Visual Studio 2022 EXPORT ALIASES ONLY ***
-; Mutants! - Copyright (c) 2025 Metropolis Gameport
-EXPORTS
-    init__mjwmut=_init__mjwmut	@1

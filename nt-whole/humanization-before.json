@@ -1,0 +1,43 @@
+{
+  "placeholders": {
+    "sub": {
+      "occurrences": 7510,
+      "distinct": 18
+    },
+    "g": {
+      "occurrences": 7551,
+      "distinct": 70
+    },
+    "str": {
+      "occurrences": 2456,
+      "distinct": 585
+    },
+    "s": {
+      "occurrences": 0,
+      "distinct": 0
+    },
+    "d": {
+      "occurrences": 0,
+      "distinct": 0
+    },
+    "loc": {
+      "occurrences": 0,
+      "distinct": 0
+    },
+    "lab": {
+      "occurrences": 0,
+      "distinct": 0
+    },
+    "locals": {
+      "occurrences": 0,
+      "distinct": 0
+    },
+    "padding_unknown": {
+      "occurrences": 2,
+      "distinct": 2
+    }
+  },
+  "gotos": 0,
+  "function_comments": 0,
+  "offset_comments": 0
+}

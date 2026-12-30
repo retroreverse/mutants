@@ -1,3 +1,0 @@
-record=200 variable=n truncate=n compress=n
-key=1 page=1024 allocation=0 replace=y
-position=1 length=30 duplicates=y modifiable=y type=zstring alternate=n null=n segment=n

@@ -1,0 +1,48 @@
+{
+  "placeholders": {
+    "sub": {
+      "occurrences": 0,
+      "distinct": 0
+    },
+    "g": {
+      "occurrences": 0,
+      "distinct": 0
+    },
+    "str": {
+      "occurrences": 0,
+      "distinct": 0
+    },
+    "s": {
+      "occurrences": 0,
+      "distinct": 0
+    },
+    "d": {
+      "occurrences": 0,
+      "distinct": 0
+    },
+    "loc": {
+      "occurrences": 0,
+      "distinct": 0
+    },
+    "lab": {
+      "occurrences": 0,
+      "distinct": 0
+    },
+    "locals": {
+      "occurrences": 0,
+      "distinct": 0
+    },
+    "padding_unknown": {
+      "occurrences": 0,
+      "distinct": 0
+    }
+  },
+  "gotos": 0,
+  "goto_exceptions": 0,
+  "function_comments": 240,
+  "offset_comments_units": 101,
+  "offset_comments_headers": 200,
+  "sic_comments": 15,
+  "units": 12,
+  "headers": 3
+}

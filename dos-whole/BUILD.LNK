@@ -1,0 +1,15 @@
+p:\bc3\lib\c0phdll p:\bc3\lib\fpdmy +
+MUTANTS +
+MUTLINK +
+MUTGAME +
+MUTSYS +
+MUTUTIL +
+MUTMISC +
+MUTMON +
+MUTHIS +
+MUTRIP +
+MUTDATA
+MJWMUT.DLL
+MJWMUT.MAP /m
+p:\bc3\lib\phapi b:\lib\mathh GALIMP MSGIMP GSBLIMP /Twd /s /n
+m:\mjwmut\mjwmut.def

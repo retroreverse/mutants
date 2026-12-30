@@ -1,0 +1,118 @@
+{
+ "link_order": [
+  "M0",
+  "M1",
+  "M2",
+  "M3",
+  "M4",
+  "M5",
+  "BSS",
+  "BSS2",
+  "M6",
+  "M7",
+  "M8",
+  "M9"
+ ],
+ "code_units": [
+  {
+   "unit": "M0",
+   "group": "MUTDATA.C",
+   "first": "0x00401120",
+   "functions": 1,
+   "data": [
+    "0x4180c8",
+    "0x419c3c"
+   ]
+  },
+  {
+   "unit": "M1",
+   "group": "MUTUTIL.C",
+   "first": "0x00401140",
+   "functions": 66,
+   "data": [
+    "0x419c3c",
+    "0x41a588"
+   ]
+  },
+  {
+   "unit": "M2",
+   "group": "MUTMISC.C",
+   "first": "0x00405540",
+   "functions": 31,
+   "data": [
+    "0x41a588",
+    "0x41a640"
+   ]
+  },
+  {
+   "unit": "M3",
+   "group": "MUTHIS.C",
+   "first": "0x00407C2C",
+   "functions": 2,
+   "data": [
+    "0x41a640",
+    "0x41a648"
+   ]
+  },
+  {
+   "unit": "M4",
+   "group": "MUTGAME.C",
+   "first": "0x00407ECC",
+   "functions": 59,
+   "data": [
+    "0x41a648",
+    "0x41b330"
+   ]
+  },
+  {
+   "unit": "M5",
+   "group": "MUTANTS.C",
+   "first": "0x00410798",
+   "functions": 18,
+   "data": [
+    "0x41b330",
+    "0x41ba78"
+   ]
+  },
+  {
+   "unit": "M6",
+   "group": "MUTSYS.C",
+   "first": "0x004134BC",
+   "functions": 19,
+   "data": [
+    "0x41ba78",
+    "0x41bc84"
+   ]
+  },
+  {
+   "unit": "M7",
+   "group": "MUTRIP.C",
+   "first": "0x00414710",
+   "functions": 20,
+   "data": [
+    "0x41bc84",
+    "0x41be5c"
+   ]
+  },
+  {
+   "unit": "M8",
+   "group": "MUTMON.C",
+   "first": "0x00414CE4",
+   "functions": 21,
+   "data": [
+    "0x41be5c",
+    "0x41c1d0"
+   ]
+  },
+  {
+   "unit": "M9",
+   "group": "NT support",
+   "first": "0x00416DA8",
+   "functions": 3,
+   "data": [
+    "0x41c1d0",
+    "0x41c248"
+   ]
+  }
+ ]
+}

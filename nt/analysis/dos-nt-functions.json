@@ -1,0 +1,1418 @@
+[
+  {
+    "name": "article_for_word",
+    "va": 4198720,
+    "id": "sub_00401140",
+    "dos_source": "dos-base\\SOURCE\\MJWMUT\\MUTUTIL.C"
+  },
+  {
+    "name": "signed_two_digits",
+    "va": 4198836,
+    "id": "sub_004011B4",
+    "dos_source": "dos-base\\SOURCE\\MJWMUT\\MUTUTIL.C"
+  },
+  {
+    "name": "room_key_text",
+    "va": 4198995,
+    "id": "sub_00401253",
+    "dos_source": "dos-base\\SOURCE\\MJWMUT\\MUTUTIL.C"
+  },
+  {
+    "name": "ing_form_of_word",
+    "va": 4199093,
+    "id": "sub_004012B5",
+    "dos_source": "dos-base\\SOURCE\\MJWMUT\\MUTUTIL.C"
+  },
+  {
+    "name": "item_price",
+    "va": 4199382,
+    "id": "sub_004013D6",
+    "dos_source": "dos-base\\SOURCE\\MJWMUT\\MUTUTIL.C"
+  },
+  {
+    "name": "shop_price_percent",
+    "va": 4199449,
+    "id": "sub_00401419",
+    "dos_source": "dos-base\\SOURCE\\MJWMUT\\MUTUTIL.C"
+  },
+  {
+    "name": "list_account_players",
+    "va": 4199644,
+    "id": "sub_004014DC",
+    "dos_source": "dos-base\\SOURCE\\MJWMUT\\MUTUTIL.C"
+  },
+  {
+    "name": "item_rating",
+    "va": 4200024,
+    "id": "sub_00401658",
+    "dos_source": "dos-base\\SOURCE\\MJWMUT\\MUTUTIL.C"
+  },
+  {
+    "name": "show_red_message",
+    "va": 4200114,
+    "id": "sub_004016B2",
+    "dos_source": "dos-base/SOURCE/MJWMUT/MUTUTIL.C"
+  },
+  {
+    "name": "send_game_message",
+    "va": 4200222,
+    "id": "sub_0040171E",
+    "dos_source": "dos-base/SOURCE/MJWMUT/MUTUTIL.C"
+  },
+  {
+    "name": "reply_what",
+    "va": 4200360,
+    "id": "sub_004017A8",
+    "dos_source": "dos-base\\SOURCE\\MJWMUT\\MUTUTIL.C"
+  },
+  {
+    "name": "read_room_by_key",
+    "va": 4200462,
+    "id": "sub_0040180E",
+    "dos_source": "dos-base\\SOURCE\\MJWMUT\\MUTUTIL.C"
+  },
+  {
+    "name": "save_room_record",
+    "va": 4200538,
+    "id": "sub_0040185A",
+    "dos_source": "dos-base\\SOURCE\\MJWMUT\\MUTUTIL.C"
+  },
+  {
+    "name": "init_user_map_grid",
+    "va": 4200616,
+    "id": "sub_004018A8",
+    "dos_source": "dos-base\\SOURCE\\MJWMUT\\MUTUTIL.C"
+  },
+  {
+    "name": "find_spell_by_name",
+    "va": 4200838,
+    "id": "sub_00401986",
+    "dos_source": "dos-base\\SOURCE\\MJWMUT\\MUTUTIL.C"
+  },
+  {
+    "name": "find_player_here",
+    "va": 4200920,
+    "id": "sub_004019D8",
+    "dos_source": "dos-base\\SOURCE\\MJWMUT\\MUTUTIL.C"
+  },
+  {
+    "name": "find_held_item",
+    "va": 4201077,
+    "id": "sub_00401A75",
+    "dos_source": "dos-base\\SOURCE\\MJWMUT\\MUTUTIL.C"
+  },
+  {
+    "name": "find_room_item",
+    "va": 4201412,
+    "id": "sub_00401BC4",
+    "dos_source": "dos-base\\SOURCE\\MJWMUT\\MUTUTIL.C"
+  },
+  {
+    "name": "hit_with_weapon",
+    "va": 4201740,
+    "id": "sub_00401D0C",
+    "dos_source": "dos-base\\SOURCE\\MJWMUT\\MUTUTIL.C"
+  },
+  {
+    "name": "special_attack_hit",
+    "va": 4203168,
+    "id": "sub_004022A0",
+    "dos_source": "dos-base\\SOURCE\\MJWMUT\\MUTUTIL.C"
+  },
+  {
+    "name": "process_death",
+    "va": 4203650,
+    "id": "sub_00402482",
+    "dos_source": "dos-base\\SOURCE\\MJWMUT\\MUTUTIL.C"
+  },
+  {
+    "name": "raise_level",
+    "va": 4204768,
+    "id": "sub_004028E0",
+    "dos_source": "dos-base\\SOURCE\\MJWMUT\\MUTUTIL.C"
+  },
+  {
+    "name": "flush_starred_output",
+    "va": 4205132,
+    "id": "sub_00402A4C",
+    "dos_source": "dos-base\\SOURCE\\MJWMUT\\MUTUTIL.C"
+  },
+  {
+    "name": "broadcast_to_room",
+    "va": 4205196,
+    "id": "sub_00402A8C",
+    "dos_source": "dos-base\\SOURCE\\MJWMUT\\MUTUTIL.C"
+  },
+  {
+    "name": "announce_noise",
+    "va": 4205363,
+    "id": "sub_00402B33",
+    "dos_source": "dos-base\\SOURCE\\MJWMUT\\MUTUTIL.C"
+  },
+  {
+    "name": "user_status_timer",
+    "va": 4206049,
+    "id": "sub_00402DE1",
+    "dos_source": "dos-base\\SOURCE\\MJWMUT\\MUTUTIL.C"
+  },
+  {
+    "name": "ion_upkeep_timer",
+    "va": 4206713,
+    "id": "sub_00403079",
+    "dos_source": "dos-base\\SOURCE\\MJWMUT\\MUTUTIL.C"
+  },
+  {
+    "name": "item_restock_timer",
+    "va": 4207006,
+    "id": "sub_0040319E",
+    "dos_source": "dos-base\\SOURCE\\MJWMUT\\MUTUTIL.C"
+  },
+  {
+    "name": "monster_bait_timer",
+    "va": 4207213,
+    "id": "sub_0040326D",
+    "dos_source": "dos-base\\SOURCE\\MJWMUT\\MUTUTIL.C"
+  },
+  {
+    "name": "armour_rating_of_user",
+    "va": 4207830,
+    "id": "sub_004034D6",
+    "dos_source": "dos-base\\SOURCE\\MJWMUT\\MUTUTIL.C"
+  },
+  {
+    "name": "show_memorized_spell",
+    "va": 4207977,
+    "id": "sub_00403569",
+    "dos_source": "dos-base\\SOURCE\\MJWMUT\\MUTUTIL.C"
+  },
+  {
+    "name": "drop_items_on_death",
+    "va": 4208142,
+    "id": "sub_0040360E",
+    "dos_source": "dos-base\\SOURCE\\MJWMUT\\MUTUTIL.C"
+  },
+  {
+    "name": "direction_from_word",
+    "va": 4208758,
+    "id": "sub_00403876",
+    "dos_source": "dos-base\\SOURCE\\MJWMUT\\MUTUTIL.C"
+  },
+  {
+    "name": "tell_player_or_store",
+    "va": 4208812,
+    "id": "sub_004038AC",
+    "dos_source": "dos-base\\SOURCE\\MJWMUT\\MUTUTIL.C"
+  },
+  {
+    "name": "deliver_stored_notes",
+    "va": 4209168,
+    "id": "sub_00403A10",
+    "dos_source": "dos-base\\SOURCE\\MJWMUT\\MUTUTIL.C"
+  },
+  {
+    "name": "random_below",
+    "va": 4209431,
+    "id": "sub_00403B17",
+    "dos_source": "dos-base\\SOURCE\\MJWMUT\\MUTUTIL.C"
+  },
+  {
+    "name": "roll_attack_figure",
+    "va": 4209465,
+    "id": "sub_00403B39",
+    "dos_source": "dos-base\\SOURCE\\MJWMUT\\MUTUTIL.C"
+  },
+  {
+    "name": "create_account_characters",
+    "va": 4209571,
+    "id": "sub_00403BA3",
+    "dos_source": "dos-base\\SOURCE\\MJWMUT\\MUTUTIL.C"
+  },
+  {
+    "name": "build_new_character",
+    "va": 4209640,
+    "id": "sub_00403BE8",
+    "dos_source": "dos-base\\SOURCE\\MJWMUT\\MUTUTIL.C"
+  },
+  {
+    "name": "light_lit_at_place",
+    "va": 4209903,
+    "id": "sub_00403CEF",
+    "dos_source": "dos-base\\SOURCE\\MJWMUT\\MUTUTIL.C"
+  },
+  {
+    "name": "announce_light_lit",
+    "va": 4210017,
+    "id": "sub_00403D61",
+    "dos_source": "dos-base\\SOURCE\\MJWMUT\\MUTUTIL.C"
+  },
+  {
+    "name": "place_is_dark",
+    "va": 4210110,
+    "id": "sub_00403DBE",
+    "dos_source": "dos-base\\SOURCE\\MJWMUT\\MUTUTIL.C"
+  },
+  {
+    "name": "open_exits_to_new_place",
+    "va": 4210148,
+    "id": "sub_00403DE4",
+    "dos_source": "dos-base\\SOURCE\\MJWMUT\\MUTUTIL.C"
+  },
+  {
+    "name": "start_player_session",
+    "va": 4210917,
+    "id": "sub_004040E5",
+    "dos_source": "dos-base\\SOURCE\\MJWMUT\\MUTUTIL.C"
+  },
+  {
+    "name": "save_player_record",
+    "va": 4211255,
+    "id": "sub_00404237",
+    "dos_source": "dos-base\\SOURCE\\MJWMUT\\MUTUTIL.C"
+  },
+  {
+    "name": "put_room_up_for_sale",
+    "va": 4211584,
+    "id": "sub_00404380",
+    "dos_source": "dos-base\\SOURCE\\MJWMUT\\MUTUTIL.C"
+  },
+  {
+    "name": "reset_dead_player",
+    "va": 4212204,
+    "id": "sub_004045EC",
+    "dos_source": "dos-base\\SOURCE\\MJWMUT\\MUTUTIL.C"
+  },
+  {
+    "name": "punish_battle_exit",
+    "va": 4212475,
+    "id": "sub_004046FB",
+    "dos_source": "dos-base\\SOURCE\\MJWMUT\\MUTUTIL.C"
+  },
+  {
+    "name": "send_telepathic_blurb",
+    "va": 4212744,
+    "id": "sub_00404808",
+    "dos_source": "dos-base\\SOURCE\\MJWMUT\\MUTUTIL.C"
+  },
+  {
+    "name": "slide_map_grid",
+    "va": 4212832,
+    "id": "sub_00404860",
+    "dos_source": "dos-base\\SOURCE\\MJWMUT\\MUTUTIL.C"
+  },
+  {
+    "name": "player_far_from_origin",
+    "va": 4213350,
+    "id": "sub_00404A66",
+    "dos_source": "dos-base\\SOURCE\\MJWMUT\\MUTUTIL.C"
+  },
+  {
+    "name": "find_year_record",
+    "va": 4213403,
+    "id": "sub_00404A9B",
+    "dos_source": "dos-base\\SOURCE\\MJWMUT\\MUTUTIL.C"
+  },
+  {
+    "name": "find_user_record",
+    "va": 4213472,
+    "id": "sub_00404AE0",
+    "dos_source": "dos-base\\SOURCE\\MJWMUT\\MUTUTIL.C"
+  },
+  {
+    "name": "credit_playing_users",
+    "va": 4213577,
+    "id": "sub_00404B49",
+    "dos_source": "dos-base\\SOURCE\\MJWMUT\\MUTUTIL.C"
+  },
+  {
+    "name": "respawn_monster_as_egg",
+    "va": 4213648,
+    "id": "sub_00404B90",
+    "dos_source": "dos-base\\SOURCE\\MJWMUT\\MUTUTIL.C"
+  },
+  {
+    "name": "monster_hatch_timer",
+    "va": 4214265,
+    "id": "sub_00404DF9",
+    "dos_source": "dos-base\\SOURCE\\MJWMUT\\MUTUTIL.C"
+  },
+  {
+    "name": "reserve_year_list_slot",
+    "va": 4214552,
+    "id": "sub_00404F18",
+    "dos_source": "dos-base\\SOURCE\\MJWMUT\\MUTUTIL.C"
+  },
+  {
+    "name": "remove_from_year_list",
+    "va": 4214589,
+    "id": "sub_00404F3D",
+    "dos_source": "dos-base\\SOURCE\\MJWMUT\\MUTUTIL.C"
+  },
+  {
+    "name": "add_to_attack_list",
+    "va": 4214793,
+    "id": "sub_00405009",
+    "dos_source": "dos-base\\SOURCE\\MJWMUT\\MUTUTIL.C"
+  },
+  {
+    "name": "remove_from_attack_list",
+    "va": 4214849,
+    "id": "sub_00405041",
+    "dos_source": "dos-base\\SOURCE\\MJWMUT\\MUTUTIL.C"
+  },
+  {
+    "name": "remove_user_from_lists",
+    "va": 4214904,
+    "id": "sub_00405078",
+    "dos_source": "dos-base\\SOURCE\\MJWMUT\\MUTUTIL.C"
+  },
+  {
+    "name": "purge_attack_list",
+    "va": 4214928,
+    "id": "sub_00405090",
+    "dos_source": "dos-base\\SOURCE\\MJWMUT\\MUTUTIL.C"
+  },
+  {
+    "name": "challenge_timer",
+    "va": 4215012,
+    "id": "sub_004050E4",
+    "dos_source": "dos-base\\SOURCE\\MJWMUT\\MUTUTIL.C"
+  },
+  {
+    "name": "start_sum_challenge",
+    "va": 4215088,
+    "id": "sub_00405130",
+    "dos_source": "dos-base\\SOURCE\\MJWMUT\\MUTUTIL.C"
+  },
+  {
+    "name": "check_sum_answer",
+    "va": 4215282,
+    "id": "sub_004051F2",
+    "dos_source": "dos-base\\SOURCE\\MJWMUT\\MUTUTIL.C"
+  },
+  {
+    "name": "show_sum_question",
+    "va": 4215697,
+    "id": "sub_00405391",
+    "dos_source": "dos-base\\SOURCE\\MJWMUT\\MUTUTIL.C"
+  },
+  {
+    "name": "memorize_spell",
+    "va": 4216128,
+    "id": "sub_00405540",
+    "dos_source": "dos-base\\SOURCE\\MJWMUT\\MUTMISC.C"
+  },
+  {
+    "name": "cast_spell",
+    "va": 4216401,
+    "id": "sub_00405651",
+    "dos_source": "dos-base\\SOURCE\\MJWMUT\\MUTMISC.C"
+  },
+  {
+    "name": "spell_enchantment",
+    "va": 4217199,
+    "id": "sub_0040596F",
+    "dos_source": "dos-base\\SOURCE\\MJWMUT\\MUTMISC.C"
+  },
+  {
+    "name": "spell_light",
+    "va": 4217613,
+    "id": "sub_00405B0D",
+    "dos_source": "dos-base\\SOURCE\\MJWMUT\\MUTMISC.C"
+  },
+  {
+    "name": "spell_dispell_magic",
+    "va": 4217771,
+    "id": "sub_00405BAB",
+    "dos_source": "dos-base\\SOURCE\\MJWMUT\\MUTMISC.C"
+  },
+  {
+    "name": "spell_darkness",
+    "va": 4218157,
+    "id": "sub_00405D2D",
+    "dos_source": "dos-base\\SOURCE\\MJWMUT\\MUTMISC.C"
+  },
+  {
+    "name": "spell_invisibility",
+    "va": 4218323,
+    "id": "sub_00405DD3",
+    "dos_source": "dos-base\\SOURCE\\MJWMUT\\MUTMISC.C"
+  },
+  {
+    "name": "spell_wall_of_ice",
+    "va": 4218468,
+    "id": "sub_00405E64",
+    "dos_source": "dos-base\\SOURCE\\MJWMUT\\MUTMISC.C"
+  },
+  {
+    "name": "spell_ion_force_field",
+    "va": 4218904,
+    "id": "sub_00406018",
+    "dos_source": "dos-base\\SOURCE\\MJWMUT\\MUTMISC.C"
+  },
+  {
+    "name": "spell_write",
+    "va": 4219384,
+    "id": "sub_004061F8",
+    "dos_source": "dos-base\\SOURCE\\MJWMUT\\MUTMISC.C"
+  },
+  {
+    "name": "spell_clone",
+    "va": 4219580,
+    "id": "sub_004062BC",
+    "dos_source": "dos-base\\SOURCE\\MJWMUT\\MUTMISC.C"
+  },
+  {
+    "name": "spell_summon_creature",
+    "va": 4220469,
+    "id": "sub_00406635",
+    "dos_source": "dos-base\\SOURCE\\MJWMUT\\MUTMISC.C"
+  },
+  {
+    "name": "spell_command_creature",
+    "va": 4220812,
+    "id": "sub_0040678C",
+    "dos_source": "dos-base\\SOURCE\\MJWMUT\\MUTMISC.C"
+  },
+  {
+    "name": "spell_area_lock",
+    "va": 4221087,
+    "id": "sub_0040689F",
+    "dos_source": "dos-base\\SOURCE\\MJWMUT\\MUTMISC.C"
+  },
+  {
+    "name": "spell_magical_dexterity",
+    "va": 4221368,
+    "id": "sub_004069B8",
+    "dos_source": "dos-base\\SOURCE\\MJWMUT\\MUTMISC.C"
+  },
+  {
+    "name": "spell_hercules_strength",
+    "va": 4221399,
+    "id": "sub_004069D7",
+    "dos_source": "dos-base\\SOURCE\\MJWMUT\\MUTMISC.C"
+  },
+  {
+    "name": "spell_lightning_bolt",
+    "va": 4221430,
+    "id": "sub_004069F6",
+    "dos_source": "dos-base\\SOURCE\\MJWMUT\\MUTMISC.C"
+  },
+  {
+    "name": "spell_meteor_swarm",
+    "va": 4222378,
+    "id": "sub_00406DAA",
+    "dos_source": "dos-base\\SOURCE\\MJWMUT\\MUTMISC.C"
+  },
+  {
+    "name": "spell_search",
+    "va": 4222983,
+    "id": "sub_00407007",
+    "dos_source": "dos-base\\SOURCE\\MJWMUT\\MUTMISC.C"
+  },
+  {
+    "name": "spell_find",
+    "va": 4223190,
+    "id": "sub_004070D6",
+    "dos_source": "dos-base\\SOURCE\\MJWMUT\\MUTMISC.C"
+  },
+  {
+    "name": "spell_hide",
+    "va": 4223701,
+    "id": "sub_004072D5",
+    "dos_source": "dos-base\\SOURCE\\MJWMUT\\MUTMISC.C"
+  },
+  {
+    "name": "spell_poison_bolt",
+    "va": 4223809,
+    "id": "sub_00407341",
+    "dos_source": "dos-base\\SOURCE\\MJWMUT\\MUTMISC.C"
+  },
+  {
+    "name": "end_memorized_spell",
+    "va": 4224646,
+    "id": "sub_00407686",
+    "dos_source": "dos-base\\SOURCE\\MJWMUT\\MUTMISC.C"
+  },
+  {
+    "name": "end_spell_light",
+    "va": 4224726,
+    "id": "sub_004076D6",
+    "dos_source": "dos-base\\SOURCE\\MJWMUT\\MUTMISC.C"
+  },
+  {
+    "name": "end_spell_invisibility",
+    "va": 4224863,
+    "id": "sub_0040775F",
+    "dos_source": "dos-base\\SOURCE\\MJWMUT\\MUTMISC.C"
+  },
+  {
+    "name": "end_spell_dexterity",
+    "va": 4224973,
+    "id": "sub_004077CD",
+    "dos_source": "dos-base\\SOURCE\\MJWMUT\\MUTMISC.C"
+  },
+  {
+    "name": "end_spell_strength",
+    "va": 4224985,
+    "id": "sub_004077D9",
+    "dos_source": "dos-base\\SOURCE\\MJWMUT\\MUTMISC.C"
+  },
+  {
+    "name": "end_spell_hide",
+    "va": 4224997,
+    "id": "sub_004077E5",
+    "dos_source": "dos-base\\SOURCE\\MJWMUT\\MUTMISC.C"
+  },
+  {
+    "name": "read_scroll",
+    "va": 4225105,
+    "id": "sub_00407851",
+    "dos_source": "dos-base\\SOURCE\\MJWMUT\\MUTMISC.C"
+  },
+  {
+    "name": "spell_cure_poison",
+    "va": 4225491,
+    "id": "sub_004079D3",
+    "dos_source": "dos-base\\SOURCE\\MJWMUT\\MUTMISC.C"
+  },
+  {
+    "name": "spell_pick_lock",
+    "va": 4225663,
+    "id": "sub_00407A7F",
+    "dos_source": "dos-base\\SOURCE\\MJWMUT\\MUTMISC.C"
+  },
+  {
+    "name": "point_staff",
+    "va": 4226092,
+    "id": "sub_00407C2C",
+    "dos_source": "dos-base\\SOURCE\\MJWMUT\\MUTHIS.C"
+  },
+  {
+    "name": "staff_make_room",
+    "va": 4226569,
+    "id": "sub_00407E09",
+    "dos_source": "dos-base\\SOURCE\\MJWMUT\\MUTHIS.C"
+  },
+  {
+    "name": "move_player",
+    "va": 4226764,
+    "id": "sub_00407ECC",
+    "dos_source": "dos-base\\SOURCE\\MJWMUT\\MUTGAME.C"
+  },
+  {
+    "name": "show_map",
+    "va": 4228089,
+    "id": "sub_004083F9",
+    "dos_source": "dos-base\\SOURCE\\MJWMUT\\MUTGAME.C"
+  },
+  {
+    "name": "quit_game",
+    "va": 4228252,
+    "id": "sub_0040849C",
+    "dos_source": "dos-base\\SOURCE\\MJWMUT\\MUTGAME.C"
+  },
+  {
+    "name": "look_around",
+    "va": 4228579,
+    "id": "sub_004085E3",
+    "dos_source": "dos-base\\SOURCE\\MJWMUT\\MUTGAME.C"
+  },
+  {
+    "name": "describe_place",
+    "va": 4230751,
+    "id": "sub_00408E5F",
+    "dos_source": "dos-base\\SOURCE\\MJWMUT\\MUTGAME.C"
+  },
+  {
+    "name": "scan_place_occupants",
+    "va": 4231216,
+    "id": "sub_00409030",
+    "dos_source": "dos-base\\SOURCE\\MJWMUT\\MUTGAME.C"
+  },
+  {
+    "name": "show_status_screen",
+    "va": 4232790,
+    "id": "sub_00409656",
+    "dos_source": "dos-base\\SOURCE\\MJWMUT\\MUTGAME.C"
+  },
+  {
+    "name": "list_inventory",
+    "va": 4233722,
+    "id": "sub_004099FA",
+    "dos_source": "dos-base\\SOURCE\\MJWMUT\\MUTGAME.C"
+  },
+  {
+    "name": "list_room_items",
+    "va": 4234371,
+    "id": "sub_00409C83",
+    "dos_source": "dos-base\\SOURCE\\MJWMUT\\MUTGAME.C"
+  },
+  {
+    "name": "drop_item",
+    "va": 4234988,
+    "id": "sub_00409EEC",
+    "dos_source": "dos-base\\SOURCE\\MJWMUT\\MUTGAME.C"
+  },
+  {
+    "name": "get_item",
+    "va": 4235716,
+    "id": "sub_0040A1C4",
+    "dos_source": "dos-base\\SOURCE\\MJWMUT\\MUTGAME.C"
+  },
+  {
+    "name": "throw_item",
+    "va": 4236608,
+    "id": "sub_0040A540",
+    "dos_source": "dos-base\\SOURCE\\MJWMUT\\MUTGAME.C"
+  },
+  {
+    "name": "start_combat",
+    "va": 4237743,
+    "id": "sub_0040A9AF",
+    "dos_source": "dos-base\\SOURCE\\MJWMUT\\MUTGAME.C"
+  },
+  {
+    "name": "attack_target",
+    "va": 4238333,
+    "id": "sub_0040ABFD",
+    "dos_source": "dos-base\\SOURCE\\MJWMUT\\MUTGAME.C"
+  },
+  {
+    "name": "give_gold",
+    "va": 4239126,
+    "id": "sub_0040AF16",
+    "dos_source": "dos-base\\SOURCE\\MJWMUT\\MUTGAME.C"
+  },
+  {
+    "name": "wield_item",
+    "va": 4239423,
+    "id": "sub_0040B03F",
+    "dos_source": "dos-base\\SOURCE\\MJWMUT\\MUTGAME.C"
+  },
+  {
+    "name": "list_known_spells",
+    "va": 4240393,
+    "id": "sub_0040B409",
+    "dos_source": "dos-base\\SOURCE\\MJWMUT\\MUTGAME.C"
+  },
+  {
+    "name": "wear_armour",
+    "va": 4240594,
+    "id": "sub_0040B4D2",
+    "dos_source": "dos-base\\SOURCE\\MJWMUT\\MUTGAME.C"
+  },
+  {
+    "name": "remove_armour",
+    "va": 4241283,
+    "id": "sub_0040B783",
+    "dos_source": "dos-base\\SOURCE\\MJWMUT\\MUTGAME.C"
+  },
+  {
+    "name": "sell_item",
+    "va": 4241635,
+    "id": "sub_0040B8E3",
+    "dos_source": "dos-base\\SOURCE\\MJWMUT\\MUTGAME.C"
+  },
+  {
+    "name": "appraise_item",
+    "va": 4242822,
+    "id": "sub_0040BD86",
+    "dos_source": "dos-base\\SOURCE\\MJWMUT\\MUTGAME.C"
+  },
+  {
+    "name": "fix_cost_quote",
+    "va": 4243094,
+    "id": "sub_0040BE96",
+    "dos_source": "dos-base\\SOURCE\\MJWMUT\\MUTGAME.C"
+  },
+  {
+    "name": "fix_item",
+    "va": 4243397,
+    "id": "sub_0040BFC5",
+    "dos_source": "dos-base\\SOURCE\\MJWMUT\\MUTGAME.C"
+  },
+  {
+    "name": "buy_item",
+    "va": 4243829,
+    "id": "sub_0040C175",
+    "dos_source": "dos-base\\SOURCE\\MJWMUT\\MUTGAME.C"
+  },
+  {
+    "name": "report_store",
+    "va": 4245483,
+    "id": "sub_0040C7EB",
+    "dos_source": "dos-base\\SOURCE\\MJWMUT\\MUTGAME.C"
+  },
+  {
+    "name": "stock_store",
+    "va": 4246175,
+    "id": "sub_0040CA9F",
+    "dos_source": "dos-base\\SOURCE\\MJWMUT\\MUTGAME.C"
+  },
+  {
+    "name": "unstock_item",
+    "va": 4246636,
+    "id": "sub_0040CC6C",
+    "dos_source": "dos-base\\SOURCE\\MJWMUT\\MUTGAME.C"
+  },
+  {
+    "name": "set_markup_rate",
+    "va": 4247252,
+    "id": "sub_0040CED4",
+    "dos_source": "dos-base\\SOURCE\\MJWMUT\\MUTGAME.C"
+  },
+  {
+    "name": "set_markdown_rate",
+    "va": 4247539,
+    "id": "sub_0040CFF3",
+    "dos_source": "dos-base\\SOURCE\\MJWMUT\\MUTGAME.C"
+  },
+  {
+    "name": "withdraw_takings",
+    "va": 4247826,
+    "id": "sub_0040D112",
+    "dos_source": "dos-base\\SOURCE\\MJWMUT\\MUTGAME.C"
+  },
+  {
+    "name": "deposit_takings",
+    "va": 4248132,
+    "id": "sub_0040D244",
+    "dos_source": "dos-base\\SOURCE\\MJWMUT\\MUTGAME.C"
+  },
+  {
+    "name": "bury_character",
+    "va": 4248444,
+    "id": "sub_0040D37C",
+    "dos_source": "dos-base\\SOURCE\\MJWMUT\\MUTGAME.C"
+  },
+  {
+    "name": "speak_to_room",
+    "va": 4248849,
+    "id": "sub_0040D511",
+    "dos_source": "dos-base\\SOURCE\\MJWMUT\\MUTGAME.C"
+  },
+  {
+    "name": "resurrect_character",
+    "va": 4249041,
+    "id": "sub_0040D5D1",
+    "dos_source": "dos-base\\SOURCE\\MJWMUT\\MUTGAME.C"
+  },
+  {
+    "name": "open_door",
+    "va": 4249699,
+    "id": "sub_0040D863",
+    "dos_source": "dos-base\\SOURCE\\MJWMUT\\MUTGAME.C"
+  },
+  {
+    "name": "close_door",
+    "va": 4250207,
+    "id": "sub_0040DA5F",
+    "dos_source": "dos-base\\SOURCE\\MJWMUT\\MUTGAME.C"
+  },
+  {
+    "name": "lock_door",
+    "va": 4250671,
+    "id": "sub_0040DC2F",
+    "dos_source": "dos-base\\SOURCE\\MJWMUT\\MUTGAME.C"
+  },
+  {
+    "name": "unlock_door",
+    "va": 4251289,
+    "id": "sub_0040DE99",
+    "dos_source": "dos-base\\SOURCE\\MJWMUT\\MUTGAME.C"
+  },
+  {
+    "name": "convert_item",
+    "va": 4251952,
+    "id": "sub_0040E130",
+    "dos_source": "dos-base\\SOURCE\\MJWMUT\\MUTGAME.C"
+  },
+  {
+    "name": "post_shop_sign",
+    "va": 4252328,
+    "id": "sub_0040E2A8",
+    "dos_source": "dos-base\\SOURCE\\MJWMUT\\MUTGAME.C"
+  },
+  {
+    "name": "heal_spell",
+    "va": 4252730,
+    "id": "sub_0040E43A",
+    "dos_source": "dos-base\\SOURCE\\MJWMUT\\MUTGAME.C"
+  },
+  {
+    "name": "end_spell",
+    "va": 4253079,
+    "id": "sub_0040E597",
+    "dos_source": "dos-base\\SOURCE\\MJWMUT\\MUTGAME.C"
+  },
+  {
+    "name": "drink_potion",
+    "va": 4253119,
+    "id": "sub_0040E5BF",
+    "dos_source": "dos-base\\SOURCE\\MJWMUT\\MUTGAME.C"
+  },
+  {
+    "name": "time_travel",
+    "va": 4253634,
+    "id": "sub_0040E7C2",
+    "dos_source": "dos-base\\SOURCE\\MJWMUT\\MUTGAME.C"
+  },
+  {
+    "name": "steal_item_or_cash",
+    "va": 4254426,
+    "id": "sub_0040EADA",
+    "dos_source": "dos-base\\SOURCE\\MJWMUT\\MUTGAME.C"
+  },
+  {
+    "name": "telepath_message",
+    "va": 4256317,
+    "id": "sub_0040F23D",
+    "dos_source": "dos-base\\SOURCE\\MJWMUT\\MUTGAME.C"
+  },
+  {
+    "name": "secure_shop_ions",
+    "va": 4256566,
+    "id": "sub_0040F336",
+    "dos_source": "dos-base\\SOURCE\\MJWMUT\\MUTGAME.C"
+  },
+  {
+    "name": "unsecure_shop_ions",
+    "va": 4257004,
+    "id": "sub_0040F4EC",
+    "dos_source": "dos-base\\SOURCE\\MJWMUT\\MUTGAME.C"
+  },
+  {
+    "name": "list_own_stores",
+    "va": 4257565,
+    "id": "sub_0040F71D",
+    "dos_source": "dos-base\\SOURCE\\MJWMUT\\MUTGAME.C"
+  },
+  {
+    "name": "show_high_scores",
+    "va": 4258016,
+    "id": "sub_0040F8E0",
+    "dos_source": "dos-base\\SOURCE\\MJWMUT\\MUTGAME.C"
+  },
+  {
+    "name": "show_help",
+    "va": 4258332,
+    "id": "sub_0040FA1C",
+    "dos_source": "dos-base\\SOURCE\\MJWMUT\\MUTGAME.C"
+  },
+  {
+    "name": "toggle_blurbs",
+    "va": 4260174,
+    "id": "sub_0041014E",
+    "dos_source": "dos-base\\SOURCE\\MJWMUT\\MUTGAME.C"
+  },
+  {
+    "name": "toggle_deaf",
+    "va": 4260283,
+    "id": "sub_004101BB",
+    "dos_source": "dos-base\\SOURCE\\MJWMUT\\MUTGAME.C"
+  },
+  {
+    "name": "show_score",
+    "va": 4260392,
+    "id": "sub_00410228",
+    "dos_source": "dos-base\\SOURCE\\MJWMUT\\MUTGAME.C"
+  },
+  {
+    "name": "buy_credits",
+    "va": 4260526,
+    "id": "sub_004102AE",
+    "dos_source": "dos-base\\SOURCE\\MJWMUT\\MUTGAME.C"
+  },
+  {
+    "name": "buy_ions",
+    "va": 4260973,
+    "id": "sub_0041046D",
+    "dos_source": "dos-base\\SOURCE\\MJWMUT\\MUTGAME.C"
+  },
+  {
+    "name": "cure_poison",
+    "va": 4261293,
+    "id": "sub_004105AD",
+    "dos_source": "dos-base\\SOURCE\\MJWMUT\\MUTGAME.C"
+  },
+  {
+    "name": "scan_year_slots",
+    "va": 4261524,
+    "id": "sub_00410694",
+    "dos_source": "dos-base\\SOURCE\\MJWMUT\\MUTGAME.C"
+  },
+  {
+    "name": "shop_sell_price",
+    "va": 4261621,
+    "id": "sub_004106F5",
+    "dos_source": "dos-base\\SOURCE\\MJWMUT\\MUTGAME.C"
+  },
+  {
+    "name": "find_command_by_name",
+    "va": 4261784,
+    "id": "sub_00410798",
+    "dos_source": "dos-base\\SOURCE\\MJWMUT\\MUTANTS.C"
+  },
+  {
+    "name": "init__mutants",
+    "va": 4261889,
+    "id": "sub_00410801",
+    "dos_source": "dos-base\\SOURCE\\MJWMUT\\MUTANTS.C"
+  },
+  {
+    "name": "mutants_logon",
+    "va": 4265685,
+    "id": "sub_004116D5",
+    "dos_source": "dos-base\\SOURCE\\MJWMUT\\MUTANTS.C"
+  },
+  {
+    "name": "mutants_hangup",
+    "va": 4265745,
+    "id": "sub_00411711",
+    "dos_source": "dos-base\\SOURCE\\MJWMUT\\MUTANTS.C"
+  },
+  {
+    "name": "mutants_midnight_cleanup",
+    "va": 4266006,
+    "id": "sub_00411816",
+    "dos_source": "dos-base\\SOURCE\\MJWMUT\\MUTANTS.C"
+  },
+  {
+    "name": "mutants_delete_account",
+    "va": 4267150,
+    "id": "sub_00411C8E",
+    "dos_source": "dos-base\\SOURCE\\MJWMUT\\MUTANTS.C"
+  },
+  {
+    "name": "mutants_shutdown",
+    "va": 4267593,
+    "id": "sub_00411E49",
+    "dos_source": "dos-base\\SOURCE\\MJWMUT\\MUTANTS.C"
+  },
+  {
+    "name": "mutants_input",
+    "va": 4267690,
+    "id": "sub_00411EAA",
+    "dos_source": "dos-base\\SOURCE\\MJWMUT\\MUTANTS.C"
+  },
+  {
+    "name": "main_menu_choice",
+    "va": 4269061,
+    "id": "sub_00412405",
+    "dos_source": "dos-base\\SOURCE\\MJWMUT\\MUTANTS.C"
+  },
+  {
+    "name": "show_information_text",
+    "va": 4269519,
+    "id": "sub_004125CF",
+    "dos_source": "dos-base\\SOURCE\\MJWMUT\\MUTANTS.C"
+  },
+  {
+    "name": "run_game_command",
+    "va": 4269555,
+    "id": "sub_004125F3",
+    "dos_source": "dos-base\\SOURCE\\MJWMUT\\MUTANTS.C"
+  },
+  {
+    "name": "draw_rip_main_menu",
+    "va": 4270344,
+    "id": "sub_00412908",
+    "dos_source": "dos-base\\SOURCE\\MJWMUT\\MUTANTS.C"
+  },
+  {
+    "name": "resetrip_command",
+    "va": 4270799,
+    "id": "sub_00412ACF",
+    "dos_source": "dos-base\\SOURCE\\MJWMUT\\MUTANTS.C"
+  },
+  {
+    "name": "echo_repeat_command",
+    "va": 4272280,
+    "id": "sub_00413098",
+    "dos_source": "dos-base\\SOURCE\\MJWMUT\\MUTANTS.C"
+  },
+  {
+    "name": "draw_rip_character_menu",
+    "va": 4272410,
+    "id": "sub_0041311A",
+    "dos_source": "dos-base\\SOURCE\\MJWMUT\\MUTANTS.C"
+  },
+  {
+    "name": "rip_command",
+    "va": 4273029,
+    "id": "sub_00413385",
+    "dos_source": "dos-base\\SOURCE\\MJWMUT\\MUTANTS.C"
+  },
+  {
+    "name": "open_game_file",
+    "va": 4273186,
+    "id": "sub_00413422",
+    "dos_source": "dos-base\\SOURCE\\MJWMUT\\MUTANTS.C"
+  },
+  {
+    "name": "sys_command",
+    "va": 4273340,
+    "id": "sub_004134BC",
+    "dos_source": "dos-base\\SOURCE\\MJWMUT\\MUTSYS.C"
+  },
+  {
+    "name": "list_sysop_commands",
+    "va": 4273675,
+    "id": "sub_0041360B",
+    "dos_source": "dos-base\\SOURCE\\MJWMUT\\MUTSYS.C"
+  },
+  {
+    "name": "sys_sale",
+    "va": 4273920,
+    "id": "sub_00413700",
+    "dos_source": "dos-base\\SOURCE\\MJWMUT\\MUTSYS.C"
+  },
+  {
+    "name": "sys_report",
+    "va": 4273991,
+    "id": "sub_00413747",
+    "dos_source": "dos-base\\SOURCE\\MJWMUT\\MUTSYS.C"
+  },
+  {
+    "name": "sys_kill",
+    "va": 4274279,
+    "id": "sub_00413867",
+    "dos_source": "dos-base\\SOURCE\\MJWMUT\\MUTSYS.C"
+  },
+  {
+    "name": "sys_barr",
+    "va": 4274585,
+    "id": "sub_00413999",
+    "dos_source": "dos-base\\SOURCE\\MJWMUT\\MUTSYS.C"
+  },
+  {
+    "name": "sys_spell",
+    "va": 4274810,
+    "id": "sub_00413A7A",
+    "dos_source": "dos-base\\SOURCE\\MJWMUT\\MUTSYS.C"
+  },
+  {
+    "name": "sys_trade",
+    "va": 4275004,
+    "id": "sub_00413B3C",
+    "dos_source": "dos-base\\SOURCE\\MJWMUT\\MUTSYS.C"
+  },
+  {
+    "name": "sys_maint",
+    "va": 4275475,
+    "id": "sub_00413D13",
+    "dos_source": "dos-base\\SOURCE\\MJWMUT\\MUTSYS.C"
+  },
+  {
+    "name": "sys_dark",
+    "va": 4275632,
+    "id": "sub_00413DB0",
+    "dos_source": "dos-base\\SOURCE\\MJWMUT\\MUTSYS.C"
+  },
+  {
+    "name": "sys_item",
+    "va": 4275749,
+    "id": "sub_00413E25",
+    "dos_source": "dos-base\\SOURCE\\MJWMUT\\MUTSYS.C"
+  },
+  {
+    "name": "sys_portal",
+    "va": 4276014,
+    "id": "sub_00413F2E",
+    "dos_source": "dos-base\\SOURCE\\MJWMUT\\MUTSYS.C"
+  },
+  {
+    "name": "sys_walk",
+    "va": 4276177,
+    "id": "sub_00413FD1",
+    "dos_source": "dos-base\\SOURCE\\MJWMUT\\MUTSYS.C"
+  },
+  {
+    "name": "sys_reset",
+    "va": 4276286,
+    "id": "sub_0041403E",
+    "dos_source": "dos-base\\SOURCE\\MJWMUT\\MUTSYS.C"
+  },
+  {
+    "name": "sys_edit",
+    "va": 4276525,
+    "id": "sub_0041412D",
+    "dos_source": "dos-base\\SOURCE\\MJWMUT\\MUTSYS.C"
+  },
+  {
+    "name": "sys_desc",
+    "va": 4277320,
+    "id": "sub_00414448",
+    "dos_source": "dos-base\\SOURCE\\MJWMUT\\MUTSYS.C"
+  },
+  {
+    "name": "sys_renew",
+    "va": 4277434,
+    "id": "sub_004144BA",
+    "dos_source": "dos-base\\SOURCE\\MJWMUT\\MUTSYS.C"
+  },
+  {
+    "name": "sys_gate",
+    "va": 4277523,
+    "id": "sub_00414513",
+    "dos_source": "dos-base\\SOURCE\\MJWMUT\\MUTSYS.C"
+  },
+  {
+    "name": "sys_boost",
+    "va": 4277915,
+    "id": "sub_0041469B",
+    "dos_source": "dos-base\\SOURCE\\MJWMUT\\MUTSYS.C"
+  },
+  {
+    "name": "send_rip_line",
+    "va": 4278032,
+    "id": "sub_00414710",
+    "dos_source": "dos-base\\SOURCE\\MJWMUT\\MUTRIP.C"
+  },
+  {
+    "name": "rip_is_on",
+    "va": 4278098,
+    "id": "sub_00414752",
+    "dos_source": "dos-base\\SOURCE\\MJWMUT\\MUTRIP.C"
+  },
+  {
+    "name": "turn_rip_off",
+    "va": 4278113,
+    "id": "sub_00414761",
+    "dos_source": "dos-base\\SOURCE\\MJWMUT\\MUTRIP.C"
+  },
+  {
+    "name": "init_rip",
+    "va": 4278130,
+    "id": "sub_00414772",
+    "dos_source": "dos-base\\SOURCE\\MJWMUT\\MUTRIP.C"
+  },
+  {
+    "name": "send_rip_reset_windows",
+    "va": 4278270,
+    "id": "sub_004147FE",
+    "dos_source": "dos-base\\SOURCE\\MJWMUT\\MUTRIP.C"
+  },
+  {
+    "name": "send_rip_text_window",
+    "va": 4278282,
+    "id": "sub_0041480A",
+    "dos_source": "dos-base\\SOURCE\\MJWMUT\\MUTRIP.C"
+  },
+  {
+    "name": "send_rip_viewport",
+    "va": 4278404,
+    "id": "sub_00414884",
+    "dos_source": "dos-base\\SOURCE\\MJWMUT\\MUTRIP.C"
+  },
+  {
+    "name": "send_rip_kill_fields",
+    "va": 4278509,
+    "id": "sub_004148ED",
+    "dos_source": "dos-base\\SOURCE\\MJWMUT\\MUTRIP.C"
+  },
+  {
+    "name": "send_rip_button",
+    "va": 4278521,
+    "id": "sub_004148F9",
+    "dos_source": "dos-base\\SOURCE\\MJWMUT\\MUTRIP.C"
+  },
+  {
+    "name": "send_rip_button_style",
+    "va": 4278647,
+    "id": "sub_00414977",
+    "dos_source": "dos-base\\SOURCE\\MJWMUT\\MUTRIP.C"
+  },
+  {
+    "name": "send_rip_rectangle",
+    "va": 4278792,
+    "id": "sub_00414A08",
+    "dos_source": "dos-base\\SOURCE\\MJWMUT\\MUTRIP.C"
+  },
+  {
+    "name": "send_rip_bar",
+    "va": 4278897,
+    "id": "sub_00414A71",
+    "dos_source": "dos-base\\SOURCE\\MJWMUT\\MUTRIP.C"
+  },
+  {
+    "name": "send_rip_move",
+    "va": 4279002,
+    "id": "sub_00414ADA",
+    "dos_source": "dos-base\\SOURCE\\MJWMUT\\MUTRIP.C"
+  },
+  {
+    "name": "send_rip_text",
+    "va": 4279081,
+    "id": "sub_00414B29",
+    "dos_source": "dos-base\\SOURCE\\MJWMUT\\MUTRIP.C"
+  },
+  {
+    "name": "send_rip_font_style",
+    "va": 4279137,
+    "id": "sub_00414B61",
+    "dos_source": "dos-base\\SOURCE\\MJWMUT\\MUTRIP.C"
+  },
+  {
+    "name": "send_rip_color",
+    "va": 4279229,
+    "id": "sub_00414BBD",
+    "dos_source": "dos-base\\SOURCE\\MJWMUT\\MUTRIP.C"
+  },
+  {
+    "name": "add_menu_button",
+    "va": 4279295,
+    "id": "sub_00414BFF",
+    "dos_source": "dos-base\\SOURCE\\MJWMUT\\MUTRIP.C"
+  },
+  {
+    "name": "clear_menu_buttons",
+    "va": 4279409,
+    "id": "sub_00414C71",
+    "dos_source": "dos-base\\SOURCE\\MJWMUT\\MUTRIP.C"
+  },
+  {
+    "name": "blank_menu_buttons",
+    "va": 4279433,
+    "id": "sub_00414C89",
+    "dos_source": "dos-base\\SOURCE\\MJWMUT\\MUTRIP.C"
+  },
+  {
+    "name": "send_rip_query",
+    "va": 4279464,
+    "id": "sub_00414CA8",
+    "dos_source": "dos-base\\SOURCE\\MJWMUT\\MUTRIP.C"
+  },
+  {
+    "name": "hatch_monster",
+    "va": 4279524,
+    "id": "sub_00414CE4",
+    "dos_source": "dos-base\\SOURCE\\MJWMUT\\MUTMON.C"
+  },
+  {
+    "name": "run_user_monsters",
+    "va": 4280906,
+    "id": "sub_0041524A",
+    "dos_source": "dos-base\\SOURCE\\MJWMUT\\MUTMON.C"
+  },
+  {
+    "name": "monster_clock_timer",
+    "va": 4281357,
+    "id": "sub_0041540D",
+    "dos_source": "dos-base\\SOURCE\\MJWMUT\\MUTMON.C"
+  },
+  {
+    "name": "monster_get_item",
+    "va": 4282196,
+    "id": "sub_00415754",
+    "dos_source": "dos-base\\SOURCE\\MJWMUT\\MUTMON.C"
+  },
+  {
+    "name": "monster_drop_item",
+    "va": 4282363,
+    "id": "sub_004157FB",
+    "dos_source": "dos-base\\SOURCE\\MJWMUT\\MUTMON.C"
+  },
+  {
+    "name": "monster_wander_pick_target",
+    "va": 4282496,
+    "id": "sub_00415880",
+    "dos_source": "dos-base\\SOURCE\\MJWMUT\\MUTMON.C"
+  },
+  {
+    "name": "monster_walk_to_user",
+    "va": 4282951,
+    "id": "sub_00415A47",
+    "dos_source": "dos-base\\SOURCE\\MJWMUT\\MUTMON.C"
+  },
+  {
+    "name": "monster_flee_from_user",
+    "va": 4283411,
+    "id": "sub_00415C13",
+    "dos_source": "dos-base\\SOURCE\\MJWMUT\\MUTMON.C"
+  },
+  {
+    "name": "monster_attack_or_wield",
+    "va": 4283755,
+    "id": "sub_00415D6B",
+    "dos_source": "dos-base\\SOURCE\\MJWMUT\\MUTMON.C"
+  },
+  {
+    "name": "monster_take_off_armour",
+    "va": 4284317,
+    "id": "sub_00415F9D",
+    "dos_source": "dos-base\\SOURCE\\MJWMUT\\MUTMON.C"
+  },
+  {
+    "name": "monster_wear_armour",
+    "va": 4284546,
+    "id": "sub_00416082",
+    "dos_source": "dos-base\\SOURCE\\MJWMUT\\MUTMON.C"
+  },
+  {
+    "name": "monster_convert_item",
+    "va": 4284821,
+    "id": "sub_00416195",
+    "dos_source": "dos-base\\SOURCE\\MJWMUT\\MUTMON.C"
+  },
+  {
+    "name": "monster_cast_spell",
+    "va": 4285019,
+    "id": "sub_0041625B",
+    "dos_source": "dos-base\\SOURCE\\MJWMUT\\MUTMON.C"
+  },
+  {
+    "name": "monster_freed_confused",
+    "va": 4285166,
+    "id": "sub_004162EE",
+    "dos_source": "dos-base\\SOURCE\\MJWMUT\\MUTMON.C"
+  },
+  {
+    "name": "monster_heal_itself",
+    "va": 4285398,
+    "id": "sub_004163D6",
+    "dos_source": "dos-base\\SOURCE\\MJWMUT\\MUTMON.C"
+  },
+  {
+    "name": "monster_show_mood",
+    "va": 4285458,
+    "id": "sub_00416412",
+    "dos_source": "dos-base\\SOURCE\\MJWMUT\\MUTMON.C"
+  },
+  {
+    "name": "monster_point_staff",
+    "va": 4285609,
+    "id": "sub_004164A9",
+    "dos_source": "dos-base\\SOURCE\\MJWMUT\\MUTMON.C"
+  },
+  {
+    "name": "monster_tune_pace",
+    "va": 4286273,
+    "id": "sub_00416741",
+    "dos_source": "dos-base\\SOURCE\\MJWMUT\\MUTMON.C"
+  },
+  {
+    "name": "monster_listed_turn",
+    "va": 4286358,
+    "id": "sub_00416796",
+    "dos_source": "dos-base\\SOURCE\\MJWMUT\\MUTMON.C"
+  },
+  {
+    "name": "monster_escape_master",
+    "va": 4287241,
+    "id": "sub_00416B09",
+    "dos_source": "dos-base\\SOURCE\\MJWMUT\\MUTMON.C"
+  },
+  {
+    "name": "monster_portal_defender",
+    "va": 4287476,
+    "id": "sub_00416BF4",
+    "dos_source": "dos-base\\SOURCE\\MJWMUT\\MUTMON.C"
+  },
+  {
+    "name": "set_command_table_sizes",
+    "va": 4198688,
+    "id": "sub_00401120",
+    "dos_source": "dos-base\\SOURCE\\MJWMUT\\MUTDATA.C"
+  }
+]

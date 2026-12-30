@@ -1,0 +1,1849 @@
+{
+  "renames": {
+    "sub_00401140": "article_for_word",
+    "sub_004011B4": "signed_two_digits",
+    "sub_00401419": "shop_price_percent",
+    "sub_00401658": "item_rating",
+    "sub_00401986": "find_spell_by_name",
+    "article_for_word": "article_for_word_call",
+    "signed_two_digits": "signed_two_digits_call",
+    "shop_price_percent": "shop_price_percent_call",
+    "item_rating": "item_rating_call",
+    "find_spell_by_name": "find_spell_by_name_call",
+    "sub_00401253": "room_key_text_call",
+    "sub_00417456": "memset_call",
+    "sub_004174B0": "strncpy_call",
+    "sub_004174DA": "toupper_call",
+    "sub_004174E0": "strcpy_call",
+    "sub_0041752E": "dfa_query_call",
+    "sub_00417546": "dfa_get_absolute_lock_call",
+    "sub_00417576": "dfa_set_block_call",
+    "sub_0041757C": "dfa_absolute_position_call",
+    "sub_0041759A": "show_console_status_call",
+    "sub_00417600": "same_as_call",
+    "sub_00417606": "same_in_call",
+    "sub_00417618": "format_text_call",
+    "g_4196a4": "spell_table_view",
+    "g_419de4": "article_vowels",
+    "g_419de9": "empty_utility_text",
+    "g_419dea": "decimal_number_format_view",
+    "g_419e02": "empty_status_text",
+    "g_419e0a": "unowned_shop_text",
+    "g_41a648": "game_text_base",
+    "g_41b440": "menu_text_base",
+    "g_41c7b8": "item_count_view",
+    "g_41d8a8": "current_player_view",
+    "g_41db58": "item_table_view",
+    "g_41db60": "shop_key_view",
+    "g_41db6a": "shop_owner_view",
+    "g_41dbd8": "shop_markup_view",
+    "g_41dbdc": "shop_markdown_view",
+    "g_41dcb8": "default_markup_view",
+    "g_41dcbc": "default_markdown_view",
+    "g_41e05c": "shop_file_view",
+    "g_41e220": "utility_text_buffer",
+    "g_41e248": "article_buffer",
+    "g_41e24c": "signed_number_buffer",
+    "g_4204a0": "map_input_line",
+    "g_4204f0": "stripped_line_buffer",
+    "g_421a7c": "monster_hatch_candidates",
+    "g_422a1c": "registration_message_buffer",
+    "g_422a80": "registration_heading_buffer",
+    "g_422ae4": "registration_text_buffer",
+    "g_422af8": "registration_record",
+    "g_422b16": "registration_record_key",
+    "g_422b30": "demo_days_used",
+    "g_422b34": "registration_record_status",
+    "g_422b38": "registration_lookup_key",
+    "g_422b54": "registration_result",
+    "g_041d8a8": "current_player_view_2",
+    "g_0041d8a8": "current_player_view_3",
+    "g_00041d8a8": "current_player_view_4",
+    "g_000041d8a8": "current_player_view_5",
+    "g_0000041d8a8": "current_player_view_6",
+    "g_00000041d8a8": "current_player_view_7",
+    "g_000000041d8a8": "current_player_view_8",
+    "g_0000000041d8a8": "current_player_view_9",
+    "g_00000000041d8a8": "current_player_view_10",
+    "g_000000000041d8a8": "current_player_view_11",
+    "g_0000000000041d8a8": "current_player_view_12",
+    "str_0041802a": "text_terminator",
+    "str_00418104": "text_0_2",
+    "str_00418194": "text_spell",
+    "str_00418208": "text_terminator_2",
+    "str_004183b8": "text_combat_4",
+    "str_00418664": "text_items_3",
+    "str_0041912a": "text_r",
+    "str_0041928e": "text_3",
+    "str_004193f2": "text_1",
+    "str_0041955e": "text_o",
+    "str_00419795": "text_2",
+    "str_00419bd5": "text_n",
+    "str_00419de9": "text_terminator_3",
+    "str_00419dea": "text_number",
+    "str_00419dec": "text_terminator_4",
+    "str_00419ded": "text_aeiou",
+    "str_00419df3": "text_bcdmnprstz",
+    "str_00419dfe": "text_ing",
+    "str_00419e08": "text_9",
+    "str_00419e0a": "text_village_shop",
+    "str_00419e17": "text_terminator_5",
+    "str_00419e19": "text_number_text_level_number_year_number_number_number",
+    "str_00419e45": "text_dead_number_day_s_left",
+    "str_00419e5c": "text_type_bury_class_number_to_reset_a_player",
+    "str_00419e8a": "text_text",
+    "str_00419e8d": "text_1_31m",
+    "str_00419e95": "text_1_37m",
+    "str_00419e9d": "text_text_text",
+    "str_00419ea6": "text_1_33m",
+    "str_00419eae": "text_what",
+    "str_00419eb5": "text_terminator_6",
+    "str_00419ec0": "text_combat",
+    "str_00419ec7": "text_text_text_s_text_text",
+    "str_00419ed7": "text_text_has_slain",
+    "str_00419ee6": "text_text_2",
+    "str_00419eea": "text_text_3",
+    "str_00419eee": "text_south",
+    "str_00419ef3": "text_terminator_7",
+    "str_00419ef5": "text_north",
+    "str_00419efc": "text_west",
+    "str_00419f02": "text_east",
+    "str_00419f08": "text_number_2",
+    "str_00419f0c": "text_text_4",
+    "str_00419f0e": "text_terminator_8",
+    "str_00419f13": "text_character_character_character",
+    "str_00419f15": "text_character_character_2",
+    "str_00419f17": "text_character_4",
+    "str_00419f1a": "text_south_2",
+    "str_00419f20": "text_north_2",
+    "str_00419f26": "text_west_2",
+    "str_00419f2b": "text_east_2",
+    "str_00419f30": "text_loud",
+    "str_00419f35": "text_far",
+    "str_00419f3a": "text_faint",
+    "str_00419f40": "text_you_regain_your_strength",
+    "str_00419f5f": "text_no_spell_memorized",
+    "str_00419f73": "text_text_5",
+    "str_00419f78": "text_casted",
+    "str_00419f80": "text_ready",
+    "str_00419f87": "text_memorizing_number",
+    "str_00419f97": "text_text_text_is_falling_from_text_s_body",
+    "str_00419fbc": "text_post",
+    "str_00419fc1": "text_number_riblets_have_been_added_to_your_bank_balance",
+    "str_00419ff3": "text_text_6",
+    "str_00419ff7": "text_you_see_rubble_everywhere",
+    "str_0041a012": "text_crumbling_buildings_surround_you",
+    "str_0041a034": "text_you_re_in_an_abandoned_building",
+    "str_0041a055": "text_the_two_moons_are_rising_above",
+    "str_0041a075": "text_you_hear_volcanoes_erupt_in_the_distance",
+    "str_0041a09f": "text_you_feel_a_cold_breeze",
+    "str_0041a0b7": "text_graffiti_lines_the_city_walls",
+    "str_0041a0d6": "text_relics_of_the_war_line_the_streets",
+    "str_0041a0fa": "text_broken_lamp_posts_line_the_streets",
+    "str_0041a11e": "text_the_street_is_cracked_here",
+    "str_0041a13a": "text_you_re_in_a_wrecked_building",
+    "str_0041a158": "text_an_old_hydro_line_has_fallen_here",
+    "str_0041a17b": "text_broken_glass_covers_the_road",
+    "str_0041a199": "text_the_wind_is_whistling_through_open_windows",
+    "str_0041a1c5": "text_an_eerie_calm_settles_in_the_distance",
+    "str_0041a1ec": "text_city_trading_centre",
+    "str_0041a200": "text_you_re_in_a_maintenance_shop",
+    "str_0041a21e": "text_mutant_error",
+    "str_0041a22b": "text_mutants_cant_save_player",
+    "str_0041a245": "text_for_sale",
+    "str_0041a24c": "text_e",
+    "str_0041a24e": "text_a_sign_reads_for_sale_number",
+    "str_0041a26b": "text_your_text_has_been_punished_for_exiting_the_last",
+    "str_0041a2bc": "text_telepathic_blurb_text",
+    "str_0041a2d6": "text_hashing_error_illegal_member_to_hash_array",
+    "str_0041a302": "text_satan",
+    "str_0041a308": "text_number_character_number",
+    "str_0041a30f": "text_an",
+    "str_0041a312": "text_good",
+    "str_0041a31d": "text_text_text_has_just_arrived_into_this_world",
+    "str_0041a344": "text_terminator_9",
+    "str_0041a34e": "text_terminator_10",
+    "str_0041a358": "text_terminator_11",
+    "str_0041a362": "text_terminator_12",
+    "str_0041a36c": "text_terminator_13",
+    "str_0041a376": "text_terminator_14",
+    "str_0041a380": "text_terminator_15",
+    "str_0041a38a": "text_terminator_16",
+    "str_0041a394": "text_terminator_17",
+    "str_0041a39e": "text_terminator_18",
+    "str_0041a3a8": "text_terminator_19",
+    "str_0041a3b2": "text_terminator_20",
+    "str_0041a3bc": "text_terminator_21",
+    "str_0041a3c6": "text_terminator_22",
+    "str_0041a3d1": "text_terminator_23",
+    "str_0041a3dc": "text_terminator_24",
+    "str_0041a3e7": "text_terminator_25",
+    "str_0041a3f2": "text_terminator_26",
+    "str_0041a3fd": "text_terminator_27",
+    "str_0041a408": "text_terminator_28",
+    "str_0041a413": "text_terminator_29",
+    "str_0041a41e": "text_terminator_30",
+    "str_0041a429": "text_terminator_31",
+    "str_0041a434": "text_terminator_32",
+    "str_0041a43f": "text_terminator_33",
+    "str_0041a44a": "text_terminator_34",
+    "str_0041a455": "text_terminator_35",
+    "str_0041a460": "text_terminator_36",
+    "str_0041a46b": "text_terminator_37",
+    "str_0041a478": "text_terminator_38",
+    "str_0041a485": "text_terminator_39",
+    "str_0041a491": "text_terminator_40",
+    "str_0041a49d": "text_text_text_2",
+    "str_0041a4a2": "text_text_text_3",
+    "str_0041a4a8": "text_please_answer_the_above_math_question_we_do_this",
+    "str_0041a4ef": "text_you_are_on_the_other_end_of_the_computer",
+    "str_0041a52b": "text_answer_the_question_by_typing_an_answer_for_example",
+    "str_0041a56a": "text_you_would_enter_an_4",
+    "str_0041a588": "text_his",
+    "str_0041a58c": "text_her",
+    "str_0041a590": "text_character",
+    "str_0041a593": "text_number_3",
+    "str_0041a597": "text_number_4",
+    "str_0041a59a": "text_cas",
+    "str_0041a59e": "text_text_is_the_year_number_a_d",
+    "str_0041a5b4": "text_terminator_41",
+    "str_0041a5b6": "text_for_some_reason_you_can_t_search_text",
+    "str_0041a5dc": "text_text_is",
+    "str_0041a5e3": "text_right_here",
+    "str_0041a5f0": "text_number_east",
+    "str_0041a5fa": "text_number_west",
+    "str_0041a604": "text_number_north",
+    "str_0041a60f": "text_number_south",
+    "str_0041a61a": "text_for_some_reason_you_can_t_find_text",
+    "str_0041a640": "text_his_2",
+    "str_0041a644": "text_her_2",
+    "str_0041a648": "text_you_get_thrown_back",
+    "str_0041a65c": "text_terminator_42",
+    "str_0041a65d": "text_terminator_43",
+    "str_0041a65e": "text_a_magical_force_strikes_you_and_throws_you_back",
+    "str_0041a694": "text_you_get_the_feeling_you_should_leave",
+    "str_0041a6bf": "text_north_3",
+    "str_0041a6ce": "text_y",
+    "str_0041a6cf": "text_terminator_44",
+    "str_0041a6d1": "text_character_2",
+    "str_0041a6d5": "text_m_maintenance_shop_t_trading_center_roadway",
+    "str_0041a705": "text_text_text_has_just_dematerialized_from_this_world",
+    "str_0041a734": "text_number_5",
+    "str_0041a737": "text_the_text",
+    "str_0041a73b": "text_text_16",
+    "str_0041a73f": "text_a_human",
+    "str_0041a747": "text_text_text_4",
+    "str_0041a749": "text_text_17",
+    "str_0041a74c": "text_you_re_looking_text",
+    "str_0041a762": "text_text_text_5",
+    "str_0041a770": "text_text_compass_number_e_number_n",
+    "str_0041a788": "text_1_32m",
+    "str_0041a790": "text_text_text_text_open_gate",
+    "str_0041a7a6": "text_1_33m_2",
+    "str_0041a7ae": "text_1_36m",
+    "str_0041a7b6": "text_text_text_text_wall_of_ice",
+    "str_0041a7ce": "text_text_text_text_closed_gate",
+    "str_0041a7e6": "text_text_text_text_ion_force_field",
+    "str_0041a802": "text_text_text_text_area_continues",
+    "str_0041a81d": "text_terminator_45",
+    "str_0041a820": "text_who",
+    "str_0041a824": "text_and",
+    "str_0041a829": "text_are_here_with_you",
+    "str_0041a83d": "text_is_here",
+    "str_0041a847": "text_to_the",
+    "str_0041a850": "text_terminator_46",
+    "str_0041a855": "text_text_s",
+    "str_0041a858": "text_terminator_47",
+    "str_0041a85b": "text_text_7",
+    "str_0041a860": "text_text_8",
+    "str_0041a865": "text_text_name_text_text_text",
+    "str_0041a878": "text_text_exhaustion_text_number",
+    "str_0041a893": "text_text_str_text_number_text_int_text_number_text",
+    "str_0041a8c3": "text_text_dex_text_number_text_con_text_number_text",
+    "str_0041a8f3": "text_text_hit_points_text_number_number",
+    "str_0041a913": "text_text_poisoned",
+    "str_0041a920": "text_text_exp_points_text_text_text_level_text_number",
+    "str_0041a94a": "text_number_6",
+    "str_0041a94e": "text_text_riblets_text_text",
+    "str_0041a968": "text_text_ions_text_text",
+    "str_0041a982": "text_text_wearing_armor",
+    "str_0041a995": "text_text_text_6",
+    "str_0041a99b": "text_text_nothing",
+    "str_0041a99d": "text_nothing",
+    "str_0041a9a6": "text_text_armour_class_text_number",
+    "str_0041a9bf": "text_text_ready_to_combat_text_text",
+    "str_0041a9db": "text_text_summoned_text_text",
+    "str_0041a9f7": "text_text_ready_to_combat_text_no_one",
+    "str_0041aa14": "text_text_readied_spell_text",
+    "str_0041aa2a": "text_text_year_a_d_text_number",
+    "str_0041aa43": "text_inv",
+    "str_0041aa47": "text_number_7",
+    "str_0041aa4d": "text_his_3",
+    "str_0041aa51": "text_her_3",
+    "str_0041aa55": "text_items",
+    "str_0041aa5b": "text_text_dropped_text_text",
+    "str_0041aa6e": "text_egg",
+    "str_0041aa72": "text_hey_eggs_are_poisonous",
+    "str_0041aa8c": "text_0",
+    "str_0041aa8f": "text_the_text_text_s_text_text",
+    "str_0041aaa4": "text_text_number",
+    "str_0041aab1": "text_you_don_t_have_the_strength_to_put_that",
+    "str_0041aade": "text_store",
+    "str_0041aae4": "text_mutant_players_have_been_known_to_explode_by_doing",
+    "str_0041ab1e": "text_a_little_expensive_don_t_you_think",
+    "str_0041ab43": "text_for_sale_by_owner_number",
+    "str_0041ab5b": "text_village_shop_2",
+    "str_0041ab68": "text_text_sold_one_of_your_stores_a_text_for",
+    "str_0041ab93": "text_credits",
+    "str_0041ab9b": "text_ions",
+    "str_0041aba0": "text_for_sale_2",
+    "str_0041aba9": "text_text_has_purchased_one_of_your_stores",
+    "str_0041abce": "text_post_2",
+    "str_0041abd3": "text_store_owned_by",
+    "str_0041abe3": "text_text_purchased_a_text_for_number",
+    "str_0041ac00": "text_it_s_too_heavy_to_carry",
+    "str_0041ac1a": "text_drop",
+    "str_0041ac1f": "text_number_text_text",
+    "str_0041ac32": "text_owned_by_text",
+    "str_0041ac47": "text_owned_by_village",
+    "str_0041ac61": "text_number_text",
+    "str_0041ac69": "text_stock_report",
+    "str_0041ac84": "text_number_text_2",
+    "str_0041ac8f": "text_no_inventory",
+    "str_0041ac9d": "text_terminator_48",
+    "str_0041aca0": "text_player_not_found_dun_error_2402",
+    "str_0041acc1": "text_text_text_s",
+    "str_0041acca": "text_understood",
+    "str_0041acd7": "text_number_text_ready_for_ressurection",
+    "str_0041acf8": "text_player_not_found_dun_error_2334",
+    "str_0041ad17": "text_4",
+    "str_0041ad19": "text_player_not_found_dun_error_2348",
+    "str_0041ad38": "text_8",
+    "str_0041ad3a": "text_you_re_healed_to_the_maximum",
+    "str_0041ad59": "text_text_s_body_is_glowing",
+    "str_0041ad70": "text_hey_you_re_dead",
+    "str_0041ad83": "text_hey_this_year_is_a_safe_ground_you_can",
+    "str_0041adbd": "text_this_class_does_not_have_theiving_abilities",
+    "str_0041adeb": "text_character_3",
+    "str_0041adee": "text_you_suffer_number_hit_points_of_damage_and_ion",
+    "str_0041ae24": "text_village_shop_3",
+    "str_0041ae32": "text_has_stolen_cash_from_one_of_your_stores",
+    "str_0041ae5c": "text_has_stolen_an_item_from_one_of_your_stores",
+    "str_0041ae89": "text_you_telepathically_send_the_message",
+    "str_0041aeaf": "text_hey_you_don_t_own_this_store",
+    "str_0041aecf": "text_you_can_t_remove_less_then_30_000_ions",
+    "str_0041af15": "text_year_relative_worth",
+    "str_0041af41": "text_character_character",
+    "str_0041af46": "text_character_character_character_2",
+    "str_0041af4d": "text_number_a_d_east_number_north_number_text",
+    "str_0041af78": "text_number_a_d_not_available_text",
+    "str_0041afa3": "text_you_don_t_have_any_stores_established",
+    "str_0041afcb": "text_text_player_score_net_worth",
+    "str_0041b006": "text_text_9",
+    "str_0041b041": "text_ml",
+    "str_0041b04c": "text_text_text_text_text",
+    "str_0041b067": "text_text_keywords",
+    "str_0041b075": "text_text_text_7",
+    "str_0041b086": "text_talking",
+    "str_0041b08e": "text_moving",
+    "str_0041b095": "text_strategy",
+    "str_0041b09e": "text_class",
+    "str_0041b0a4": "text_text_class_name_text_text",
+    "str_0041b0ba": "text_text_strength_text_number",
+    "str_0041b0d3": "text_text_intellengence_text_number",
+    "str_0041b0ec": "text_text_wisdom_text_number",
+    "str_0041b105": "text_text_dexterity_text_number",
+    "str_0041b11e": "text_text_constitution_text_number",
+    "str_0041b137": "text_text_charisma_text_number",
+    "str_0041b150": "text_text_ion_consumption_text_number",
+    "str_0041b169": "text_text_level_exp_str_int_wis_dex_con_cha",
+    "str_0041b1ad": "text_text_number_2",
+    "str_0041b1b8": "text_text_10",
+    "str_0041b1bf": "text_number_8",
+    "str_0041b1ca": "text_text_text_8",
+    "str_0041b1d3": "text_text_casting_cost_text_text_ions",
+    "str_0041b1ee": "text_ions_2",
+    "str_0041b1f3": "text_text_maintenance_cost_text_text_ions_second",
+    "str_0041b21d": "text_incomming_blurbs_text",
+    "str_0041b232": "text_on",
+    "str_0041b235": "text_off",
+    "str_0041b239": "text_text_deaf",
+    "str_0041b243": "text_you_re_now",
+    "str_0041b24f": "text_you_re_no_longer",
+    "str_0041b261": "text_credit",
+    "str_0041b268": "text_the_shop_keeper_just_laughs_at_you",
+    "str_0041b28d": "text_mutants_text_bought_number_credits_mutants",
+    "str_0041b2b3": "text_s",
+    "str_0041b2b5": "text_credits_2",
+    "str_0041b2bd": "text_ion",
+    "str_0041b2c1": "text_you_can_t_buy_that_many_ions_at_once",
+    "str_0041b2f7": "text_sorry_that_would_cost_you_a_ridiculous_amount",
+    "str_0041b327": "text_number_number",
+    "str_0041b440": "text_mjwmut_mdf",
+    "str_0041b44a": "text_terminator_49",
+    "str_0041b44b": "text_mjwmutx_mcv",
+    "str_0041b457": "text_mjwmutr_dat",
+    "str_0041b463": "text_mjwmuts_dat",
+    "str_0041b46f": "text_mjwmutpl_dat",
+    "str_0041b47c": "text_mjwmutlo_dat",
+    "str_0041b489": "text_mjwmuthi_dat",
+    "str_0041b496": "text_mjwmuti_dat",
+    "str_0041b4a2": "text_mjwmutm_dat",
+    "str_0041b4ae": "text_no_monsters_on_file",
+    "str_0041b4c2": "text_cannot_find_first_monster_record",
+    "str_0041b4e3": "text_no_items_on_file",
+    "str_0041b4f4": "text_cannot_find_first_item_record",
+    "str_0041b512": "text_mjwmut_ixx",
+    "str_0041b51b": "text_x",
+    "str_0041b51d": "text_rb",
+    "str_0041b520": "text_mutants_cannot_find_mutmap_ixx",
+    "str_0041b53e": "text_x_2",
+    "str_0041b540": "text_character_character_character_3",
+    "str_0041b548": "text_mutants_4_00",
+    "str_0041b555": "text_55394939",
+    "str_0041b55e": "text_1_36m_2",
+    "str_0041b566": "text_mutants_cleanup",
+    "str_0041b576": "text_village_shop_4",
+    "str_0041b584": "text_for_sale_3",
+    "str_0041b58d": "text_power_of_sale_number",
+    "str_0041b5a1": "text_one_of_your_stores_could_not_meet_its_tax",
+    "str_0041b5d8": "text_your_text_has_been_buried_and_layed_to_rest",
+    "str_0041b603": "text_mutants_cleanup_done",
+    "str_0041b619": "text_bury",
+    "str_0041b61e": "text_text_text_has_just_arrived_into_this_world_2",
+    "str_0041b645": "text_sorry_this_demo_has_expired",
+    "str_0041b663": "text_please_tell_your_sysop_how_much_you_enjoy_mutants",
+    "str_0041b697": "text_and_ask_him_her_to_register_this_great_game",
+    "str_0041b6c5": "text_last",
+    "str_0041b6ca": "text_hey_you_re_dead_2",
+    "str_0041b6e3": "text_whoops_since_this_is_only_a_demo_you_can",
+    "str_0041b718": "text_a_maximum_of_400000_points_please_ask_your_sysop",
+    "str_0041b74e": "text_register_this_great_game_so_that_you_d_be",
+    "str_0041b785": "text_the_full_benifits_of_the_real_mutants",
+    "str_0041b7ad": "text_text_11",
+    "str_0041b7b0": "text_1_37m_2",
+    "str_0041b7b8": "text_mutants_v3_10a",
+    "str_0041b7c8": "text_c_1991_94_majorware_inc",
+    "str_0041b7e3": "text_play_mutants",
+    "str_0041b7f1": "text_p",
+    "str_0041b7f2": "text_m",
+    "str_0041b7f5": "text_information",
+    "str_0041b801": "text_i_m",
+    "str_0041b805": "text_high_scores",
+    "str_0041b811": "text_h_m",
+    "str_0041b815": "text_mutantlink",
+    "str_0041b820": "text_s_m",
+    "str_0041b824": "text_whats_new",
+    "str_0041b82f": "text_w_m",
+    "str_0041b833": "text_exit",
+    "str_0041b838": "text_x_m",
+    "str_0041b83c": "text_inventory",
+    "str_0041b846": "text_inv_m",
+    "str_0041b84c": "text_items_2",
+    "str_0041b852": "text_ite_m",
+    "str_0041b854": "text_e_m",
+    "str_0041b858": "text_who_s_around",
+    "str_0041b865": "text_who_m",
+    "str_0041b86b": "text_stat",
+    "str_0041b870": "text_sta_m",
+    "str_0041b876": "text_get_item",
+    "str_0041b87f": "text_get",
+    "str_0041b884": "text_point_staff",
+    "str_0041b890": "text_point",
+    "str_0041b897": "text_combat_2",
+    "str_0041b89e": "text_combat_3",
+    "str_0041b8a6": "text_wield_item",
+    "str_0041b8b1": "text_wield",
+    "str_0041b8b8": "text_heal_yourself",
+    "str_0041b8c6": "text_heal_m",
+    "str_0041b8cd": "text_look",
+    "str_0041b8d2": "text_look_m",
+    "str_0041b8d9": "text_travel",
+    "str_0041b8e0": "text_travel_2",
+    "str_0041b8e8": "text_convert",
+    "str_0041b8f0": "text_convert_2",
+    "str_0041b8f9": "text_east_3",
+    "str_0041b8fe": "text_east_4",
+    "str_0041b904": "text_north_4",
+    "str_0041b90a": "text_north_5",
+    "str_0041b911": "text_south_3",
+    "str_0041b917": "text_south_4",
+    "str_0041b91e": "text_west_3",
+    "str_0041b923": "text_west_4",
+    "str_0041b929": "text_repeat_cmd",
+    "str_0041b934": "text_last_m",
+    "str_0041b943": "text_5",
+    "str_0041b945": "text_6",
+    "str_0041b947": "text_7",
+    "str_0041b94d": "text_n_m",
+    "str_0041b951": "text_w",
+    "str_0041b957": "text_resetrip_m",
+    "str_0041b964": "text_rip_off_m",
+    "str_0041b96e": "text_smf",
+    "str_0041b974": "text_repeat_command",
+    "str_0041b989": "text_select",
+    "str_0041b990": "text_bury_2",
+    "str_0041b995": "text_thief",
+    "str_0041b99b": "text_1_m",
+    "str_0041b99f": "text_priest",
+    "str_0041b9a6": "text_2_m",
+    "str_0041b9aa": "text_wizard",
+    "str_0041b9b1": "text_3_m",
+    "str_0041b9b5": "text_warrior",
+    "str_0041b9bd": "text_4_m",
+    "str_0041b9c1": "text_mage",
+    "str_0041b9c6": "text_5_m",
+    "str_0041b9ca": "text_redisplay",
+    "str_0041b9d4": "text_m_2",
+    "str_0041b9d8": "text_bury_thief",
+    "str_0041b9e3": "text_bury_1_m_m",
+    "str_0041b9ef": "text_bury_priest",
+    "str_0041b9fb": "text_bury_2_m_m",
+    "str_0041ba07": "text_bury_wizard",
+    "str_0041ba13": "text_bury_3_m_m",
+    "str_0041ba1f": "text_bury_warrior",
+    "str_0041ba2c": "text_bury_4_m_m",
+    "str_0041ba38": "text_bury_mage",
+    "str_0041ba42": "text_bury_5_m",
+    "str_0041ba4b": "text_type_rip_on_to_return_to_rip_mode",
+    "str_0041ba6f": "text_text_text_9",
+    "str_0041ba78": "text_type_sys_for_a_list_of_sysop_commands",
+    "str_0041baa0": "text_type_sys_command_for_help_on_any_of_these",
+    "str_0041bad9": "text_terminator_50",
+    "str_0041badb": "text_text_text_10",
+    "str_0041bae2": "text_1_33m_3",
+    "str_0041baea": "text_ok_this_area_is_now_for_sale",
+    "str_0041bb09": "text_owned_by_text_2",
+    "str_0041bb19": "text_number_9",
+    "str_0041bb1d": "text_consider_text_dead",
+    "str_0041bb30": "text_you_already_have_that_spell",
+    "str_0041bb4e": "text_spell_added",
+    "str_0041bb5c": "text_village_shop_5",
+    "str_0041bb69": "text_trading_room_not_found_on_file",
+    "str_0041bb89": "text_city_trading_centre_2",
+    "str_0041bb9d": "text_you_re_in_a_maintenance_shop_2",
+    "str_0041bbbb": "text_you_smell_dead_fish_everywhere",
+    "str_0041bbdb": "text_number_10",
+    "str_0041bbde": "text_walking_through_walls_text",
+    "str_0041bbf9": "text_on_2",
+    "str_0041bbfc": "text_off_2",
+    "str_0041bc00": "text_terminator_51",
+    "str_0041bc02": "text_str",
+    "str_0041bc06": "text_int",
+    "str_0041bc0a": "text_wis",
+    "str_0041bc0e": "text_dex",
+    "str_0041bc12": "text_con",
+    "str_0041bc16": "text_cha",
+    "str_0041bc1a": "text_hit",
+    "str_0041bc1e": "text_mhp",
+    "str_0041bc22": "text_lev",
+    "str_0041bc26": "text_exp",
+    "str_0041bc2a": "text_rib",
+    "str_0041bc2e": "text_ion_2",
+    "str_0041bc32": "text_there_is_no_room_on_the_other_side",
+    "str_0041bc57": "text_booster_is_set_to_text",
+    "str_0041bc6d": "text_booster_now_set_to_text",
+    "str_0041bcdc": "text_rip_not_initialized_use_initrip",
+    "str_0041bcfd": "text_terminator_52",
+    "str_0041bcfe": "text_text_12",
+    "str_0041bd02": "text_0123456789abcdefghijklmnopqrstuvwxyz",
+    "str_0041bd27": "text_rip_initialized_more_than_once",
+    "str_0041bd47": "text_terminator_53",
+    "str_0041bd4b": "text_w_text_text_text_text_1_text",
+    "str_0041bd5a": "text_number_11",
+    "str_0041bd5d": "text_v_text_text_text_text",
+    "str_0041bd69": "text_1k",
+    "str_0041bd6e": "text_1u_text_text_text_text_0000_text_text",
+    "str_0041bd87": "text_1b3c0k02010q030e000f08_text_0000000000003c_y00000100",
+    "str_0041bdba": "text_1b00000200lc030f000f08_text_00000f07000000",
+    "str_0041bde3": "text_1b0a0a020302020e000f08_text_00000000000008",
+    "str_0041be0c": "text_b_text_text_text_text",
+    "str_0041be18": "text_r_text_text_text_text",
+    "str_0041be24": "text_m_text_text",
+    "str_0041be2c": "text_t_text",
+    "str_0041be32": "text_y_text_text_text_00",
+    "str_0041be3e": "text_c_text",
+    "str_0041be44": "text_text_m",
+    "str_0041be49": "text_rmf",
+    "str_0041be4f": "text_1_character_0000_text",
+    "str_0041beb0": "text_character_character_character_4",
+    "str_0041beb8": "text_text_number_3",
+    "str_0041bebb": "text_number_13",
+    "str_0041bebe": "text_text_says_awaiting_your_command_master_text",
+    "str_0041beea": "text_get_2",
+    "str_0041beee": "text_drop_2",
+    "str_0041bef3": "text_text_13",
+    "str_0041bef7": "text_text_s_2",
+    "str_0041befc": "text_text_14",
+    "str_0041bf01": "text_text_15",
+    "str_0041bf06": "text_text_text_s_text_text_2",
+    "str_0041bf17": "text_text_has_anyone_seen_text",
+    "str_0041bf30": "text_text_screams_get_away_from_me_text",
+    "str_0041bf55": "text_the_text_text_you",
+    "str_0041bf65": "text_the_text_text_text",
+    "str_0041bf74": "text_wield_2",
+    "str_0041bf7a": "text_remove",
+    "str_0041bf81": "text_wear",
+    "str_0041bf86": "text_convert_3",
+    "str_0041bf8e": "text_skull",
+    "str_0041bf94": "text_cast",
+    "str_0041bf99": "text_text_gets_a_confused_look_on_text_face",
+    "str_0041bfbe": "text_his_4",
+    "str_0041bfc2": "text_her_4",
+    "str_0041bfc6": "text_looking_around_dumbfounded",
+    "str_0041bfe2": "text_sniffing_around",
+    "str_0041bff3": "text_grunting",
+    "str_0041bffd": "text_looking_at_you",
+    "str_0041c00d": "text_gasping_in_amazement",
+    "str_0041c023": "text_wondering_what_your_doing",
+    "str_0041c03e": "text_looking_at_you_stupidly",
+    "str_0041c057": "text_looking_awefully_sad",
+    "str_0041c06d": "text_looking_very_happy",
+    "str_0041c081": "text_smiling_at_you",
+    "str_0041c091": "text_saying_what",
+    "str_0041c09f": "text_sitting_down",
+    "str_0041c0ad": "text_crying",
+    "str_0041c0b5": "text_pleading_with_you",
+    "str_0041c0c8": "text_begging_you",
+    "str_0041c0d5": "text_trying_to_make_friends_with_you",
+    "str_0041c0f6": "text_looking_away_from_you",
+    "str_0041c10d": "text_thinking",
+    "str_0041c117": "text_making_strange_noises",
+    "str_0041c12e": "text_singing_a_strange_song",
+    "str_0041c146": "text_laughing",
+    "str_0041c150": "text_text_is_text",
+    "str_0041c15a": "text_text_laughs_you_can_t_fool_me",
+    "str_0041c17a": "text_conv",
+    "str_0041c17f": "text_east_5",
+    "str_0041c184": "text_west_5",
+    "str_0041c189": "text_north_6",
+    "str_0041c18f": "text_south_5",
+    "str_0041c195": "text_point_2",
+    "str_0041c19b": "text_text_i_will_escape_text",
+    "str_0041c1b3": "text_text_leave_him_alone_text",
+    "str_0041c1d0": "text_number_12",
+    "str_0041c1d4": "text_text_c_1996_97_majorware_inc",
+    "str_0041c1f2": "text_text_reg_text",
+    "str_0041c1fd": "text_text_expired",
+    "str_0041c209": "text_to_order_call_majorware_800_321_3774",
+    "str_0041c232": "text_text_day_number_of_number",
+    "str_0041c242": "text_text_text_11",
+    "unk_0x9C": "persistent_record_tail",
+    "unk_0x90": "room_record_tail",
+    "unk_0x00": "demo_record_prefix",
+    "unk_0x2E": "high_score_record_tail",
+    "unk_0x38": "link_user_record_tail",
+    "unk_0x47": "description_tail_first",
+    "unk_0x49": "description_tail_second",
+    "unk_0x4B": "description_tail_third",
+    "unk_0x4D": "description_tail_fourth",
+    "unk_0x57": "link_header_end_byte",
+    "unk_0x58": "link_header_end_word",
+    "unk_0x86": "note_record_tail",
+    "g_419dec": "decimal_format_terminator",
+    "PLAYER": "player_spell_view",
+    "CLASSREC": "item_rating_view"
+  },
+  "functions": {
+    "0x00401120": {
+      "name": "set_command_table_sizes",
+      "description": "Sets the number of entries of the three command tables above: 82 player\ncommands (cmd_count), 22 spells (spell_count) and 16 sysop commands\n(sysop_cmd_count). The loops that walk the tables read these counts: for the\nplayer commands they match what a player types against the names (2:0033) and\ncopy the message texts into the names (2:12F1).  It is called once, as the\nvery first step of the MutantLink start-up routine (mutantlink_init, at\n3:000B), before that routine opens the link files.",
+      "source": "DOS function documentation"
+    },
+    "0x00401140": {
+      "name": "article_for_word",
+      "description": "Puts \"A \" or \"An \" in front of a word: \"An \" when the word starts with a\nvowel, which is tested against the letters AEIOU.  The text is made in a\nstatic buffer, so the caller must use it before calling again.  Returns the\naddress of the buffer.",
+      "source": "DOS function documentation"
+    },
+    "0x004011B4": {
+      "name": "signed_two_digits",
+      "description": "Turns a number into a sign and two digits: \"+05\", \"-12\", \"+99\".  A number\nwith more than two digits loses its leading digits.  The text is made in a\nstatic buffer.  Used for the three parts of a room key.",
+      "source": "DOS function documentation"
+    },
+    "0x00401253": {
+      "name": "room_key_text",
+      "description": "Builds the key of a room in MJWMUTR.DAT from its three position numbers (x, y\nand the third word of a player's position): each is made two digits with a\nsign by signed_two_digits, so the room at 0,0,0 is \"+00+00+00\".  The text is\nmade in a static buffer.  Called with the position words of a player (+0x20,\n+0x22, +0x24).",
+      "source": "DOS function documentation"
+    },
+    "0x004012B5": {
+      "name": "ing_form_of_word",
+      "description": "Makes the \"-ing\" form of a word: a last vowel is dropped, a last consonant\nthat is one of \"bcdmnprstz\" is doubled unless the last two letters are the\nsame, then \"ing\" is added (make: \"making\", run: \"running\").  The text is\nmade in a static buffer.",
+      "source": "DOS function documentation"
+    },
+    "0x004013D6": {
+      "name": "item_price",
+      "description": "The price of an item in its present state.  The amount is the word at +0x50\nof the player's item slot (the condition of a weapon or armour, which is 100\nwhen new, or the charges of a staff).  The price is the long at +0x20 of the\nitem record (the base price) plus the amount times the long at +0x24, plus\n1000 for each point of amount above 100.  Returns the price.",
+      "source": "DOS function documentation"
+    },
+    "0x00401419": {
+      "name": "shop_price_percent",
+      "description": "Gives a price adjustment, in percent, for the shop the current player\nstands in (the caller adds a price times this figure divided by 100 to\nthe price).  Looks the room up in MJWMUTS.DAT by\nits key (the position words +0x20, +0x22, +0x24 of the player) and reads one\nof two longs of the record in the shared buffer (+0x78 when the argument is\n1, else +0x7C), cut to an int.  In a room named \"Village Shop\" the figure\ncomes from two sysop settings in the table at option_val instead (the words at\n+0xC and +0xE, set by 2:018B and 2:01A4 from numeric options 27 and 28).\nReturns 0 when there is no such record.",
+      "source": "DOS function documentation"
+    },
+    "0x004014DC": {
+      "name": "list_account_players",
+      "description": "Lists the characters of the user's account, for the BURY command: every\nrecord of MJWMUTPL.DAT whose name is the user's account name, numbered, with\nthe class, level, year (the third position word times 100 plus 2000) and\nposition, and how many days are left for a dead one (+0x98 above -1).  Ends\nwith the hint to type BURY and the class selection message.",
+      "source": "DOS function documentation"
+    },
+    "0x00401658": {
+      "name": "item_rating",
+      "description": "A rating of an item for comparing items, used to pick the best one: the\nfirst argument is an item number above 1 and below the count of items\n(item_count), the second the slot's word at +0x50; for any other item -1 is\nreturned.  The rating is the amount, plus 10 times each of the two bonus\nwords of the item record (+0x1A and +0x18), plus 100 for each point of\namount above 100.",
+      "source": "DOS function documentation"
+    },
+    "0x004016B2": {
+      "name": "show_red_message",
+      "description": "Shows a message to the current user in red: switches to the game's message\nfile, prints the colour code, the message (with up to eight arguments, all\npassed on unchanged) and the code for white.  Nothing is sent: the caller\nsends the output buffer.  Written in the old style (parameters declared\nafter the name) so that the calls in this file, which pass only the\narguments the message needs, compile: with a prototype the compiler would\nrefuse them.",
+      "source": "DOS function documentation"
+    },
+    "0x0040171E": {
+      "name": "send_game_message",
+      "description": "Sends a message to one user: if the user number is a valid one (above -1\nand below the count of users line_count), prints a white \"***\", a carriage\nreturn and the code for yellow, then the message (with up to eight\narguments) and sends the output buffer to the user.  Clears the output\nbuffer in any case.",
+      "source": "DOS function documentation"
+    },
+    "0x004017A8": {
+      "name": "reply_what",
+      "description": "Tells the current user that the command was not understood: when the user\nnumber is valid it shows the error message set up in cmd_help_msg (or \"WHAT?\"\nwhen there is none), sends it and clears the output buffer.",
+      "source": "DOS function documentation"
+    },
+    "0x0040180E": {
+      "name": "read_room_by_key",
+      "description": "Reads the MJWMUTR.DAT record with the given room key into the shared\nbuffer (room_buf).  Returns 1 when the room exists, 0 when it does not.",
+      "source": "DOS function documentation"
+    },
+    "0x0040185A": {
+      "name": "save_room_record",
+      "description": "Writes the room record in the shared buffer (room_buf) to MJWMUTR.DAT: an\nupdate of the record with the same key when there is one, else an insert.",
+      "source": "DOS function documentation"
+    },
+    "0x004018A8": {
+      "name": "init_user_map_grid",
+      "description": "Sets up the map grid of the current user: fills the nine text rows of the\nuser's 10 x 10 grid (map_grids) with dots, reads the room of the player's\nposition, and marks the middle (row 4, column 4): \"m\" when the room record\nhas +0x1A equal to 1, \"t\" when +0x18 equals 1, and a dot left there becomes\na \"#\".  What the marks stand for is not shown by the code.",
+      "source": "DOS function documentation"
+    },
+    "0x00401986": {
+      "name": "find_spell_by_name",
+      "description": "Finds a spell the current player knows by the start of its name.  The\nplayer's twenty spell slots (+0x64) hold numbers of the spell table at\nspell_tab, -1 for an empty slot.  Returns the slot found, or -1.",
+      "source": "DOS function documentation"
+    },
+    "0x004019D8": {
+      "name": "find_player_here",
+      "description": "Finds a player who is in the same place as the current player by the start\nof the name.  Walks the list of the year record (the third position word\nof the player) and tests each user's record: the name begins with the typed\nword, the state word +0xD6 is 2 (the player is in the game), the\nposition words +0x20 and +0x22 are the same and bit 4 of the flags (+0xE0)\nis clear.  Returns the user number found, or -1.",
+      "source": "DOS function documentation"
+    },
+    "0x00401A75": {
+      "name": "find_held_item",
+      "description": "Finds one of the current player's ten item slots by the start of an item\nname typed as a word of the command line.  The word may carry a number in\nfront, taken from the word with the given index (word_buf holds 200 bytes a\nword, num_words their count): \"2 sword\" is the second item of that name.\nThe slots hold item numbers (+0x3C), -1 for an empty slot; the name of the\nitem is compared with the typed word as far as the word goes.  Returns the\nslot, or -1.",
+      "source": "DOS function documentation"
+    },
+    "0x00401BC4": {
+      "name": "find_room_item",
+      "description": "The same search as find_held_item among the six item slots of the room (+0x1E\nof the room record in the shared buffer room_buf, -1 for an empty slot).\nReturns the slot, or -1.",
+      "source": "DOS function documentation"
+    },
+    "0x00401D0C": {
+      "name": "hit_with_weapon",
+      "description": "One blow in a fight, with a weapon or with bare hands.  The attacker is\nthe current player (cur_plr, the record of the user in cur_user); the\ndefender is a user number.  Both records get the word at option_val+0x16 in\ntheir +0xD8 (the time of the fight).  A defender with no hit\npoints (+0x26) is left alone.\nDamage: a tenth of the attacker's score at +0x32.  A weapon (kind 0 in\nthe item record, +0x1C) adds its bonus (+0x18), but the fists (item number\n0) add nothing; kind 2 adds a flat 4.  A weapon worn below 100 (condition,\n+0x50 of the slot) loses a tenth of the shortfall; each blow wears it by the\ndefender's armour figure (armour_rating_of_user), and one worn below zero\ncracks in half, with a message to the room.  A weapon above 100 adds the\nexcess to the damage, and above 110 also raises a counter (+0x9A, at most 50)\nof the defender.  The armour figure takes a third off, a defender's condition\nword above 100 (+0x8E) takes half of the excess, and bare hands do half. What\nis left is shown to the defender and taken from the hit points; one blow never\ntakes a monster of more than 10 hit points below 9 (a monster is a user number\nfrom line_count up)* from the tests against it). Armour (+0x8C\nabove 1) wears by the damage and cracks when its condition (+0x8E) goes below\nzero.  At zero hit points the defender dies (process_death); a monster that\nsurvives and is not yet fighting the attacker joins the fight (the combat\ncommand start_combat or the monster routine monster_flee_from_user).",
+      "source": "DOS function documentation"
+    },
+    "0x004022A0": {
+      "name": "special_attack_hit",
+      "description": "A blow without weapon figures: the\ndamage is the two figures given, less a quarter of the defender's armour\nfigure (armour_rating_of_user), and at least 6.  It is shown to the target and\ntaken from its hit points (+0x26); at zero the target dies (process_death).  A\nmonster that is hit while it is not yet fighting the current user turns on\nhim: its opponent (+0xDC) is set, the room is told \"name verb text, name!\"\nfrom the monster's name (+0x00) and the two texts of its monster record (+0x18\nand +0x2C of the M file record), and the monster routine\nmonster_freed_confused runs.  A target of a level (+0x2A) above 10 in a room\nwhose word at +0x1C (record buffer room_buf) is above zero clears that word,\nsaves the room and tells everyone that the darkness has been lifted (message\nDARKLI).",
+      "source": "DOS function documentation"
+    },
+    "0x00402482": {
+      "name": "process_death",
+      "description": "A player or a monster has died (its hit points are at zero).  The death is\nannounced to everybody (send_telepathic_blurb) as \" <killer> has slain\n<victim>!\" with the victim's class text, the victim is told \"<killer> has\nkilled you!\" (HKILL) and shown the \"you have died\" screen (YOUDEAD), and\npurge_attack_list runs for the killer.  When killer and victim differ, the\nkiller is rewarded:\n - the ion half is half of the victim's ions (the long at +0x94), and the\n   killer's ions grow by it;\n - the experience is a fifteenth of the victim's experience (+0x2C), cut\n   to the long at option_val+0x42 (set by a sysop option) when\n   a monster is the victim; it is added to the killer's +0x2C;\n - when a player is involved, the killer also takes the victim's +0x90\n   (the first figure of YCOLL, \"Riblets\");\n - the killer's level (+0x2A) is checked against the experience table\n   level_tab (ten longs per class; from level 10 on the tenth entry times the\n   levels past 9; monsters use 10000 times the level) and raise_level raises\n   the level when the experience is enough. In the final year (the third\n   position word +0x24 is 79) the killing of a player lets the creator, the\n   monster at user number line_count when its state word (+0xD6) is 2, tell\n   the killer from which direction it comes. At the end the victim's hit\n   points are zeroed, end_memorized_spell runs with the victim as the current\n   user, +0xD8 is set to -1 and drop_items_on_death is called.",
+      "source": "DOS function documentation"
+    },
+    "0x004028E0": {
+      "name": "raise_level",
+      "description": "Raises a user's level by one; the level check (process_death) calls it when the\nexperience has reached the next figure.  For a player (a user number\nbelow line_count) the row of the level table (level_tab) for the player's class\nand level is added to the record: six scores (+0x30 to +0x3A), and the\nhit points, which grow in both the maximum (+0x28) and the present value\n(+0x26).  When the row also names a spell (its last figure, not -1) and\nthe level is not past the table, the spell is put in the first free place\nof the spell list (+0x64) and the player is told (GRSP).  Past the\ntable (level 11 and up) the row of level 10 is used again, without a new\nspell.  The player is told LEVINC and the level (+0x2A) goes up.\n(sic) The search for a free place runs to spell_count places, the number of\nspells (22), but the list has 20: with a full list the two words after it\n(+0x8C and +0x8E) would be taken as places.\nA monster (a user number from line_count up) of level 4 or more gains a\nlevel and +2 on each score and +10 hit points, and is healed to its new\nmaximum.",
+      "source": "DOS function documentation"
+    },
+    "0x00402A4C": {
+      "name": "flush_starred_output",
+      "description": "Sends a user the white \"***\" line and then the text waiting in the output\nbuffer (prepared with prf or prfmsg), and clears the buffer.  Nothing is\nsent when the user number is not a user that can be written to (below 0\nor past nterms), but the buffer is cleared in any case.",
+      "source": "DOS function documentation"
+    },
+    "0x00402A8C": {
+      "name": "broadcast_to_room",
+      "description": "Sends what is waiting in the output buffer (a message made with\nshow_red_message) to everybody who is in the game (state 2) and in the\nroom named by key, except for the two users given (-1 for none), each\nwith a \"***\" line in front.  The buffer is cleared, and then the\nneighbours are told of a noise (announce_noise) of the kind given.  Called by\nthe fight, death and bait routines after they have made the message.",
+      "source": "DOS function documentation"
+    },
+    "0x00402B33": {
+      "name": "announce_noise",
+      "description": "Lets the players near a noise hear it.  The noise is made in the room\nnamed by key.  Every user in the game (state 2) who is not in that room,\nin the same year (the third figure of the key) and no further away than\nthe hearing distance (option_val+0x12, in squares north-south plus squares\neast-west), gets one of the \"You hear ...\" messages: which one depends on\nthe kind of noise (1 clashing metal, 2 a last cry, 3 footsteps, 4 yelling,\n5 a battle, 6 crashing, 7 a thump, 8 mumbling, 9 an explosion), and the\nwords fill in whether it is loud (within half the distance) or faint and\nfar, and the direction it came from (\"north-east\" and so on, cut to the\nfirst five letters when it is shorter than seven).  A player with bit\n0x10 of +0xE0 set does not get the message (sound off).\nNothing happens for kind 0.",
+      "source": "DOS function documentation"
+    },
+    "0x00402DE1": {
+      "name": "user_status_timer",
+      "description": "The five-second timer of the game (it puts itself back on the kernel's\ntimer list with rtkick as its last act).  Unless the game is paused\n(option_val+0x10 is not 0), it goes through every user in the game (state 2)\nand for each one:\n - sets or clears the encumbered flag (bit 0x40 of +0xE0): it is set (and\n   ENCUMB shown) when the strength (+0x32) is below 60 and the product of\n   the strength and the figure option_val+0x1C is less than the weight\n   carried (+0xCC), and cleared again with \"You\n   regain your strength.\" when it is not;\n - counts down the memorizing of a spell (+0xD2, by 5) and tells the\n   player when it is done (FINMEM);\n - counts down a spell in force (+0xCE, by 5).  For a player it is paid\n   for from the ions (+0x94, the spell's cost +0x2E times 5).  When the\n   time is up (SPEOVE) or the ions run out (NOION) the spell's second\n   routine is called to undo it, with the user made the current user;\n - counts down the fight time (+0xD8, by 5);\n - for a player: poison (+0x9A) takes hit points (UPOIS, at least 2 and\n   less the player's +0x38 divided by 100), wears off by one each time (POWO\n   at 0) and leaves the player at 1 hit point or more; a player at 0 hit\n   points dies (YOUDEAD) through end_memorized_spell and drop_items_on_death.",
+      "source": "DOS function documentation"
+    },
+    "0x00403079": {
+      "name": "ion_upkeep_timer",
+      "description": "The ten-second timer of the game (it starts itself again with rtkick).\nUnless the game is paused (option_val+0x10 is not 0), it makes each user in\nthe game (state 2) the current user and then:\n - lowers the +0xCA counter by the figure at +0x38, not below 0;\n - takes the ions (+0x94) a character costs to live: the class figure\n   at +0x2A of its template (class_tab) times half the level, at most\n   10000;\n - when the ions are gone (NOILE, \"starving for IONS\") it sets them to 0\n   and takes the level in hit points (+0x26) off the user; at less than 1 hit\n   point the user dies of ion starvation (DISTA); - sends a user left without\n   hit points to drop_items_on_death (the death routine).",
+      "source": "DOS function documentation"
+    },
+    "0x0040319E": {
+      "name": "item_restock_timer",
+      "description": "The five-second timer that puts a new item into the world.  It picks a place\nat random, as the two numbers of key 3 of the room file MJWMUTR: a number from\n0 to 78 and then a number below the figure that the table at first_room_key\nholds for the first (random_below(n) gives a random number from 0 to n-1).  It\nreads that room record and, when its first place for items (+0x1E) is empty\n(-1), puts in it an item chosen with random_below from the table at\nregen_items: the item numbers are the first 100 words, the matching counts or\nconditions the next 100, and the word 200 holds how many items there are.  The\nroom is saved and its people are told (ITAP, \"A ... has magically appeared!\").\nThe timer is started again.",
+      "source": "DOS function documentation"
+    },
+    "0x0040326D": {
+      "name": "monster_bait_timer",
+      "description": "The ten-second timer that sends a monster to a player who carries monster bait\n(item 265, 0x109).  The users in the game (state 2) are listed in the table at\nbait_list and one is picked at random with random_below.  If that player has\nthe bait in one of the ten item places, the first monster in the game (a user\nnumber from line_count+1 up to slot_count, state 2) that is in the same year\nand is not fighting (+0xDC is -1) is taken out of its place\n(remove_from_year_list; HEWPORT tells its old room that it disappeared through\na time portal), put at the player's position (HECPORT tells the new room),\nentered in the year table of find_year_record, and, unless the player has bit\n4 of +0xE0 set, makes the monster yell GIMBAIT, set the player as its opponent\nand start the fight (add_to_attack_list).  Only one monster is moved each\ntime.  The timer is started again.",
+      "source": "DOS function documentation"
+    },
+    "0x004034D6": {
+      "name": "armour_rating_of_user",
+      "description": "The armour points of a user, as the weapon-wear code of hit_with_weapon uses\nthem. The record (find_user_record) names one worn item (+0x8C, -1 for none,\nan index of the item table item_table, 50 bytes each) and its condition\n(+0x8E, a percentage, 100 = as new).  With an item the points are its first\nbonus word (+0x18) less a tenth of the wear (100 less the condition), but not\nbelow 0; when the condition is above 100 the surplus and the item's second\nbonus (+0x1A) are added.  Without an item they are 0.  A tenth of the score\n+0x3A is added at the end in every case.",
+      "source": "DOS function documentation"
+    },
+    "0x00403569": {
+      "name": "show_memorized_spell",
+      "description": "Shows the state of the current player's memorized spell (+0xD0, -1 for\nnone): its name and one of CASTED. (the count +0xD2 is below 1 and the\ncharge +0xCE above 0), READY. (below 1 and charge 0) or \"(memorizing\nn)\" with the count.",
+      "source": "DOS function documentation"
+    },
+    "0x0040360E": {
+      "name": "drop_items_on_death",
+      "description": "A user has died (called by hit_with_weapon, special_attack_hit,\nuser_status_timer and ion_upkeep_timer): what the user carried is left in the\nroom. In the user's record (find_user_record) the worn item (+0x8C) and its\ncondition (+0x8E) are moved to the last carried place (+0x3C and +0x50, place\n9); place 8 gets item 2 (a body) with the class number (+0x1E)\nas its condition, and +0xD4 is cleared.  For a player (a user number below\nline_count) the MUTMISC routine end_memorized_spell runs with the dead user as\nthe current one, and the body's condition is set to 111.  Then each carried\nitem above number 1 is put in the first free place of the room record\n(room_buf, the two lists at +0x1E and +0x2A) with the text \"falling from the\nbody\"; the user is told CRUMB and the room is told; the room record is written\nback.  Every user in state 2 that had the dead one as its target (+0xDC) is\nreleased and a monster among them is removed (monster_freed_confused).  A dead\nmonster has its state cleared and its slot freed (respawn_monster_as_egg).  A\ndead player is set to state 3; if the dead player is the one the polling\nroutine monster_clock_timer runs for (poll_user), the polling is stopped and\nstarted again for the first user in state 2.  Then reset_dead_player runs for\na player.",
+      "source": "DOS function documentation"
+    },
+    "0x00403876": {
+      "name": "direction_from_word",
+      "description": "Reads the first letter of a direction word: n gives 0, s gives 1, e gives\n2, w gives 3, and anything else gives -1.",
+      "source": "DOS function documentation"
+    },
+    "0x004038AC": {
+      "name": "tell_player_or_store",
+      "description": "Sends a text to a player by name.  The \"Village Shop\" is never told.  The\ntext is copied (100 characters); the text POST stands for a bank deposit\nand is replaced by \"n Riblets have been added to your bank balance.\"\nwith the amount.  Every player on the system (a user number below\nline_count, state +0xD6 equal to 2) whose name is the given one gets the\ntext (and for POST the amount is added to the bank, +0x90), and the\noutput is flushed.  When no one is on, and the amount is not -10, the\ntext is kept for the next logon in the MJWMUTLO file (key: the name,\n+0x1E the text, +0x82 the amount); for POST a second record holding\nonly the word POST is added.",
+      "source": "DOS function documentation"
+    },
+    "0x00403A10": {
+      "name": "deliver_stored_notes",
+      "description": "Hands the current user the messages that were kept for the player's name (see\ntell_player_or_store) in the MJWMUTLO file.  The name is the user's account\nname (uacoff of the user number).  When there is a record of it, the user is\ntold LOGR and every record of the name is read in turn: a POST record adds its\namount (+0x82) to the bank (+0x90), any other record shows its text (+0x1E);\nthe record is deleted after it has been used.  The output is sent at the end.",
+      "source": "DOS function documentation"
+    },
+    "0x00403B17": {
+      "name": "random_below",
+      "description": "A random number from 0 up to but not including n (0 when n is not above\n0): the random number of the C library (0 to 32767) times n, divided by\n32768.",
+      "source": "DOS function documentation"
+    },
+    "0x00403B39": {
+      "name": "roll_attack_figure",
+      "description": "How good a hit a fighter lands on a defender (a figure from 1 to 2, the\ncaller multiplies with it): 1 when the defender (user unum) is not\nbetween 1 and 9 points above the current player's own score (+0x3A),\notherwise a random number from 0 to 5, and never more than 2 (3 or more\ngives 1).  It is also 1 when the current player's item condition in\nthe given place (+0x50) is above 100 or when the current user (cur_user)\nis a monster (a user number above the last player).",
+      "source": "DOS function documentation"
+    },
+    "0x00403BA3": {
+      "name": "create_account_characters",
+      "description": "Creates the five player records of the MJWMUTPL file for a new account, one\nfor each class (0 to 4): for each class the template is filled in\n(build_new_character), the account name is put in the key and the record is\nadded.",
+      "source": "DOS function documentation"
+    },
+    "0x00403BE8": {
+      "name": "build_new_character",
+      "description": "Fills the spare player record (spare_plr) with a new character of the given\nclass (0 to 4) from the class table (class_tab): the class number (+0x1E),\nthe six scores (+0x32, +0x30, +0x34, +0x3A, +0x38, +0x36) and the hit\npoints (+0x26, and +0x28 the same) from the class's entry.  The position\n(+0x20, +0x22, +0x24) is zero, the level (+0x2A) is 1, the experience\n(+0x2C) is 0, the armour (+0x8C, +0x8E) is -1, all ten item places\n(+0x3C, with +0x50) and all twenty spell places (+0x64) are -1 (empty),\nthe riblets (+0x90) are 0, the ions (+0x94) are 30000, +0x98 is -1 and\n+0x9A is 0.",
+      "source": "DOS function documentation"
+    },
+    "0x00403CEF": {
+      "name": "light_lit_at_place",
+      "description": "Finds out whether any player at the current player's place (the same\nthree position words +0x20, +0x22, +0x24) carries a lit light (bit 2 of\nthe flags +0xE0).  Returns 1 when one does, otherwise 0.  The argument is\nonly the place of the result (the callers pass 0).",
+      "source": "DOS function documentation"
+    },
+    "0x00403D61": {
+      "name": "announce_light_lit",
+      "description": "The current player's light is lit (bit 2 of the flags, +0xE0): the\nplayer is told LIGHTR and the room is told the same (a light source\nradiates brightly).",
+      "source": "DOS function documentation"
+    },
+    "0x00403DBE": {
+      "name": "place_is_dark",
+      "description": "Tells whether the current place is dark: 1 when the room (the word at +0x1C of\nthe room record room_buf) is above 0 and no player here carries a lit light\n(light_lit_at_place), otherwise 0.  The argument is only the place of the\nresult.",
+      "source": "DOS function documentation"
+    },
+    "0x00403DE4": {
+      "name": "open_exits_to_new_place",
+      "description": "A blast at the place (x, y, year) opens the walls around it.  The four\nneighbouring places (the step tables dir_dx, dir_dy and dir_dyear added to the\nthree position words) are looked at in turn: where the neighbour exists and\nits exit back towards the blast (the word of the exit table +0x0E at index\ni+1, or i-1 for the second and fourth) is still shut, the exit is opened, the\nneighbour is saved, the blast is announced to the room (the white flash of\nNEXIT) and the opened side is remembered.  Then the blasted place itself is\nlooked up: when it does not exist yet it is made, with the remembered exits, a\nrandom one of fifteen ruin descriptions and a name of the street kind; when it\nexists the remembered exits are opened in it. Only a new place can turn into a\nshop: one time in six it gets a trader (put_room_up_for_sale), and one time in\nsix of those it becomes a \"City Trading Centre\" whose shop record in\nMJWMUTS.DAT is filled in as a \"Village Shop\" (cash and stock limits);\notherwise one time in six it is only a \"maintenance shop\".",
+      "source": "DOS function documentation"
+    },
+    "0x004040E5": {
+      "name": "start_player_session",
+      "description": "Puts the current player's record into its state for a new game turn (a new\narrival or a revival): the sex of the account ('M' or not) decides the word\n+0xC8, the message file is made current, the word +0xCA, the opponent (+0xDC,\n-1 for none) and the carried weight (+0xCC) are cleared and the weight is\nadded up again from the second word (+0x28) of every one of the ten carried\nitems (+0x3C, -1 for none).  The three argument texts (+0xE8) are cleared, the\nflags (+0xE0) are set to 0x20, the words +0xCE, +0xD4 and +0xD8 are cleared\nand +0xD0 and +0xD2 get -1.  Last, the player is entered in the year record of\nthe third position word (+0x24): the slot found by reserve_year_list_slot gets\nthe player's first two position words (+0x20, +0x22) and the user number.",
+      "source": "DOS function documentation"
+    },
+    "0x00404237": {
+      "name": "save_player_record",
+      "description": "Saves the current player (after the user leaves the game): the routine\nremove_user_from_lists is run for the user, a character with a spell in force\n(+0xCE above 0) has it ended (end_memorized_spell), and the player's record in\nMJWMUTPL.DAT is found by its name (key 0) and then by its class (+0x1E) among\nthe records of the same name, and rewritten from the memory copy.  When there\nis none \"MUTANTS->CANT SAVE PLAYER\" goes to the status line.  Then the player\nhas no opponent (+0xDC), and everybody who was fighting this user is released\nand, for a monster, sent to its own routine (monster_freed_confused).",
+      "source": "DOS function documentation"
+    },
+    "0x00404380": {
+      "name": "put_room_up_for_sale",
+      "description": "Puts the room named by the key up for sale: the room's record in\nMJWMUTS.DAT is added with the name \"FOR SALE\", all item places empty, the\ntwo figures +0x78 and +0x7C taken from the figures option_val+0xC and +0xE,\nno cash (+0x80 and +0x8C), and two prices that grow with the year (the two\ndigits of the key's third part, plus one): the price figure +0x84 from\noption_val+0x8 and +0x88 from option_val+0x4.  The room's own record gets the\nsign text \"A sign reads: FOR SALE $ <+0x88>\" and the kind 2 (+0x18).  The\nexits that lead into the room are then opened in the neighbours: every\nneighbour reached through an exit marked 1 gets that exit marked 10, and so\ndoes the room's own exit back.  Nothing is done when the room does not exist\nor the shop record is already there.",
+      "source": "DOS function documentation"
+    },
+    "0x004045EC": {
+      "name": "reset_dead_player",
+      "description": "Sends a dead player back to the start of the game: the player's record in\nMJWMUTPL.DAT is found like in save_player_record (by name, then by class\n+0x1E), remove_user_from_lists is run for the user, and the character is reset\nto its fresh state: +0x90 and +0x94 (the two longs paid out at a kill) and\n+0x9A cleared, +0x98 taken from the level (+0x2A), the ten items (+0x3C) and\ntheir conditions (+0x50) emptied, no armour (+0x8C, +0x8E) and the hit points\n(+0x26) made equal to their maximum (+0x28).  The record is rewritten and the\nstate word +0xD6 becomes 3.",
+      "source": "DOS function documentation"
+    },
+    "0x004046FB": {
+      "name": "punish_battle_exit",
+      "description": "Punishes the current player for leaving a battle: the figure option_val+0x40\nis taken off each of the six scores (+0x30 to +0x3A, which hold the class\ntemplate figures copied at creation); a score that falls below 0 is set to\n0.  The player is told, by the name and through the store for an absent\nplayer (tell_player_or_store), \"Your <class> has been punished for exiting the\nlast battle! (n points per stat lost)\", the class being the first text of its\ntemplate (class_tab, 52 bytes each, indexed by +0x1E).",
+      "source": "DOS function documentation"
+    },
+    "0x00404808": {
+      "name": "send_telepathic_blurb",
+      "description": "Sends a \"telepathic blurb\" to the players who can hear it: the text goes\nto every other player in the game (a user number below line_count in state\n+0xD6 equal to 2) whose flags (+0xE0) have bit 5 (0x20) set.",
+      "source": "DOS function documentation"
+    },
+    "0x00404860": {
+      "name": "slide_map_grid",
+      "description": "Slides the map picture of a user by one step.  Every user has a grid of\neight rows of nine characters (map_grids; ten bytes a row, a hundred bytes a\nuser, the user number being cur_user): the little map the player sees\naround the place he stands in.  When the player has moved one place, the\npicture is slid the other way so that the new surroundings come in at the\nedge.  row_step and col_step are the steps that the callers also add to\nthe first two position words of the player (the tables dir_dx and\ndir_dy indexed by the direction): 1 copies every row up from the row\nbelow and fills the last row with dots, -1 copies every row down and\nfills the first row with dots, 0 leaves the rows alone; col_step does\nthe same for the columns (1 moves the picture to the right and fills the\nfirst column, -1 to the left).  Then the centre of the map (row 4,\ncolumn 4) is set from the room record in the shared buffer: \"m\" for a\nmaintenance shop (+0x1A is 1), \"t\" for a trading centre (+0x18 is 1),\nand a \"#\" where the centre is still a dot.  Nothing happens for a user\nnumber that is not below line_count (a monster's).",
+      "source": "DOS function documentation"
+    },
+    "0x00404A66": {
+      "name": "player_far_from_origin",
+      "description": "Tells whether the current player is far from the middle of the map: 1\nwhen the first or the second position word (+0x20, +0x22) is more than 5\naway from zero, otherwise the value of far_flag (the callers pass 0, so\nthe result is 0 or 1).",
+      "source": "DOS function documentation"
+    },
+    "0x00404A9B": {
+      "name": "find_year_record",
+      "description": "Finds the year record of a year (the third position word, 0 to 79).  The\nrecords are allocated in blocks: year_blocks is the table of far pointers to\nthe blocks, year_block_size the number of records in a block, and the record is\nthe year's number within its block (the division is unsigned).  A year\noutside 0 to 79 is a fatal error (\"Hashing Error\"): catastro shuts the\nsystem down.",
+      "source": "DOS function documentation"
+    },
+    "0x00404AE0": {
+      "name": "find_user_record",
+      "description": "Finds the player record of a user number, a player's or a monster's (the\nrecords are allocated in blocks like those of the years: player_blocks is the\ntable of far pointers to the blocks, player_block_size the number of records\nin a block).  A number below 0 or above the highest one (slot_count) gives the\nrecord of user 0.  The two return statements are the original's: the\nout-of-range number is a constant in the first.",
+      "source": "DOS function documentation"
+    },
+    "0x00404B49": {
+      "name": "credit_playing_users",
+      "description": "Credits the account of every player who is in the game (state 2 in +0xD6 of\nthe player record, the state of a player who is playing) with the amount in\noption_val[35] (a word of the module's table option_val).  Called once by the\nstart-up code of the module, after the other timers are set up.",
+      "source": "DOS function documentation"
+    },
+    "0x00404B90": {
+      "name": "respawn_monster_as_egg",
+      "description": "Brings a dead monster back as an egg.  The death handler calls it for a\nmonster (a user number above line_count).  The part of the monster's name\nbefore its last dash is its kind: when the monster is of a high level (above\n78) the record of that kind in MJWMUTM.DAT is updated, 4 points at +0x52 for\n\"Satan\", and a counter at +0x7A counts the births and gives one point at +0x52\nafter four of them (the kind grows stronger). Then a room of the\nsame year is picked at random (first_room_key is the number of rooms of a\nyear, the room key is the year and the number), the monster's position is read\nfrom its key (three characters for each of the first two position words) and\nentered in the year's list of players (remove_from_year_list takes it out\nagain), the state (+0xD6) becomes -5, an egg, with the countdown (+0x9A) at 2,\nand the room is told that dust on the ground forms an egg. monster_hatch_timer\ncounts the egg down.",
+      "source": "DOS function documentation"
+    },
+    "0x00404DF9": {
+      "name": "monster_hatch_timer",
+      "description": "The timer (every second) that hatches the eggs of respawn_monster_as_egg and\nmoves the monsters.  Each second it looks at the next slice of a hundred user\nnumbers counted from nterms, the first number that is not a line (hatch_slice\ncounts the slices from 1; the last slice ends at slot_count and the count\nstarts again).  A user in state -5 (an egg) has the countdown (+0x9A) lowered\nand at 0 the state becomes -4 and the room is told that an egg is hatching; a\nuser in state -4 (a hatched monster) is handed to hatch_monster together with\nthe key of its room, which moves and fights.",
+      "source": "DOS function documentation"
+    },
+    "0x00404F18": {
+      "name": "reserve_year_list_slot",
+      "description": "Reserves the next free place in the list of players of a year (the count\nat +0x4B0 of the year record goes up by one) and returns its index, from\n0.  The caller fills the place in (the two position words and the user\nnumber, as respawn_monster_as_egg does).",
+      "source": "DOS function documentation"
+    },
+    "0x00404F3D": {
+      "name": "remove_from_year_list",
+      "description": "Takes a user out of the list of the players of his year (the arrays at\n+0x000, +0x190 and +0x320 of the year record, the count at +0x4B0): the\nlast entry is copied over the user's and the count goes down by one.  A\nuser who is not in the list changes nothing.",
+      "source": "DOS function documentation"
+    },
+    "0x00405009": {
+      "name": "add_to_attack_list",
+      "description": "Adds a monster to the list of the monsters that are attacking someone\n(the array attack_list and its count attack_count), if it is not in it already.\nOnly user numbers from nterms up (the monsters) are put in the list; the\ncombat code calls this when it sets the target (+0xDC) of a monster.",
+      "source": "DOS function documentation"
+    },
+    "0x00405041": {
+      "name": "remove_from_attack_list",
+      "description": "Takes a user out of the attack list attack_list: the last entry is copied\nover his and the count goes down.  Nothing happens when he is not in the\nlist.",
+      "source": "DOS function documentation"
+    },
+    "0x00405078": {
+      "name": "remove_user_from_lists",
+      "description": "Takes a user out of the year's list of players (remove_from_year_list) and\nclears the attack list of everyone who was after him (purge_attack_list).",
+      "source": "DOS function documentation"
+    },
+    "0x00405090": {
+      "name": "purge_attack_list",
+      "description": "Cleans the attack list attack_list: every monster whose target (+0xDC of the\nplayer record) is the argument, or is -1 (nobody), is taken out; the last\nentry is copied over it and the count goes down.  The loop stops at once\nwhen the list becomes empty.",
+      "source": "DOS function documentation"
+    },
+    "0x004050E4": {
+      "name": "challenge_timer",
+      "description": "The timer that fires every few minutes (the minutes are the word option_val[43]\nand a random 0 to 19 more, times 60 for the seconds): every player who\nis in the game (state 2) gets the check of start_sum_challenge.",
+      "source": "DOS function documentation"
+    },
+    "0x00405130": {
+      "name": "start_sum_challenge",
+      "description": "Starts the check that a player is really there (it works as a guard\nagainst a program playing for him).  The state of the player (+0xD6 of the\nrecord and the substate of the line) becomes 8, two random numbers a and b\nfrom 1 to 9 and a random sign are drawn, the text at +0x126 of the player\nrecord is the result a+b or a-b, the text at +0x130 is the sum itself (\"5+3\")\nand the counter of wrong answers (+0x158) is cleared.  show_sum_question then\ndraws the sum on the screen; the player has to type \"AN\" and the result\n(check_sum_answer).",
+      "source": "DOS function documentation"
+    },
+    "0x004051F2": {
+      "name": "check_sum_answer",
+      "description": "The handler of the state 8 (the check of start_sum_challenge): the first word\ntyped must be \"AN\" and the second one the result in +0x126 of the player\nrecord. A right answer puts the player back to state 2 (playing) and says\n\"GOOD!\"; a player who has just logged on (the word at +0x15A is set) is then\nshown to the room as having appeared (message MAPP) and a telepathic blurb\nsays that he has just arrived into this world.  A wrong answer counts up\n+0x158; the third wrong answer puts the line back to substate 1, stores \"*\" as\nthe first typed word and runs main_menu_choice (the player is given up; not\nexamined further); a first wrong answer or the second one, a first word other\nthan \"AN\" or fewer than two words show the sum again (show_sum_question).",
+      "source": "DOS function documentation"
+    },
+    "0x00405391": {
+      "name": "show_sum_question",
+      "description": "Shows a new arrival the sum he has to answer, to prove that a person and not a\nscript is at the other end of the line.  The sum is the text 'a+b' or 'a-b'\nthat start_sum_challenge stored in the player's record (the digit at +0x130,\nthe sign at +0x131, the second digit at +0x132).  The eleven characters\n(digits 1 to 9, the plus sign and the minus sign) are drawn as big pictures of\nseven lines of ten columns, from the table of strings that the function copies\nto its own stack when it starts.  Every picture gets one random character,\nfrom \"!\" up (33 plus a random number below 90), put in place of its stars, and\na random column of the left margin is cut off (the margin is ten blanks and a\nterminator at a random place).  Then the seven lines are printed side by side:\nfirst digit, sign, second digit; after the plus sign the margin is not\nprinted.  At the end the text asking the player to answer with \"AN\" and the\nresult is printed. (sic) The pictures are changed in place in the strings of\nthe data segment.",
+      "source": "DOS function documentation"
+    },
+    "0x00405540": {
+      "name": "memorize_spell",
+      "description": "Memorize a spell (a spell command with the spell's name as its first word).\nLooks the word up in the spell table; a player who does not know the spell is\ntold so.  The word list at +0x64 of the player record holds the spell numbers\nthe player knows; the spell now being memorized is kept in +0xD0. If it is the\none already in memory the player is told \"already memorized\". Otherwise the\nspell in memory is replaced (end_memorized_spell) and the time left to learn\nit, +0xD2, is the spell's learning time (+0x1E of its table entry) less the\nplayer's own score at +0x30, never below 0: with no time left the player has\n\"finished memorizing\" it, else has \"begun to memorize\" it.",
+      "source": "DOS function documentation"
+    },
+    "0x00405651": {
+      "name": "cast_spell",
+      "description": "Cast the spell in memory.  The spell number is in +0xD0 of the player record\n(-1 when no spell has been memorized); the spell table entry gives the number\nof words the command needs (+0x20), the cost in ions (+0x2A, a long; the\nplayer's ions are the long at +0x94), an amount at +0x2E that sets the time\nuntil the spell wears off (+0xCE) and the item the spell needs (+0x32, -1\nfor none).  The player is told when no spell is in memory, when it is still\nbeing memorized or when the ions are not enough.  The room hears the player\nchant, (\"You hear some mumbling\" when the place is dark), the ions are paid,\nand the spell's own routine (+0x22) is called.  A spell that needs an item\nuses it up: it is taken from the pack (the item's weight at +0x28 of the item\nrecord is taken off the word at +0xCC) and, when the\nplayer carries none, the player is told what is needed.",
+      "source": "DOS function documentation"
+    },
+    "0x0040596F": {
+      "name": "spell_enchantment",
+      "description": "The spell \"Enchantment\" (the first routine of its entry in the spell table):\nthe word after the command names an item the player carries. Only a weapon or\narmour (item kind 0 or 2, +0x1C of the item record) that is still \"pure\" can\nbe enchanted: its condition (+0x50 of the player record, 100 to 199) is raised\nby one for a price in ions of four times ten times the item's rating\n(item_rating) times the condition less 99.  When the player has the ions the\nprice is taken and the item is enchanted; else the price is shown (\"You need\n... ions to enchant\").  An item not carried gives \"You're not carrying a ...\",\nan item of another kind or already enchanted as far as it goes \"Nothing\nhappens!\" and a condition below 100 \"Enchantment only works with pure,\nunscratched items!\".",
+      "source": "DOS function documentation"
+    },
+    "0x00405B0D": {
+      "name": "spell_light",
+      "description": "The spell \"Light\" (the first routine of its entry in the spell table).  If\nthe place the player stands in is dark the room hears \"With an incredible\naura, this area lights up brightly.\" (the player is told the same),\notherwise the player is only told \"...casted!\".  Either way bit 2 of the\nflag long +0xE0 of the player record is set (the spell is in force).",
+      "source": "DOS function documentation"
+    },
+    "0x00405BAB": {
+      "name": "spell_dispell_magic",
+      "description": "The spell \"Dispell Magic\" (the first routine of its entry in the spell\ntable).  First every other player in the year (found through the year\nrecord's list of user numbers) who has a spell running (+0xCE above 0) has\nit ended: the running count is cleared and the second routine (+0x26) of the\nspell table entry the player has in memory (+0xD0) is called with that\nplayer as the current user.\nThen the current user is put back as it was.  The darkness of the place (the\nword at +0x1C of the room record) is lowered by the caster's level (+0x2A);\nbelow 2 it counts as gone, and when it is 0 the room is told \"The darkness\nhas been lifted from this area.\"  The room is saved and the player is told\n\"...casted!\".",
+      "source": "DOS function documentation"
+    },
+    "0x00405D2D": {
+      "name": "spell_darkness",
+      "description": "The spell \"Darkness\" (the first routine of its entry in the spell table).\nWhen the place is not dark\nalready (the word at +0x1C of the room record is 0) it becomes dark for as\nlong as the caster's level plus 1 says (+0x2A of the player record), the room\nis saved and the caster and the room are told \"Darkness suddenly overcomes\nthis area.\"  If the place is dark already the caster is told \"Nothing\nhappens!\".",
+      "source": "DOS function documentation"
+    },
+    "0x00405DD3": {
+      "name": "spell_invisibility",
+      "description": "The spell \"Invisibility\" (the first routine of its entry in the spell\ntable).  A player who is not invisible yet (bit 4 of the\nflag long +0xE0 of the player record) becomes invisible: the flag is set,\nthe player is told \"You begin to fade away.\" and the room is told\n\"<player> begins to fade away.\".  An invisible player is told \"You're\nalready invisible!\".",
+      "source": "DOS function documentation"
+    },
+    "0x00405E64": {
+      "name": "spell_wall_of_ice",
+      "description": "The spell \"Wall of ice\" (the first routine of its entry in the spell table):\nthe word after the command is a direction (north, south, east or west, 0 to 3;\nthe direction words are tried by direction_from_word).  The exit of the place\nthe player stands in (the word at +0x0E of the room record indexed by the\ndirection; 1 is an open exit) is closed with ice (set to 2), the room is\nsaved, the caster and the room hear \"A giant wall of ice to the <direction>\nhas emerged from the ground.\" and the same is done on the other side: in the\nneighbouring place the opposite exit (the direction's pair, 0 and 1, 2 and 3)\nis closed.  The spell fails (\"For some reason, the spell fails in this area.\")\nwhen player_far_from_origin says the place does not allow it, and with\n\"Nothing happens!\" for a bad direction or an exit that is not open.",
+      "source": "DOS function documentation"
+    },
+    "0x00406018": {
+      "name": "spell_ion_force_field",
+      "description": "The spell \"Ion Force Field\" (the first routine of its entry in the spell\ntable): the word after the command is a direction (north, south, east or west,\n0 to 3; direction_from_word looks the word up).  The exit of the place the\nplayer stands in (the word at +0x0E of the room record indexed by the\ndirection) has to be open (1), and the player must not be in the home year\n(the year read from option 38 into master_year).  The exit is then set to the\nplayer's level plus 19 (the strength of the field), the room is saved, the\ncaster and the room hear \"The wall to the <direction> begins to radiate.\" and\nthe same is done on the other side: in the neighbouring place the opposite\nexit (the direction's pair, 0 and 1, 2 and 3) gets the same value.  The spell\nfails (\"For some reason, the spell fails in this area.\") when\nplayer_far_from_origin says the place does not allow it, and with \"Nothing\nhappens!\" for a bad direction, an exit that is not open, or the home year.",
+      "source": "DOS function documentation"
+    },
+    "0x004061F8": {
+      "name": "spell_write",
+      "description": "The spell \"Write\" (the first routine of its entry in the spell table):\ncopies a spell out of the player's spell book onto a scroll.  The word after\nthe command is a spell name, shortened as far as it stays unique (SAMETO);\nit is looked up among the twenty spell numbers the player knows (+0x64 of the\nplayer record, -1 = empty).  If the spell is not known the player is told\n\"You don't have that spell in your spell book.\".  Otherwise the first empty\nplace in the pack (the ten item numbers at +0x3C, -1 = empty) takes item 3\n(the scroll) and the spell number goes to the item's word at +0x50 (the\nscroll's content); the player hears \"You have completed the scroll.\".  A\nfull pack ends with \"The spell fails.\".",
+      "source": "DOS function documentation"
+    },
+    "0x004062BC": {
+      "name": "spell_clone",
+      "description": "The spell \"Clone\" (the first routine of its entry in the spell table): makes a\nsecond copy of an item the player carries.  The word after the command names\nthe item (find_held_item looks it up in the pack); without a match the player\nis told \"You're not carrying a <word>.\", with a full pack the spell fails. The\ncost is 200 ions for each point of the item's rating (item_rating); a player\nwith too few ions is told \"It's going to take <cost> ions to clone the\n<item>.\".  Otherwise the ions are paid.  A potion (kind 6, +0x1C of the item\nrecord) explodes one time in three: the player takes 9 points of damage (+0x26\nof the player record; below 1 the player dies), 10 is added to the word at\n+0x9A, the item is gone and the room hears of it.  Items 266 and 267 cannot be\ncloned.  Otherwise the item number and its condition (+0x3C and +0x50) are\ncopied to the free place and the player and the room are told the item has\nmagically appeared.",
+      "source": "DOS function documentation"
+    },
+    "0x00406635": {
+      "name": "spell_summon_creature",
+      "description": "The spell \"Summon Creature\" (the first routine of its entry in the spell\ntable): the word after the command names a monster (the monsters have user\nnumbers from line_count up to slot_count; their record starts with the name,\nand the word may be shortened as far as it stays unique).  The spell works\nwhen the monster is not the first one of the monster range or is a monster\n(+0xD6 is 2).  First every monster of the caster already held as a follower\n(+0xD6 2, +0xD4 1, +0xDC the caster's user number) is freed by\nmonster_freed_confused.  Then the named monster is held (+0xD4 becomes 1) when\nits score (+0x36) is lower than the caster's, else it is left free (0); the\nmonster's master (+0xDC) is the caster and the caster's +0xDC the monster.\nThe player is told \"You've just summoned <monster>!\".  Without a match the\nspell fails.",
+      "source": "DOS function documentation"
+    },
+    "0x0040678C": {
+      "name": "spell_command_creature",
+      "description": "The spell \"Command Creature\" (the first routine of its entry in the spell\ntable): the caster orders the monster that follows him (the user number in\n+0xDC of the caster's record, only while that monster is held, +0xD4 is 1).\nThe words after the spell's own word (at most 20 in all) are moved down one\nplace, so that they read as a command typed by the monster; the command is\nlooked up in the player command table (find_command_by_name) and, unless it is\none of the sysop-only commands (+0x1A), its routine runs with the monster as\nthe current user, then the caster is the current user again and is told\n\"...casted!\".  Else the player hears \"The spell fails.\".",
+      "source": "DOS function documentation"
+    },
+    "0x0040689F": {
+      "name": "spell_area_lock",
+      "description": "The spell \"Area Lock\" (the first routine of its entry in the spell table):\nputs the caster's name on the place he stands in.  The place has to be a shop\n(the word at +0x18 of the room record is 1), the player must not be far from\nthe origin (player_far_from_origin) or in the home year (master_year), and the\nshop record of the place (MJWMUTS.DAT, found by the room key) must carry the\nplayer's own name; the name is then copied into the 30 characters at +0x40 of\nthe room record, the room is saved and the player is told \"This area is now\nyours.\". In every other case the spell fails.",
+      "source": "DOS function documentation"
+    },
+    "0x004069B8": {
+      "name": "spell_magical_dexterity",
+      "description": "The spell \"Magical Dexterity\" (the first routine of its entry in the spell\ntable): the player feels \"very dexterous\" and the score at +0x3A of the player\nrecord rises by 500.  The second routine of the entry (end_spell_dexterity)\ntakes the 500 off again when the spell ends.",
+      "source": "DOS function documentation"
+    },
+    "0x004069D7": {
+      "name": "spell_hercules_strength",
+      "description": "The spell \"Hercules Strength\" (the first routine of its entry in the spell\ntable): the player feels \"very strong\" and the score at +0x32 of the player\nrecord rises by 500.  The second routine of the entry (end_spell_strength)\ntakes the 500 off again when the spell ends.",
+      "source": "DOS function documentation"
+    },
+    "0x004069F6": {
+      "name": "spell_lightning_bolt",
+      "description": "The spell \"Lightning Bolt\" (the first routine of its entry in the spell\ntable): the word after the command is a direction (0 to 5).  The bolt starts\nin the caster's place and travels up to five places in that direction.  In\neach place it lights the room (\"This area suddenly lights up with a white,\nblinding flash!\"); if the master (the user number in the caster's record\n+0xDC, the player the caster is following, or the caster's own master) stands\nin that very place, the bolt hits him: the place hears \"<name> has been hit by\na lightning bolt!\", he is told so, the caster is told \"You hit <name> ...\",\nand special_attack_hit deals the blow (level times 8 plus 10 when the words\ntyped were \"cast\", otherwise level times 3 plus the letter number of the first\nletter of the fourth typed word) and the bolt stops. Otherwise the bolt reads\nthe next place: an exit that is closed by ice (2) is shattered open (on both\nsides) and stops the bolt; an exit holding a field (11 to 19) is made to\nradiate; an open exit (1 or 10) lets the bolt go on to the next place.",
+      "source": "DOS function documentation"
+    },
+    "0x00406DAA": {
+      "name": "spell_meteor_swarm",
+      "description": "The spell \"Meteor Swarm\" (the first routine of its entry in the spell table).\nThe caster may name an amount of ions after the command (the second typed\nword, read as a long); it counts when it is above 50000 and the caster has\nmore than 50000 ions himself.  It is then limited to the ions the caster\nholds, taken from him, and divided by 50000: the number of blows.  Without\nsuch a word the blows are 0.  The caster and the place are told that a swarm\nof meteors is released (\"... released from <name>'s hands!\", the sound 9).\nThen every other player in the same place (the year record lists the users of\nthe year) takes a blow of level times 15 (special_attack_hit, the bonus being\nthe number of blows still left, which drops by one for each player hit and\nstops at 0) and is told \"You've been hit by a giant meteor!\", unless the\nlevels are too far apart: a player (user numbers below the count of terminals)\nwhose level, plus or minus the level window in option_val[40],\npasses the caster's can only be struck when the class of the caster has the\npermission word at +0x2E of its template (class_tab) set.",
+      "source": "DOS function documentation"
+    },
+    "0x00407007": {
+      "name": "spell_search",
+      "description": "The spell \"Search\": the typed word (the second one) is matched against the\nnames of the other players who are playing (every user number below the end of\nthe user range slot_count, find_user_record gives the record).  The first\nmatch tells the caster which year the player is in (\"<name> is the year <2000\n+ 100 times the third position word> A.D.\") unless the player's flag long\n+0xE0 has the value 8 set, which gives \"For some reason you can't search\n<name>!\".  A caster who finds nobody gets \"The spell fails.\"",
+      "source": "DOS function documentation"
+    },
+    "0x004070D6": {
+      "name": "spell_find",
+      "description": "The spell \"Find\": like Search, but it walks the users of the caster's year\n(the year record lists them).  A player who matches the typed word and has\nthe value 8 of the flag long +0xE0 clear (and is not the first monster number\nline_count, a sentinel) is described as \"<name> is right here!\" or as the\ndistance to him in places east or west and north or south (\"3 east; 2\nnorth; \"); he is also sent the message \"You suddenly get the feeling that\nyou should get out of here.\"  If he cannot be found the caster hears \"For\nsome reason,you can't find <name>!\", and with no match at all \"The spell\nfails.\"  The distances reuse the loop counter and the found flag, as the\noriginal does.",
+      "source": "DOS function documentation"
+    },
+    "0x004072D5": {
+      "name": "spell_hide",
+      "description": "The spell \"Hide\" (the first routine of its entry in the spell table; the\nsecond, end_spell_hide, ends it): the caster is told \"You begin to fade away.\"\nand the place \"<name> has magically disappeared!\"; the values 4 and 8 of his\nflag long +0xE0 are set (4 is the invisible flag of Invisibility; 8 keeps him\nfrom Search and Find).",
+      "source": "DOS function documentation"
+    },
+    "0x00407341": {
+      "name": "spell_poison_bolt",
+      "description": "The spell \"Poison Bolt\" (and the staff of kind 3, which calls it): a sibling\nof Lightning Bolt (spell_lightning_bolt).  The word after the command is a\ndirection; the bolt flies up to five places.  In each place the room is told\n\"Something just flew right by you!\".  If the master (+0xDC of the caster's\nrecord) stands in the place he is hit: the place and he are told, the caster\nhears \"You've hit <name> with a poison bolt!\" when he is somewhere else,\nspecial_attack_hit deals a blow of twice the caster's level (bonus 5) and the\ncaster's word +0x9A of the target grows by 5 times the level (a poison count),\nand the bolt stops.  Otherwise the bolt reads the next place: an exit with a\nfield (11 to 19), a strong field (above 19) or ice (2) stops it with a message\nnaming the direction (a poison dart hits the gate, melts in the ion field,\nhits the wall of ice); an open exit (1 or 10) lets it go on.",
+      "source": "DOS function documentation"
+    },
+    "0x00407686": {
+      "name": "end_memorized_spell",
+      "description": "The running spell of the current player ends.  Does nothing unless the\nspell time (+0xCE of the player record) is above 0.  Then the time is\ncleared; if the spell in memory (+0xD0 indexes the spell table) has a second\nroutine (+0x26 of its table entry), the player is told \"The magic of the\n<spell> spell fades away.\" and that routine undoes the spell.",
+      "source": "DOS function documentation"
+    },
+    "0x004076D6": {
+      "name": "end_spell_light",
+      "description": "The second routine of the Light spell: the flag 2 of the flag long +0xE0 of\nthe player record is cleared (the light is gone).  When the place is dark\nagain the player is told \"Darkness suddenly overcomes this area.\" and the\nplace hears the same.",
+      "source": "DOS function documentation"
+    },
+    "0x0040775F": {
+      "name": "end_spell_invisibility",
+      "description": "The second routine of the Invisibility spell: the flag 4 of the flag long\n+0xE0 is cleared, the player is told \"You reappear!\" and the place hears\nthat the player has magically appeared.",
+      "source": "DOS function documentation"
+    },
+    "0x004077CD": {
+      "name": "end_spell_dexterity",
+      "description": "A spell ends that had raised a score by 500: the score +0x3A of the player\nrecord goes back down.",
+      "source": "DOS function documentation"
+    },
+    "0x004077D9": {
+      "name": "end_spell_strength",
+      "description": "A spell ends that had raised a score by 500: the score +0x32 of the player\nrecord goes back down.",
+      "source": "DOS function documentation"
+    },
+    "0x004077E5": {
+      "name": "end_spell_hide",
+      "description": "The second routine of the Hide spell: the player is told \"You reappear!\",\nthe place hears that the player has magically appeared, and the flags 4 and\n8 of the flag long +0xE0 are cleared.",
+      "source": "DOS function documentation"
+    },
+    "0x00407851": {
+      "name": "read_scroll",
+      "description": "The command READ followed by the name of a scroll the player carries (item\nkind 5, +0x1C of the item record): the scroll's spell goes into memory. The\nspell in memory is ended first (end_memorized_spell).  The player hears that\nthe spell is memorized and that the scroll disappears; the place hears the\nplayer mumbling to \"hisself\" or \"herself\" (+0xC8 of the player record, 0 for\nthe first word).  The spell number of the scroll (+0x50 of the player record,\nthe word beside the slot) becomes the spell in memory (+0xD0), the time left\nto learn it (+0xD2) is cleared, the item's word +0x28 is taken from the word\n+0xCC, and the slot is emptied.  An item that is no scroll gets the help text\nfor READ, an item not carried \"You're not carrying a ...\".",
+      "source": "DOS function documentation"
+    },
+    "0x004079D3": {
+      "name": "spell_cure_poison",
+      "description": "A command with a player's name as its second word: cures that player's\npoison.  The first player (user numbers 0 up) who is in the game (state 2)\nand whose name matches the word is the one.  If his poison word (+0x9A of\nthe player record) is above 0 it is cleared, he is told by the caster\n(\"<name> has just cured your poison!\") and the caster hears \"You have just\ncured <name>'s poison!\"; else the caster hears that the player does not need\ncuring.  When nobody matches the caster is told so.",
+      "source": "DOS function documentation"
+    },
+    "0x00407A7F": {
+      "name": "spell_pick_lock",
+      "description": "A command with a direction as its second word: the player picks the lock of\nthe gate to that direction.  An exit word (+0x0E of the room record, one\nper direction) from 12 to 19 is a locked gate: it becomes 10 (open), and so\ndoes the exit word of the next place on the other side (the opposite\ndirection); the player is told \"The gate to the <direction> opens!\", the\nplace hears \"<name> has just picked the <direction> lock!\".  Other exit\nwords get only a message to the player: 10 \"already unlocked\", 11 \"not\nlocked\", all else \"there is no gate\".  No direction word gives the reply\nfor an unknown command.",
+      "source": "DOS function documentation"
+    },
+    "0x00407C2C": {
+      "name": "point_staff",
+      "description": "Handles the command that points a staff in a direction.  The command's\nfirst word (word 3 of the input, word_buf[400]) names the staff among the ten\nitem slots of the player (+0x3C); the second word (word_buf[200]) is the\ndirection, a number 0 to 3 for north, south, east or west.  A staff that\nhas no charges left (+0x50 of the slot, 0 or less) only hisses.  Anything\nthat is not a staff (kind 3 in the item record, +0x1C) is refused.  Each\nuse takes one charge.  The staff's effect depends on a second kind word of\nthe item record (+0x1A).",
+      "source": "DOS function documentation"
+    },
+    "0x00407E09": {
+      "name": "staff_make_room",
+      "description": "The staff effect that opens a way in the given direction: the place next to\nthe player's (x, y, year) in that direction is looked up in the room file\n(MJWMUTR); if no room is there yet, one is made (open_exits_to_new_place).  If\na room exists already the staff keeps its charge and \"Nothing happens!\" is\nshown.",
+      "source": "DOS function documentation"
+    },
+    "0x00407ECC": {
+      "name": "move_player",
+      "description": "The movement command: \"n\", \"north\", \"e\", \"east\", \"s\", \"south\", \"w\" and\n\"west\" all run this routine, and the word the player typed (word_buf) tells\nit which way to go.  The direction number (0 to 3 for north, south, east\nand west, from direction_from_word) indexes three tables of steps in the\nshared data: x at dir_dx, y at dir_dy and the year at dir_dyear.  Every\nposition is kept between -98 and 98 on the x and y axes.\n\nA player who is too heavy to move (flag 0x40 of the flags +0xE0 of the\nplayer record) is told so.  Otherwise the exit word of the room record\nin that direction (+0x0E of the room, indexed by the direction) decides:\n  0        no ordinary exit; a player with flag 1 (walks through walls) goes\n           anyway, and the rooms beyond are opened first; anybody else is\n           told the way is blocked;\n  1, 10    an ordinary exit: the others in the place see the player leave\n           (unless the place is dark or the player has flag 4, the\n           invisibility), the position changes and the new room is read\n           from MJWMUTR.  If there is no such room the position is put\n           back and the player is told so; otherwise the map slides, and\n           the arrival is described and announced (a player may be struck\n           back from a private place if neither the name of the owner nor\n           the place's own name fits);\n  2        text 0x387, 11 to 19 text 0x388, 20 and above text 0x389: the\n           way is closed for other reasons.",
+      "source": "DOS function documentation"
+    },
+    "0x004083F9": {
+      "name": "show_map",
+      "description": "The \"map\" command: draws the player's small map of the places seen.  The\nmap is a block of 9 by 9 characters kept per user (map_grids, ten text rows\nof ten characters), shown with north at the top, the player at the centre\n(\"Y\") and a key for the letters.  Only a user number below the number of\nplayers the map was allocated for (line_count) gets one.",
+      "source": "DOS function documentation"
+    },
+    "0x0040849C": {
+      "name": "quit_game",
+      "description": "The \"quit\" and \"exit\" commands: the player leaves the game.  Not allowed\nwhile the character is in combat (+0xD8 of the player record above 0).\nWhen this user is the one that runs the monster clock (poll_user) the clock\nis stopped and handed to the next user who is in the game (state word\n+0xD6 equal to 2); then the character is saved, put into state 3 (gone),\nthe user's menu state is set to 3 and everybody hears that the character\nhas dematerialized.",
+      "source": "DOS function documentation"
+    },
+    "0x004085E3": {
+      "name": "look_around",
+      "description": "The \"look\" command.  What it shows depends on what the player typed after\nthe word (word_buf) and on the place:\n  - a dark place (place_is_dark) only gets the message TOODARK;\n  - a user with the module's own word count num_words equal to 1 gets the\n    plain description of the place (describe_place) and nothing more;\n  - the name of a player or monster in the place: that one is looked at\n    (class and level, how hurt it is, and what it carries in its first\n    item slot); the others in the place see the player look;\n  - the name of something held (find_held_item, an item slot of the player\n    record): a weapon (item kind 0) or an armour (kind 2) is described by\n    its condition, a scroll-like kind 3 and a kind 1 (a creature's remains)\n    and a kind 5 (a spell) by their own message; the condition of a weapon\n    or armour above 100 means it is magical (condition minus 100 is its\n    plus);\n  - a direction word: the player peeks into the next place, if there is\n    one and the way is an ordinary exit, by stepping there for the\n    duration of the description (look_ahead is set to 1 meanwhile), then\n    stepping back; the others see the look both ways.",
+      "source": "DOS function documentation"
+    },
+    "0x00408E5F": {
+      "name": "describe_place",
+      "description": "The plain description of the player's place (used by \"look\" and by the\nlook in a direction): the street address of the room (+0x5E of the room\nrecord) in red, the compass position (x east, y north) in green, and for\neach of the four directions a line with the direction name and what lies\nthat way, from the exit word of the room record (+0x0E, indexed by the\ndirection): 10 open gate, 2 wall of ice, 11 to 19 closed gate, 20 and\nabove ion force field, 1 area continues.  Then the others in the place\nand the items on the floor are listed (list_room_items, scan_place_occupants).",
+      "source": "DOS function documentation"
+    },
+    "0x00409030": {
+      "name": "scan_place_occupants",
+      "description": "The scan of the place the player stands in (called when the player arrives\nin a place and by the \"who\" command; word_buf holds the word typed).  It\nwalks the user numbers of the player's year (the year record, 4:17AA, the\nwords +0x320 and the count +0x4B0) and sorts the others (never the player,\ncur_user, and nobody invisible, flag 4 of +0xE0) by the state word +0xD6:\n  - 2, in the same place (+0x20 and +0x22 equal): kept in a list of at most\n    99 numbers (users, and monsters, whose numbers lie above nterms);\n  - -5 and -4 (an egg, -4 one that is hatching), in the same place: only\n    counted;\n  - 2, one step north, south, east or west of the player, where the room\n    record has an ordinary exit that way (+0x0E, 1 to 10): the direction name\n    is added to a text, once per direction (the \"shadows\"). It then prints \"A,\n    B and C are here with you.\" (or \"is here.\") and, for the \"who\" command,\n    makes the menu buttons and shows or announces the look around; the shadows\n    (\"You see shadows to the north, east.\"), and the eggs follow.  Last, for a\n    visible player (num_words equal to 1), each monster of the list that has\n    no fight partner or an invalid one is, with the chance given by a word of\n    option_val (index 13), put on the attack list with the player as its\n    partner, and the player is told \"name class: cry, name!\". progress_mark\n    gets 42 to 44 before three of the steps, which looks like a trace of where\n    the routine was.",
+      "source": "DOS function documentation"
+    },
+    "0x00409656": {
+      "name": "show_status_screen",
+      "description": "The status screen of the player (the \"status\" command, and the first part of\nthe \"inventory\" one): name and class, exhaustion, the six scores, hit points,\nwhether poisoned, experience, level, riblets and ions, the armour worn and the\narmour class, the opponent or the summoned partner, the spell readied and the\nyear.  Ends by listing the inventory (list_inventory), whose call is the last\nstatement.  Colours: 12:12FC \"\\e[1;33m\" yellow for the values, 12:1304\n\"\\e[1;36m\" cyan for the labels.",
+      "source": "DOS function documentation"
+    },
+    "0x004099FA": {
+      "name": "list_inventory",
+      "description": "The \"inv\" command: the names of the ten item slots of the player\n(+0x3C of the player record, -1 for an empty slot), each followed by its\ncount in parentheses when the same item was listed before, and by \", \";\nthe last separator becomes a full stop, and an empty inventory reads\n\"Nothing.\".  The text is built in inv_text.  The table of counts in\ninv_counts (one word per item number, as many as item_count) is cleared first.\nFor the \"inv\" word it also fills the menu buttons (the first 11 letters of\neach item name) and, for a visible player in a lit place, the others see\nthe player look in the pack.",
+      "source": "DOS function documentation"
+    },
+    "0x00409C83": {
+      "name": "list_room_items",
+      "description": "The \"items\" list (the items lying in the place the player stands in).  The\ntext is built in items_text: the item numbers of the six slots at +0x1E of the\nroom record (room_buf; -1 for an empty slot), each name with its article (\"a\nsword\") unless it ends in \"s\", followed by its count in parentheses when the\nsame item was listed before, and by \", \"; the last separator becomes a full\nstop.  The table of counts in room_item_counts (one word per item number, as\nmany as item_count) is cleared first.  For the \"items\" word it also fills the\nmenu buttons (the first 11 letters of each item name).  The text is sent as\nmessage GRO (an empty place says LONGR first); for the \"items\" word the player\nis also shown PLLOO and the others in the place are told, without the player.",
+      "source": "DOS function documentation"
+    },
+    "0x00409EEC": {
+      "name": "drop_item",
+      "description": "The \"drop\" command.  A word count below 2 answers \"What?\".  The item is looked\nfor among the ten the player carries, by the word typed after the command\n(word_buf + 200, word 2); not found says NOTCAR with the word. The player is\ntold DROPI, and the others in the place see \"Name dropped his/her item.\" (a\ndark place or an invisible player, flag 4 of +0xE0, says HITGR instead of the\nsentence) and are told by a broadcast.  The item goes into a free slot (-1) of\nthe six of the room record (room_buf, +0x1E item number, +0x2A its companion\nword); when there is none, a slot is chosen at random and the item lying there\nis swapped into the player's slot (the player is told IMA and IDI, or MENT in\nthe dark, and the others see it too).  The player's load (+0xCC) loses the\nweight (+0x28 of the item) of the dropped item and gains that of the one taken\nin exchange.  The room record is saved.  Last, when flag 0x40 of +0xE0 is set\n(the player is encumbered) and the load has fallen under the limit (option_val\nindex 14 times the score +0x32), the flag is cleared.",
+      "source": "DOS function documentation"
+    },
+    "0x0040A1C4": {
+      "name": "get_item",
+      "description": "The \"get\" command.  A word count below 2 answers \"What?\".  For the word\n\"egg\" a user (a number below nterms) is told \"Hey! Eggs are poisonous!\"\nand nothing else happens.  A dark place says TOODARK.  Otherwise the first\nfree slot (-1) of the ten the player carries is found and the item looked\nfor among the six in the room record (room_buf, +0x1E item number, +0x2A its\ncompanion word) by the word typed after the command (word_buf + 200, word 2);\nnot found says NOI with the word.  An item whose weight (+0x28) is more than\nten times the player's score (+0x32), for a user whose score is under 60, is\ntoo heavy: NOSTR.  With no free slot a slot is chosen at random and the\nitem lying there is swapped into the room (the player is told FESAC and the\nothers see OFES, or IMAP when the player is invisible, flag 4 of +0xE0, and\nare told by a broadcast).  The player is told PIC (the others see HPIC, or\nIDI for an invisible player) and a broadcast follows.  The load (+0xCC)\ngains the weight of the item taken and loses that of the one put back, the\nroom slot receives the swapped item and the room record is saved.",
+      "source": "DOS function documentation"
+    },
+    "0x0040A540": {
+      "name": "throw_item",
+      "description": "The \"throw\" command (the item, word_buf + 400, third word; the direction,\nword_buf + 200, second word).  A word count below 3 answers \"What?\".  An item\nnot carried says NOTCAR with the direction word; a word that is not one of\nnorth, south, east and west (direction_from_word) answers \"What?\".  The\nplayer is told THRO and the others in the place see \"Name throws his/her\nitem north.\" (HTHRO; not when the player is invisible, flag 4 of +0xE0, or\nthe place is dark).  The player's load (+0xCC) loses the weight (+0x28) of\nthe item.\nThe room it lands in is taken from the player's place (+0x20, +0x22, +0x24)\nplus the step of the direction in the tables dir_dx, dir_dy and dir_dyear.\nThat key is used only when the exit of the room record in that direction\n(+0x0E, indexed by the direction) is of kind 1 or 10; for any other kind\nthe key is the player's own place.  A room that is not the one loaded is\nread first.  The item goes into a free slot (-1) of the six of the room\nrecord (+0x1E item number, +0x2A its companion word); when there is none,\na slot is chosen at random and the item lying there is swapped into the\nplayer's pack (the player is told IMA, the output is flushed, the others\nsee IDI unless the place is dark, and the load gains its weight).  The room\nrecord is saved.  For an exit of kind 1 the room's others see LANDD with the\nopposite direction name (the table dir_names at the direction plus or minus\none: south for north, north for south, west for east, east for west); for\nany other kind the place sees LANDF, or HITGR in the dark.  The pack slot\ntakes the swapped item (or -1).  Last, when the load is at or below the\nlimit (option_val index 14 times the score +0x32) the flag 0x40 of +0xE0 (the\nplayer is encumbered) is cleared.",
+      "source": "DOS function documentation"
+    },
+    "0x0040A9AF": {
+      "name": "start_combat",
+      "description": "The \"combat\" command: the player starts a fight with a user or a monster (the\nword typed after the command, word_buf + 200, names the target).\nprogress_mark is set to 46 first, as the other routines do before their steps\n(a trace of where the routine was).  A word count below 2 answers\n\"What?\". A dark place says TOODARK; no one of that name in the place says NOI\nwith the word; the player themselves say CANTCOY.  For a user (the player's\nnumber below the monsters', line_count) who is at the target's number or\nbelow, the levels decide: a target whose level (+0x2A) plus the limit\noption_val index 40 is still under the player's refuses with PICKLIT, one\nwhose level minus the limit is over the player's refuses with PICKBIG, unless\nthe player's class (class_tab, +0x2E) has the word set.  Otherwise the target\nis stored as the player's fight partner (+0xDC).  A monster (number above\nnterms-1) is put on the attack list and prints \"The name class: cry, target!\"\nto the place and tells the place it is no longer frozen or confused.  An\ninvisible player (flag 4 of +0xE0) becomes visible.  The three messages RCOM1\n(to the player, with the target's name), RCOM2 (to the target, with the\nplayer) and RCOM3 (to the others, with both) announce the challenge, and the\nplace is told by a broadcast that leaves out the player and the target.",
+      "source": "DOS function documentation"
+    },
+    "0x0040ABFD": {
+      "name": "attack_target",
+      "description": "The attack command, also the words hit, kick, punch, slap and the like of the\ncommand table (the word typed after it, word_buf + 200, names the target;\nword_buf itself is the command word, shown in its -ing form). progress_mark is\nset to 50 first (a trace of where the routine was). A dark place\nsays TOODARK.  With a word count of 1 the target is the fight partner the\nplayer already has (+0xDC; none says NOTRC); otherwise it is the word typed,\ncut to 19 letters.  Nobody of that name in the place says NOI (with the\npartner's name or the word), or COMWHO / WNH.  The player cannot attack\nthemselves (CANTCOY).  For a user (below the monsters' numbers, line_count)\nthe levels decide, as in the challenge command start_combat: PICKLIT or\nPICKBIG unless the player's class (class_tab, +0x2E) has the word set.  An\ninvisible player (flag 4 of +0xE0) becomes visible.  roll_attack_figure\ndecides with the target number and -1 whether the attack goes on: on 1 the\nplayer (MIS2), the target (MIS3) and the others (MIS4, then a broadcast to the\nplace, without the player and the target) are told, a monster target is freed\nfrom confusion and hit_with_weapon strikes; otherwise the player (UMIS), the\nothers (HMIS and a broadcast) and the target (YMIS) are told that it failed.",
+      "source": "DOS function documentation"
+    },
+    "0x0040AF16": {
+      "name": "give_gold",
+      "description": "The \"give\" command: gives gold to another player in the place.  progress_mark\nis set to 52 first (a trace of where the routine was).  A word count\nbelow 3 answers \"What?\".  The second word (word_buf + 200) names the player\n(nobody of that name in the place says WNH with the word); the third word\n(word_buf + 400) is the amount, read with atol; a negative amount answers\n\"What?\" (sic: zero is accepted).  A player who has less gold (+0x90) than the\namount is told ONLH with how much he or she has.  Otherwise the amount leaves\nthe player's gold and is added to the target's, the target is told GGIV (who\ngave it and how much) and the player UGGIV (to whom and how much).",
+      "source": "DOS function documentation"
+    },
+    "0x0040B03F": {
+      "name": "wield_item",
+      "description": "The \"wield\" command: strikes the fight partner (+0xDC) with an item that the\nplayer carries (the second word, word_buf + 200).  progress_mark is set to 53\nfirst (a trace of where the routine was).  A word count below 2\nanswers \"What?\".  A dark place says TOODARK.  Without a fight partner in the\nplace the player is told NOTRC or WHN (the partner's name); an item that is\nnot carried says NOTCAR.  For a user (below the monsters' numbers, line_count)\nthree tests turn the blow away: the item is too heavy (its +0x28 above five\ntimes the score +0x32; NSTRW), the player is encumbered (flag 0x40 of +0xE0;\nTOEN) or exhausted (+0xCA above 99; TOEX).  An invisible player (flag 4 of\n+0xE0) becomes visible.  roll_attack_figure decides with the target number and\nthe pack slot whether the blow lands.  If it does, the player (PLHIT), the\ntarget (WHHIT) and the others (ALHIT, then a broadcast to the place, without\nthe player and the target) are told, a monster target is freed from confusion,\nthe exhaustion (+0xCA) grows by what the item weighs more than the score +0x38\n(but not above 100) and hit_with_weapon strikes; otherwise the player (DODGE),\nthe target (MISS5) and the others (MISS6 and a broadcast) are told that it\nfailed.",
+      "source": "DOS function documentation"
+    },
+    "0x0040B409": {
+      "name": "list_known_spells",
+      "description": "The \"list\" command: lists the spells the player knows.  progress_mark is set to\n54 first (a trace of where the routine was).  The twenty words at\n+0x64 of the player record hold the numbers of the known spells (-1 =\nnone); each is printed with its name and the number of points by which its\nlevel (+0x1E of the spell table spell_tab) is above the player's score +0x30\n(never below zero), three to a line.  The first one is introduced by TRIO;\na player who knows none is told TRII.",
+      "source": "DOS function documentation"
+    },
+    "0x0040B4D2": {
+      "name": "wear_armour",
+      "description": "The \"wear\" command: puts on a piece of armour the player carries (the second\nword, word_buf + 200).  progress_mark is set to 55 first (a trace of where the\nroutine was).  A word count below 2 answers \"What?\"; an item not\ncarried says NOTCAR; an item that is not armour (kind 2 at +0x1C of the item\nrecord) says NOTAR.  An armour heavier (+0x28) than ten times the score +0x32\ncannot be put on by a user with a score below 60: the player is told so with\nprf and outprf.  The piece of armour already worn (+0x8C, its condition +0x8E)\nis taken off first: its weight leaves the load (+0xCC), the player is told\nREAR, the others REARA (a broadcast to the place without the player).  The new\npiece moves from the pack slot to +0x8C with its condition (+0x50 of the slot)\nto +0x8E; the slot takes the old piece and its condition, or -1 when nothing\nwas worn.  Its weight leaves the load, the player is told PUTAR and the others\nPUTARA (and a broadcast).",
+      "source": "DOS function documentation"
+    },
+    "0x0040B783": {
+      "name": "remove_armour",
+      "description": "The \"remove\" command: takes off the armour worn (+0x8C of the player record,\nits condition +0x8E).  progress_mark is set to 56 first (a trace of where the\nroutine was).  Nothing worn says NOTARM.  A free pack slot (-1 in\nthe ten words at +0x3C; the first one found) is looked for; without one the\nplayer is told TOENT.  Otherwise the player is told REMAR, the others REMARA\n(and a broadcast to the place without the player), the armour's weight (+0x28)\nis added to the load (+0xCC), the armour and its condition move into the free\nslot (+0x3C and +0x50) and +0x8C and +0x8E become -1.",
+      "source": "DOS function documentation"
+    },
+    "0x0040B8E3": {
+      "name": "sell_item",
+      "description": "The \"sell\" command (the second word, word_buf + 200, is the item or the word\n\"store\").  progress_mark is set to 57 first (a trace of where the routine\nwas).  A word count below 2 answers \"What?\". With the word \"store\" (three\nwords needed): the shop (a record of MJWMUTS) is looked up by the player's\nplace; when its name (+0x0A) is the player's own name, the third word is the\nnew sale price of the place (+0x88 of the shop record).  A negative price or\none of more than eight digits is refused. The player collects the shop's\ntakings (+0x80 of the shop record, added to the player's gold +0x90, YOUSELL\ntells how much), the room record gets the street address \"FOR SALE BY OWNER $\nprice\" (+0x5E), its state +0x18 becomes 2 and it is saved.  Any other player,\nor a place without a shop, is told NOTYERS. Otherwise the player sells an item\nto the shop: the room record must be a shop (+0x18 equal to 1, else NOTRADE),\nthe item must be carried (NOTCAR), the shop record needs a free slot of its\ntwenty (+0x28, -1 = free; OVS when none).  The price is the value of the item\n(item_price) plus the shop's percentage (shop_price_percent); a price below 1\nsays DONTWANT and a price above the shop's takings says CANTAFF.  The item\nleaves the player (his load +0xCC loses its weight +0x28), the player is told\nSOLD, gets the price and the shop keeps the item (+0x28 and its companion word\n+0x50).  Except for the \"Village Shop\" the shop's takings lose the price, and\nthe owner is told \"X sold one of your stores a Y for $ n!\"\n(tell_player_or_store).",
+      "source": "DOS function documentation"
+    },
+    "0x0040BD86": {
+      "name": "appraise_item",
+      "description": "The \"appraise\" command (the item is the second word, word_buf + 200): what the\nshop would pay. progress_mark is set to 58 first.  A word count below 2\nanswers \"What?\".  In a place whose state +0x1A is 1 the routine at\nfix_cost_quote answers instead.  In a place that is not a shop (+0x18 not 1)\nthe player is told NOTRADE, an item that is not carried says NOTCAR.  The\noffer is the item's value (item_price) plus the shop's percentage; below 1 the\nshop says WONOT, otherwise the player is told APPR with the item name and the\noffer.",
+      "source": "DOS function documentation"
+    },
+    "0x0040BE96": {
+      "name": "fix_cost_quote",
+      "description": "What a repair would cost (called by the command at appraise_item and used by no\nother code).  progress_mark is set to 59 first.  A word count below 2 answers\n\"What?\".  A place whose state +0x1A is not above 0 says NOTRADE; an item\nthat is not carried says NOTCAR (the item word is margv[1]); an item that\nis not damaged (its condition +0x50 not above 0) says CANTFIX.  The cost is\nthe damage (the condition of the item +0x1E less the one carried) times\n+0x24 of the item; a cost of 0 or less says NOCOST, otherwise COSTS tells\nthe price.",
+      "source": "DOS function documentation"
+    },
+    "0x0040BFC5": {
+      "name": "fix_item",
+      "description": "The \"repair\" command (the item, word_buf + 200).  progress_mark is set to 60\nfirst.  A word count below 2 answers \"What?\"; a place whose state +0x1A is\nnot above 0 says NOTRADE, an item not carried NOTCAR, an item that is not\ndamaged (condition +0x50 not above 0) CANTFIX.  The price is the damage\n(item condition +0x1E less the one carried) times +0x24 of the item.  A\nplayer who has less gold (+0x90) than that is told NOGOLD with the price; a\nprice of 0 or less says NOCOST.  Otherwise FIXED tells the price, the gold\nis paid and the item is back to its full condition.",
+      "source": "DOS function documentation"
+    },
+    "0x0040C175": {
+      "name": "buy_item",
+      "description": "The \"buy\" command.  progress_mark is set to 61 first (a trace of where the\nroutine was).  With two or more words the second word (word_buf +\n200) picks the job: \"credits\" calls the routine at buy_credits, \"ions\" the\nroutine at buy_ions and \"store\" buys the shop of the place; a word count below\n2 or any other word goes on to the shop's items. \"buy store\": the place must\nbe for sale (room state +0x18 equal to 2, else NOSALE).  The price is the\nshop's +0x88; the player's gold (+0x90) must cover it (else NOGOLD2).  The\nprice comes off the gold, a shop that is not the \"Village Shop\" is told of the\nsale and the old owner is paid the price (tell_player_or_store), the shop\ntakes the player's name as its new owner (+0x0A), the room state becomes 1 and\nits street address (+0x5E) reads \"STORE OWNED BY name\".  The player is told\nBUYSTR. Otherwise the place must be a shop (state 1; a place for sale answers\n\"What?\", any other place NOTRADE).  With a number from 1 to 20 as the second\nword the player buys that item of the shop's twenty slots (+0x28, -1 = empty;\nits companion word +0x50): the price is shop_sell_price of the slot; an empty\nslot or a bad number says NOTSELL, too little gold NOGOLD, no free slot in the\npack (the ten words at +0x3C of the player) NOROOM.  The item moves into the\npack (its weight, +0x28 of the item record, is added to the load +0xCC), the\nshop's takings (+0x80) grow by the price, the player pays it, is told SOLDIT\nand the owner is told \"X purchased a Y for $ n!\".  An item that weighs more\nthan ten times the player's +0x32 is too heavy: the player is told so and a\n\"drop\" of it is run at once. Without a number the shop lists its items\n(FORSALE, then two per line as \"%2d. %-20s $ %-10s\"), or says NOSTOCK when it\nhas none.",
+      "source": "DOS function documentation"
+    },
+    "0x0040C7EB": {
+      "name": "report_store",
+      "description": "The \"report\" command.  progress_mark is set to 62 first (a trace of where the\nroutine was).  The shop of the place (a record of MJWMUTS, looked\nup by the place) is read.  When its name (+0x0A) is the player's own name the\nplayer owns the shop and gets two accounting reports: REPORT (the four longs\n+0x78, +0x7C, +0x80 and +0x84 of the shop record) and REPORT2 (the longs\n+0x8C and +0x84 times 50).  Anyone else, or a place without a shop, goes on\nto the sale data: a place for sale (room state +0x18 equal to 2) tells the\nprice (+0x88), the assessed value (+0x84 times 50) and the tax rate (+0x84)\nin ASSESS, followed by \"Owned By\", the owner's name or VILLAGE for the\n\"FOR SALE\" shop, and the items sold with the store (WSALE, then\n\"number. name\" for each of the twenty slots that holds one).  Any other\nplace answers NOSALE2.",
+      "source": "DOS function documentation"
+    },
+    "0x0040CA9F": {
+      "name": "stock_store",
+      "description": "The \"stock\" command (the item is the second word, word_buf + 200): the owner\nof the shop of the place puts a carried item up for sale in it. progress_mark\nis set to 63 first (a trace of where the routine was).  A word count\nbelow 2 answers \"What?\".  The shop of the place (a record of MJWMUTS) is\nlooked up; a place without a shop says NOTRADE and a shop whose name (+0x0A)\nis not the player's own name says NOTYERS.  An item that is not carried says\nNOTCAR.  The item goes into the first free one of the twenty shop slots (+0x28\nand its companion word +0x50; -1 = free), or the player is told NOMR when none\nis free.  The item leaves the player (his load +0xCC loses its weight +0x28,\nboth pack words become -1) and the player is told INST.",
+      "source": "DOS function documentation"
+    },
+    "0x0040CC6C": {
+      "name": "unstock_item",
+      "description": "The \"unstock\" command (the item is the second word, word_buf + 200): the owner\nof the shop of the place takes an item back out of it. progress_mark is set to\n64 first (a trace of where the routine was).  The shop of the place\n(a record of MJWMUTS) is looked up; a place without a shop says NOTRADE and a\nshop whose name (+0x0A) is not the player's own name says NOTYERS.  With fewer\nthan two words the owner gets \"Stock Report\": the items of the twenty shop\nslots (+0x28, -1 = empty), numbered, three to a line, or \"No inventory.\" when\nthe shop is empty.  With a number from 1 to 20 as the second word the item of\nthat shop slot moves into the first free one of the ten pack words (+0x3C and\nits companion +0x50 of the player; the item's weight +0x28 is added to the\nload +0xCC), the shop slot is emptied (-1) and the player is told GRABI.  An\nempty shop slot says NOTIS, no free pack slot TOEN5, a number out of range\nanswers \"What?\".",
+      "source": "DOS function documentation"
+    },
+    "0x0040CED4": {
+      "name": "set_markup_rate",
+      "description": "The \"markup\" command: the owner sets the selling rate of the shop (the long\n+0x78 of the MJWMUTS record; the message NMR names it \"the new selling rate\").\nprogress_mark is set to 65 first (a trace of where the routine was).\nThe shop of the place is looked up (NOTYERS unless its name +0x0A is the\nplayer's own).  A word count below 2 answers \"What?\"; the number in the second\nword (word_buf + 200) must lie between -3000 and 3000, else UNRE.  It is\nstored in +0x78, the record is rewritten and the player is told NMR.",
+      "source": "DOS function documentation"
+    },
+    "0x0040CFF3": {
+      "name": "set_markdown_rate",
+      "description": "The \"markdown\" command, the twin of set_markup_rate for the buying rate (the\nlong +0x7C; NDR names it \"the new buying rate\").  progress_mark is set to 66\nfirst (a trace of where the routine was).  Same checks: the owner's\nshop, at least two words, a number from -3000 to 3000 (else UNRE); the number\ngoes to +0x7C, the record is rewritten and the player is told NDR.",
+      "source": "DOS function documentation"
+    },
+    "0x0040D112": {
+      "name": "withdraw_takings",
+      "description": "The owner's \"withdrawl\" command (the original's spelling): takes gold out of\nthe takings of the shop of the place (the long +0x80 of the MJWMUTS record)\nand gives it to the player (the gold, +0x90).  progress_mark is set to 67\nfirst (a trace of where the routine was).  The shop of the place is\nlooked up (NOTYERS unless its name +0x0A is the player's own).  A word count\nbelow 2 answers \"What?\"; the number in the second word (word_buf + 200) is\nraised to 0 when negative.  When the takings are less than the number the\nplayer is told NOTEN; otherwise the number comes off the takings, the record\nis rewritten, the number goes to the player's gold and he is told WITHH.",
+      "source": "DOS function documentation"
+    },
+    "0x0040D244": {
+      "name": "deposit_takings",
+      "description": "The owner's \"deposit\" command, the twin of withdraw_takings: puts gold from\nthe player (+0x90) into the takings of the shop (+0x80).  progress_mark is set\nto 68 first (a trace of where the routine was).  Same lookup,\n\"What?\" and clamping of the number to 0 or more.  When the player has less\ngold than the number he is told TOMUCH; otherwise the number comes off his\ngold and goes onto the takings, the record is rewritten and he is told DEPH.",
+      "source": "DOS function documentation"
+    },
+    "0x0040D37C": {
+      "name": "bury_character",
+      "description": "The \"bury\" command of the account menu (MUTANTS calls it when the first word\nis BURY; the help text BURYHLP2 says \"type bury 3 to bury your wizard\"):\nmargv[1] is the class number of the character.  progress_mark is set to 69\nfirst (a trace of where the routine was).  Without a class number\nthe user is told BURYHLP2 and the class list CLASEL; a number outside 1 to 5\nsays RNGCLAS and the class list.  The characters of the account in MJWMUTPL\n(setbtv player_file) are looked up by the name that uacoff gives (a missing\nrecord is a fatal \"PLAYER NOT FOUND\" error) and searched for the one whose\nclass (+0x1E) is the number given less one; the last record is taken when none\nis. Then build_new_character makes a fresh character of that class (BRNC, \"a\nfresh one is recruited to your team\"), and the record is rewritten.",
+      "source": "DOS function documentation"
+    },
+    "0x0040D511": {
+      "name": "speak_to_room",
+      "description": "The speech commands (say, scream, shout, sing, yell): the words after the\ncommand word are said aloud.  progress_mark\nis set to 70 first (a trace of where the routine was).  With a\nsingle word it answers \"What?\".  Otherwise the room hears \"<player> <command\nword>s: <the words>\" (sound 8, broadcast to everyone in the room but the\nspeaker) and the speaker is told \"Understood!\".",
+      "source": "DOS function documentation"
+    },
+    "0x0040D5D1": {
+      "name": "resurrect_character",
+      "description": "The \"ressurect\" command (the original's spelling): lists the player's dead\ncharacters or brings one back to life.  progress_mark is set to 71 first (a\ntrace of where the routine was).  Nothing happens for a user number\nbeyond the last line (nterms). With no second word (or a word that is not a\nnumber from 1 to 5) the player's characters in MJWMUTPL (setbtv player_file,\nlooked up by the player's name; a missing record is a fatal \"PLAYER NOT FOUND\"\nerror) are walked: every one that is dead (+0x98 above -1) is shown as\n\"number. name (READY FOR RESSURECTION)\" (the name is the class table class_tab\nentry one below the counter, which looks like the original's slip), NCD when\nnone is dead. With a number n the character of class n-1 (+0x1E) is taken:\nwhen it is not dead the player is told CND.  The price is the class' +0x30\ntimes the level +0x2A; with less gold than that the player is told RESNOCAS\n(the price). Otherwise the price comes off the gold, +0x98 becomes -1 (alive),\n+0x26 takes the value of +0x28, +0x94 becomes 10000 and the record is\nrewritten; the player is told SRE.",
+      "source": "DOS function documentation"
+    },
+    "0x0040D863": {
+      "name": "open_door",
+      "description": "The door command (the direction is the second word, word_buf + 200): the\nplayer opens a door in the direction named.  progress_mark is set to 72 first\n(a trace of where the routine was).  A command word without a\ndirection word, or a word that is no direction, answers \"What?\". The direction\nnumber (0 to 3 for north, south, east and west, from direction_from_word)\nindexes the five exit words (+0x0E) of the room.  The step is +1 for north and\neast and -1 for south and west, and so names the exit on the other side of the\ndoor, in the neighbouring room. An exit of 11 is a door that can be opened:\nboth sides are made 10 (an open door), the player is told PODR and the others\nin the room see it.  The neighbouring room is read, the same is done there\nwith the opposite exit (PLDO2) and its record is saved.  An exit of 10 says\nthe door is already open (DOALO), an exit from 12 to 19 is a locked door\n(DOLOC) and anything else says there is no door (NODR).",
+      "source": "DOS function documentation"
+    },
+    "0x0040DA5F": {
+      "name": "close_door",
+      "description": "The close command (the direction is the second word, word_buf + 200): the\nplayer closes an open door, the reverse of open_door.  progress_mark is set to\n73 first (a trace of where the routine was).  Without a direction\nword, or with a word that is no direction, the answer is \"What?\". An exit of\n10 is an open door: both sides are made 11 (a closed door), the player is told\nCLDR and YCLDR, the others in the room see it, and in the neighbouring room\n(stepped to with the same direction tables as the move command) the opposite\nexit is closed too (DOORCL).  An exit above 10 says the door is already shut\n(DRAC); anything else says there is no door (NODR).",
+      "source": "DOS function documentation"
+    },
+    "0x0040DC2F": {
+      "name": "lock_door",
+      "description": "The lock command (\"lock <direction> <key>\": the direction is the second word,\nword_buf + 200, the key the third, word_buf + 400): the player locks a closed\ndoor with a key held.  progress_mark is set to 74 first (a trace of where the\nroutine was).  With fewer than three words, or a second word that\nis no direction, the answer is \"What?\".  A third word that names nothing in\nthe pack says NOTCAR with the word.\nThe item must be a key (the item's kind, +0x1C, is 4), otherwise NOTKEY.  A\nclosed door (exit 11) is locked: both sides of it, this room's exit and the\nopposite exit of the next room, are set to the key's word (+0x50 of the pack\nslot) plus one, so that a locked door holds 12 and up and only that key\nopens it again.  The player is told YLODR, the others see HLODR and CLSND.\nAn open door (exit 10) says it must be shut first (DCLFS), a door already\nlocked (above 11) says DALK and anything else says there is no door (NODR).",
+      "source": "DOS function documentation"
+    },
+    "0x0040DE99": {
+      "name": "unlock_door",
+      "description": "The unlock command (\"unlock <direction> <key>\": the direction is the second\nword, word_buf + 200, the key the third, word_buf + 400): the player unlocks\na locked door with the key it was locked with, the reverse of lock_door.\nprogress_mark is set to 75 first (a trace of where the routine was).\nWith fewer than three words, or a second word that is no direction, the\nanswer is \"What?\".  A third word that names nothing in the pack says NOTCAR\nwith the word, and an item that is no key (kind +0x1C is not 4) says NOTKEY.\nA locked door holds 12 up to 19 (the key's word +0x50 of the pack slot plus\none).  When the exit equals that, the key fits: this side and the opposite\nexit of the next room are made 11 (closed again), the player is told YUNDR\nand the others see HUNDR and CLSND.  A key that does not fit says DRWUN.  An\nopen door (exit 10) says DOALO, a closed one (exit 11) says DRAUN and\nanything else says there is no door (NODR).",
+      "source": "DOS function documentation"
+    },
+    "0x0040E130": {
+      "name": "convert_item",
+      "description": "The convert command (\"convert <item>\": the item is the second word, word_buf\n+ 200): a held item is turned into ions, the currency kept at +0x94 of the\nplayer record.  progress_mark is set to 76 first (a trace of where the routine\nwas).  Without an item word the answer is \"What?\"; a word that\nnames nothing in the pack says NOTCAR with the word.\nThe value is 100 times the item's rating (item_rating of the pack item and\nits companion word +0x50).  A kind 1 item (+0x1C of the item record) is\nworth at most 15000 and no item less than 100.  The player is told VANF\nand CONVV with the amount, the others see FLAH, the item's weight (+0x28)\nleaves the load (+0xCC), the pack slot is emptied (-1 in +0x3C and +0x50)\nand the value is added to the ions (+0x94).",
+      "source": "DOS function documentation"
+    },
+    "0x0040E2A8": {
+      "name": "post_shop_sign",
+      "description": "The sign command (\"sign <text>\": every word after the command is part of the\ntext): the owner of the shop of the place hangs up a sign.  progress_mark is\nset to 77 first (a trace of where the routine was).  The shop of the\nplace (a record of MJWMUTS) is looked up; a place without a shop, and a shop\nwhose name (+0x0A) is not the player's own name, both say NOTYERS. The words\nafter the command (word_buf + 200 on, 200 bytes each) are joined with a blank\nafter each into a text of up to 199 characters; the first 49 are kept and\nreplace the place's text (+0x5E of the room record room_buf, the street\naddress of the shipped rooms), the room is saved and the player is told WOAT\n(\"A work of art!\").",
+      "source": "DOS function documentation"
+    },
+    "0x0040E43A": {
+      "name": "heal_spell",
+      "description": "The heal command word (no further word needed): a healing spell that costs\nions.  progress_mark is set to 80 first (a trace of where the routine was).\nThe price (a long in the local \"cost\") depends on the caller's number: a\nplayer (a number below the count at line_count) pays the level (+0x2A) times\nthe class word (+0x28 of the class template, indexed by the class +0x1E),\nanyone else 350 times half the level.  The ions are the long at +0x94.  Too\nfew ions: NITH.  A player whose points (+0x26, below the maximum +0x28 and\nabove zero) can be healed gets the level plus 5 points (HEAL says how many,\nthe points are capped at the maximum with \"You're healed to the maximum!\"),\npays, and the others in the room see the body glowing.  A player with no\npoints left to heal, or already at the maximum, gets NOTHAP.",
+      "source": "DOS function documentation"
+    },
+    "0x0040E597": {
+      "name": "end_spell",
+      "description": "The command word that ends a memorised spell: when the player has one running\n(the word at +0xCE is above zero) end_memorized_spell ends it, otherwise the\nanswer is NOSC.",
+      "source": "DOS function documentation"
+    },
+    "0x0040E5BF": {
+      "name": "drink_potion",
+      "description": "The drink command word (the item is the second word, word_buf + 200): the\nplayer drinks a held item of kind 6 (+0x1C of the item record, a potion).\nprogress_mark is set to 81 first (a trace of where the routine was).\nA command with one word only, or a word that names no held item, answers\n\"What?\".  An item of another kind answers TODIDR with the item's name.\nThe potion's effect is the number in the pack companion word (+0x50 of the\nplayer, indexed by the slot): it raises one of the six scores by one, 0 the\nscore at +0x32, 1 +0x30, 2 +0x34, 3 +0x3A, 4 +0x38 and 5 +0x36.  Any other\nnumber says DRNKP and HCHK and adds five times the level to the word at\n+0x9A, which is capped at 50.  The potion's weight (+0x28 of the item\nrecord) leaves the load (+0xCC) and both slots (+0x3C item, +0x50\ncompanion word) are emptied with -1.",
+      "source": "DOS function documentation"
+    },
+    "0x0040E7C2": {
+      "name": "time_travel",
+      "description": "The time-travel command word (the year is the second word, word_buf + 200),\nfor a player only (a caller's number above the count at nterms - 1 is\nignored).  A command with one word only answers \"What?\".  The year must lie\nfrom 2000 to 9900 (otherwise CANTTRA with 9900), and the third position word\n(+0x24) becomes the century count (year - 2000) / 100, the other two\nposition words are cleared.  The same year as now says ALYR.  Otherwise the\ntrip costs 3000 ions (the long at +0x94) for each century covered\n(3000 times the difference, the absolute value): without that many ions\n(NOTENIO) the old year stays.  With them the old year's list drops the\nplayer (remove_from_year_list), the player is told HEWPORT and the others in\nthe old year see it, the new place is read (a place that does not exist yet\nis made by open_exits_to_new_place and the map grid is set up with\ninit_user_map_grid),\nthe ions are paid and TRAVY says the year, with the others in the new year\nseeing the player arrive.  Not enough ions to pay: TRAVUH,\nthe ions go to zero and the player lands in a random year (random_below\n12) and sees HECPORT.  Last, the player is entered in the new year's list\n(reserve_year_list_slot, and the x, y and user number at +0x000, +0x190 and\n+0x320 of the year record).",
+      "source": "DOS function documentation"
+    },
+    "0x0040EADA": {
+      "name": "steal_item_or_cash",
+      "description": "The \"steal\" command: a thief takes something from another player or from a\nshop of the place.  progress_mark is not touched here.  A player with no points\nleft (+0x26 below 1) who is a user is told he is dead; a user standing in the\nyear 0 (\"safe-ground\", +0x24) cannot steal; a user whose class has no\nthieving level (the class word +0x2C equal to -1) is told so, and one whose\nlevel (+0x2A) is below that class word is told the level needed (CANTSTE).\nWith a word after the command (num_words above 1) the word names a player in\nthe place (find_player_here): when the thief's level is above the victim's,\nthe first item in the victim's ten slots (+0x3C, companion word +0x50) that\nfits into a free slot of the thief's pack moves over, both sides are told\n(YOUSTEP, YOUMISS) and the load (+0xCC) of the victim drops; a thief who\ncannot take anything, or whose level is not above, is noticed (CAUGHTU,\nCAUGHTH).  Otherwise the shop of the place (a record of MJWMUTS, found by\nthe place key) is robbed: a shop that is not found says NOTRADE, one the\nthief owns INSANE.  A shop with ions in its Ion-R security system (+0x8C\nabove zero) strikes the thief (FAILSTE, FAILSTE2), loses a tenth of its\nions, costs the thief damage points (the ions over 1000, capped at 15000) and\na hundredth of the ions from his own (+0x94), and a monster is made an egg.\nA shop with none gives its takings (+0x80) to the thief's gold (+0x90) when\nno word follows, or one item of the twenty (+0x28) when the word is its\nnumber; the owner is told by tell_player_or_store.",
+      "source": "DOS function documentation"
+    },
+    "0x0040F23D": {
+      "name": "telepath_message",
+      "description": "The \"telepath\" command: the words after the command (word_buf + 200 on) are\nsent as a telepathic message for 100 ions (the long +0x94 of the player).\nWith a word count below 2 the answer is \"What?\"; too few ions say NOIG.\nThe text is the player's name, \": \", then each word followed by a blank.",
+      "source": "DOS function documentation"
+    },
+    "0x0040F336": {
+      "name": "secure_shop_ions",
+      "description": "The \"secure\" command (the amount of ions is the second word): the player\nmoves ions into the Ion-R security system of his own shop (+0x8C of the shop\nrecord, found by the place key).  Too few ions say NOTEIO, an amount below\n100,000 MINION, no shop NOTYET, a shop of somebody else the \"Hey! You don't\nown this store!\" notice.  A positive amount goes to the shop (TROK says how\nmuch).  (sic) The branch for a negative amount, which would pay ions back,\ncan never be reached because the minimum is tested first; it is kept as the\noriginal has it.",
+      "source": "DOS function documentation"
+    },
+    "0x0040F4EC": {
+      "name": "unsecure_shop_ions",
+      "description": "The \"unsecure\" command (the amount of ions is the second word): the player\ntakes ions out of the Ion-R security system (+0x8C of the shop record, found\nby the place key) of his own shop into his own ions (+0x94).  An amount\nbelow 100,000 says MINION, no shop NOTYET, a shop of somebody else the \"Hey!\nYou don't own this store!\" notice.  A shop that holds less than the amount\nsays ONION (with what it holds).  Otherwise the amount moves over, less a fee\nof 30,000 ions, and TROK2 says how much was taken.  (sic) The test for less\nthan 30,000 ions and the branch for a negative amount, which would add the\nions to the player and strike him, can never be reached because the minimum\nis tested first; they are kept as the original has them.",
+      "source": "DOS function documentation"
+    },
+    "0x0040F71D": {
+      "name": "list_own_stores",
+      "description": "The \"stores\" command: lists the shops of the player.  The shops are the\nrecords of MJWMUTS found by the player's name (key 1); for each one the\nyear (the two characters at +0x07, times 100 plus 2000), the position\n(three characters at +0x00 and three at +0x03, the x and y of the room) and\nthe takings (+0x80) are printed.  A shop in the player's own year (+0x24)\nis shown with its position relative to the player; the others as \"NOT\nAVAILABLE\".  A player with no shop is told so.",
+      "source": "DOS function documentation"
+    },
+    "0x0040F8E0": {
+      "name": "show_high_scores",
+      "description": "The \"high\" command: the high scores, from MJWMUTHI by its score key (1).\nUp to fifteen players are listed (the first in white, the others in red),\nwithout the one fixed name the module keeps for itself: the name, the\nscore (+0x1E) and the net worth (+0x22).  An empty file says NOHIGH.",
+      "source": "DOS function documentation"
+    },
+    "0x0040FA1C": {
+      "name": "show_help",
+      "description": "The \"help\" and \"?\" commands.  Without a word the keywords of the command\ntable (those with a help message, +0x1C above -1) are listed five to a\nline, followed by the text ADDHELP.  With a word that is \"combat\", \"talking\",\n\"items\", \"moving\" or \"strategy\" its help text is sent; \"class\" lists the five\nclasses, or with a number (the third word) shows the class (its scores\n+0x1A to +0x2A and the table of its levels: the experience, seven rows of\nscores and the spell gained); \"spell\" lists the spells, or with a part of a\nname (more than two characters) shows the help text and the costs of the\nspells that start so; any other word that names a command shows the help\ntext of that command.  A word that finds nothing says NOHELP.",
+      "source": "DOS function documentation"
+    },
+    "0x0041014E": {
+      "name": "toggle_blurbs",
+      "description": "The \"blurb\" command: switches the player's incoming blurbs (bit 0x20 of the\nflag word +0xE0) on or off and says which.",
+      "source": "DOS function documentation"
+    },
+    "0x004101BB": {
+      "name": "toggle_deaf",
+      "description": "The \"deaf\" command: switches the player's deafness (bit 0x10 of the flag\nword +0xE0) on or off and says which.",
+      "source": "DOS function documentation"
+    },
+    "0x00410228": {
+      "name": "show_score",
+      "description": "The \"score\" command: the player's score, the figure (+0x1E) of the player's\nrecord in MJWMUTHI, found by the name; 0 when there is none.",
+      "source": "DOS function documentation"
+    },
+    "0x004102AE": {
+      "name": "buy_credits",
+      "description": "The \"buy credits\" part of the buy command (the amount is the third word): the\nplayer pays Riblets (+0x90) for user credits.  The unit price is the long in\noption_val[25] (an option of the sysop), and the bill is the price times the\namount.  The sale needs a caller number inside the user count, a third word, a\ntrading place (room_buf.maint_center above zero) and a price above zero (else\nNOCREDS, \"we're not selling any credits today\").  An amount below one says\nTOLO.  A bill that overflows to a negative number or an amount with more than\nfive digits gets \"The shop keeper just laughs at you.\".  The player must hold\nMORE Riblets than the bill (sic: exactly the bill is refused, ULNEED says what\nis needed).  Otherwise the Riblets are paid, the credits are added to the\naccount (+0x118 of the account record), the sale is written to the audit log\nwhen the option at option_val[30] is 1, and UBGTCR tells the player what was\nbought.",
+      "source": "DOS function documentation"
+    },
+    "0x0041046D": {
+      "name": "buy_ions",
+      "description": "The \"buy ions\" part of the buy command: the same sale as buy_credits for\nions (+0x94 of the player), at the price per ion in option_val[27]\n(option_val[27]).  No caller test, no audit line.  An amount of more than\nsix digits says \"You can't buy that many ions at once! You'd explode!\" and a\nbill that overflows to a negative number says \"Sorry,that would cost you a\nridiculous amount!\".  Paying needs MORE Riblets than the bill (sic).",
+      "source": "DOS function documentation"
+    },
+    "0x004105AD": {
+      "name": "cure_poison",
+      "description": "The maintenance guy who cures poison (a command that needs a trading\nplace): the bill is 100 times the poison word (+0x9A of the player) times\nthe level (+0x2A).  Nothing to cure says NOTPO; with one word only the\nprice is quoted (CURTOT); too few Riblets say CURNE (with the price);\notherwise the Riblets (+0x90) are paid, the poison is cleared and CURED\nsays so.",
+      "source": "DOS function documentation"
+    },
+    "0x00410694": {
+      "name": "scan_year_slots",
+      "description": "A debugging listing (not reached by any command word): for each of the 79\nyears prints, for every slot of the year record's list of user numbers\n(+0x320) that holds a negative value, the slot number and the value, and\nflushes the output.",
+      "source": "DOS function documentation"
+    },
+    "0x004106F5": {
+      "name": "shop_sell_price",
+      "description": "The price of an item in a shop (amount is the amount, item the item): the\nlist price plus twice the list price times the shop's percentage (a long\ncomputation), then a second price worked out in floating point the same\nway.  If the floating-point price is above 50,000,000 the price is set to\n50,000,000; a negative price becomes zero.  (sic) The floating-point\nresult only decides the cap.",
+      "source": "DOS function documentation"
+    },
+    "0x00410798": {
+      "name": "find_command_by_name",
+      "description": "Finds a word the player typed among the command names of the player\ncommand table (cmd_tab, 30 bytes to an entry, cmd_count entries).  A\nword longer than two letters may be shortened (SAMETO compares only as many\nletters as were typed); a short word must match the name exactly (SAMEAS).\nReturns the entry number, or -1 when no command has that name.",
+      "source": "DOS function documentation"
+    },
+    "0x00410801": {
+      "name": "init__mutants",
+      "description": "The start-up routine of the module (the only exported function).  It\nregisters the module, reads every option of the message file into the\nshared tables, opens the seven Btrieve files, loads the monster and item\nfiles into memory, builds the map of the years from MJWMUT.IXX and finally\nstarts the game's timers.",
+      "source": "DOS function documentation"
+    },
+    "0x004116D5": {
+      "name": "mutants_logon",
+      "description": "The logon supplemental routine of the module (the lonrou entry of the\nmodule block, called when a user logs on).  When the shown-on-logon flag\nof the message file table is set it selects the message file of the\nmodule, prints the logon message with a colour prefix, adds the line\nabout the newest MutantLink user (show_newest_link_user) when the\nregistration state opens the MutantLink, and sends the text to the user.\nIt always turns RIPscrip off for the user and returns 0.",
+      "source": "DOS function documentation"
+    },
+    "0x00411711": {
+      "name": "mutants_hangup",
+      "description": "The hangup routine of the module (the huprou entry, called when a user\ndrops carrier or logs off).  The user of a player who was in the game\n(state word +0xD6 equal to 2) is saved: a battle that was still on is\npunished, the record is written and the prompt character is reset.  When\nthe user was the one who runs the polling routine, polling is stopped and\nhanded to the next user in the game, if any.  The record is then marked\nout of the game.",
+      "source": "DOS function documentation"
+    },
+    "0x00411816": {
+      "name": "mutants_midnight_cleanup",
+      "description": "The midnight clean-up routine of the module (the mcurou entry).  It first runs\nthe daily routine of the demo and game files (daily_demo_and_reset); when that\nroutine reset the game, nothing more is done.  Otherwise it goes through three\nfiles.  In the shop file (shop_buf) it takes the yearly tax from each shop:\nthe shops \"Village Shop\" are given back their stock and money limits, a shop\nthat is \"FOR SALE\" is skipped, and any other shop pays its tax out of its\nmoney (+0x80); a shop that cannot pay becomes \"FOR SALE\", its room (found by\nthe coordinate text) gets the \"POWER OF SALE\" note and its owner is told.  In\nthe player file (spare_plr) a player whose delay counter (+0x98) runs out is\nreplaced by a new character of the same class and told the old one is buried;\nevery player gets a high score record (hi_buf) when none exists, and class 4\nplayers have their experience and money (+0x2C, +0x90) copied into it.\nFinally each shop's money (+0x80) is added into the high score record of its\nowner.",
+      "source": "DOS function documentation"
+    },
+    "0x00411C8E": {
+      "name": "mutants_delete_account",
+      "description": "The delete-account routine of the module (the dlarou entry, called with\nthe id of the account that is being deleted).  It removes every record\nof that account from the files that hold one: the high score file\n(lo_buf) and the player file by their name key, the high score file\nagain by the id, and the shop owner is cleared from the shops the player\nowned (the shop's money +0x80 set to 0).",
+      "source": "DOS function documentation"
+    },
+    "0x00411E49": {
+      "name": "mutants_shutdown",
+      "description": "The finish-up routine of the module (the finrou entry, called when the\nsystem shuts down).  It closes the Btrieve files and the message file.\nThe game files are closed only when the start-up reached its last stage\n(the stage word option_val[8] is below 2); the two files that the other stage\nalso uses are always closed.",
+      "source": "DOS function documentation"
+    },
+    "0x00411EAA": {
+      "name": "mutants_input",
+      "description": "The input state machine of the module (the sttrou entry of the module\nblock): the kernel calls it with the words the user typed.  It first\ncopies up to twenty of the words into the argument table (word_buf, twenty\nrows of 200 bytes, each word in lower case), or one empty word when there\nare none, and then branches on the substate of the user.  Substate 0 is\nthe first menu after the greeting, 1 the same menu again, 2 and 3 the\nchoice of a character (a number from 1 to 5 plays that character of the\naccount, \"x\" leaves, \"bury\" removes one), 5 to 8 the sysop screen, the\nactivation prompt and the sum check of the registration area.  The state\nword of the player record (+0xD6) is copied back into the substate at the\nend.  Returns 1, or 0 when the user leaves the module (the \"x\" of the\nfirst two menus).",
+      "source": "DOS function documentation"
+    },
+    "0x00412405": {
+      "name": "main_menu_choice",
+      "description": "The first menu of the module, called for the substates 0 and 1 (the\nchoice is the first letter of the first word, in upper case): P plays\n(only when the registration state allows play; otherwise the demo-ended\nnotice is shown), I shows the information text, H the high scores, W the\nnews, S the sysop screen (only for the first registered key), X leaves\nthe module and \"?\" shows the menu again.  Registration area: the tests of\nthe registration state and the demo-ended message are written as the\noriginal has them.",
+      "source": "DOS function documentation"
+    },
+    "0x004125CF": {
+      "name": "show_information_text",
+      "description": "The information text of the first menu: two messages of the message\nfile, sent to the user.",
+      "source": "DOS function documentation"
+    },
+    "0x004125F3": {
+      "name": "run_game_command",
+      "description": "The command line of a player in the game (substate 2): the words typed\nare kept in the argument table, the first word is looked up in the\ncommand table (cmd_tab), and the routine of the command runs when the\nplayer may use it (a command that needs the key 2 is refused to a user\nwithout it when its first flag is 1, and a dead player is told so).  An\nunknown word is answered with its \"-ing\" form; the player's own record\nkeeps the last three words typed (+0xE8, three rows of 20 characters)\nand their number (+0x124), and the word \"last\" brings them back.  After\nthe command the monitor of the user runs when the player is in the game,\nand a demonstration copy stops the player at a score ceiling.\nRegistration area: the test of the registration state and the ceiling are\nwritten as the original has them.",
+      "source": "DOS function documentation"
+    },
+    "0x00412908": {
+      "name": "draw_rip_main_menu",
+      "description": "Draws the first menu of the module for a user whose terminal speaks RIP\n(Remote Imaging Protocol): the title bar with the name and the copyright\nline of the game, and six buttons, each sending a letter and a return to\nthe input routine (P play, I information, H high scores, S the MutantLink\nscreen, W what's new, X exit).",
+      "source": "DOS function documentation"
+    },
+    "0x00412ACF": {
+      "name": "resetrip_command",
+      "description": "Draws the game screen for a RIP user: the buttons for the commands of the\ngame (inventory, items, who is around, stat, get, point, combat, wield,\nheal, look, travel, convert, the four directions and a repeat of the last\ncommand), a keypad of the digits 1 to 9 and 0 with a return key, the\ndirection keys N, W, E, S and the three buttons RESETRIP, X (exit) and\nRIP OFF.  It ends by asking the terminal for its fields (\"$SMF$\") and\nclears the list of menu buttons.",
+      "source": "DOS function documentation"
+    },
+    "0x00413098": {
+      "name": "echo_repeat_command",
+      "description": "Shows the user the last command the user typed (\"REPEAT COMMAND: \" and\nthe first three words of the argument table, +0xE8 of the player record)\nand tells the other players in the room (the room is given by the three\nposition words, +0x20, +0x22 and +0x24).",
+      "source": "DOS function documentation"
+    },
+    "0x0041311A": {
+      "name": "draw_rip_character_menu",
+      "description": "Draws the screen for choosing a character of the account for a RIP user:\n\"Select\" with the five characters (Thief, Priest, Wizard, Warrior, Mage;\na button sends the number 1 to 5), \"Redisplay\", \"Bury\" with a button for\neach character (bury n) and Exit.",
+      "source": "DOS function documentation"
+    },
+    "0x00413385": {
+      "name": "rip_command",
+      "description": "The command RIP typed with a second word: \"rip n\" (switch RIP on and draw\nthe game screen) or \"rip f\" (leave RIP and tell the user to type RIP ON to\nreturn).  Any other word, or no word, goes to the game's own command\nhandler.",
+      "source": "DOS function documentation"
+    },
+    "0x00413422": {
+      "name": "open_game_file",
+      "description": "Opens one of the Btrieve files of the game: the file name is put after the\ndata directory (data_dir) with a backslash, and the file is opened with the\nrecord length given.",
+      "source": "DOS function documentation"
+    },
+    "0x00413459": {
+      "name": "strip_line_endings",
+      "description": "Copy input_text into an 80-byte line, remove the first LF and CR, and return the shared stripped-line buffer.",
+      "source": "NT implementation"
+    },
+    "0x004134BC": {
+      "name": "sys_command",
+      "description": "Handles the sysop command SYS.  Without a word after SYS, or with \"?\", it\nlists the commands the sysop may use.  Otherwise the word names one of the\n16 commands of the sysop table (sysop_tab); the command runs when the sysop\nholds the key that goes with it, and with \"?\" as a second word it only\nshows the command's help text.",
+      "source": "DOS function documentation"
+    },
+    "0x0041360B": {
+      "name": "list_sysop_commands",
+      "description": "Lists the sysop commands the sysop holds the key for.  Returns 1 when it\nshowed a list (the sysop holds at least one key), else 0.  The names are\ncollected in sysop_list, separated by commas, and the list is cut two\ncharacters short at the end.",
+      "source": "DOS function documentation"
+    },
+    "0x00413700": {
+      "name": "sys_sale",
+      "description": "Puts the room the sysop stands in (the position words +0x20, +0x22 and\n+0x24 of the player record) up for sale and says so.",
+      "source": "DOS function documentation"
+    },
+    "0x00413747": {
+      "name": "sys_report",
+      "description": "Reports on the room the sysop stands in: its owner's name and the sums of\nmoney the room record holds (the message REPORT shows four of its longs,\nREPORT2 two more).  Says nothing when the room has no record in\nMJWMUTS.DAT.",
+      "source": "DOS function documentation"
+    },
+    "0x00413867": {
+      "name": "sys_kill",
+      "description": "Kills the player whose name starts with the word after the command (word 3 of\nthe input, word_buf[400]; at most 9 letters, the first made a capital).  Every\nuser who is playing (state +0xD6 = 2) and whose name begins with that text is\ndead: the value at +0x26 and the long at +0x94 are cleared.  Says \"Consider\n... dead.\" for the first match and stops looking; when nobody matched it shows\nthe message PLON.",
+      "source": "DOS function documentation"
+    },
+    "0x00413999": {
+      "name": "sys_barr",
+      "description": "Gives the room the sysop stands in a new text at +0x40 of its record: the\nword after the command (word 3, at most 9 letters, first one a capital),\nand tells the sysop (message RESTP).",
+      "source": "DOS function documentation"
+    },
+    "0x00413A7A": {
+      "name": "sys_spell",
+      "description": "Adds a spell to the sysop's own list: the number after the command (0 to\n21) goes into the first free one of the twenty spell words at +0x64 of the\nplayer record (-1 = free), unless the sysop has it already.",
+      "source": "DOS function documentation"
+    },
+    "0x00413B3C": {
+      "name": "sys_trade",
+      "description": "Turns the room the sysop stands in into a trading centre, or back.  When\nthe room record's flag +0x18 is not 1 the room gets a shop record in\nMJWMUTS.DAT (named \"Village Shop\", with the starting sums of money written\ninto its longs), is flagged and named \"City Trading Centre\"; when the flag\nis 1 the shop record is deleted and the flag cleared.",
+      "source": "DOS function documentation"
+    },
+    "0x00413D13": {
+      "name": "sys_maint",
+      "description": "Turns the room the sysop stands in into a maintenance shop, or back: flips\nthe room record's flag +0x1A, tells the sysop (messages MAIAL and MAIALN)\nand sets the room's description text (+0x5E) to match.",
+      "source": "DOS function documentation"
+    },
+    "0x00413DB0": {
+      "name": "sys_dark",
+      "description": "Turns the room the sysop stands in dark, or light again: flips the room\nrecord's flag +0x1C and tells the sysop (messages RLI and RDA).",
+      "source": "DOS function documentation"
+    },
+    "0x00413E25": {
+      "name": "sys_item",
+      "description": "Puts an item in the room the sysop stands in: the number after the command\n(1 to the number of items, item_count) names the item; the room record gets it\n(+0x1E) and the item's condition (+0x2A).  Tells the sysop and lets\neveryone in the room hear.",
+      "source": "DOS function documentation"
+    },
+    "0x00413F2E": {
+      "name": "sys_portal",
+      "description": "Makes a portal in the room the sysop stands in.  The three numbers after\nthe command are a position (x, y, z); the room key text made from them is\ncopied into the room record's text at +0x36 (10 characters, \"NONE\" when\nthere is no portal), which is then saved.  Tells the sysop.  The sysop\ntable (sysop_tab) does not list this command.",
+      "source": "DOS function documentation"
+    },
+    "0x00413FD1": {
+      "name": "sys_walk",
+      "description": "The command \"walk\": turns the sysop's own wall-walking flag on or off (bit\n0 of +0xE0) and says which it is now.",
+      "source": "DOS function documentation"
+    },
+    "0x0041403E": {
+      "name": "sys_reset",
+      "description": "The command \"reset\" (message: wall reset): the word after the command\nnames a direction (north, south, east or west).  The exit is\ncleared in the sysop's room (the five words at +0x0E of the room record,\none per direction) and the opposite exit in the room on the other side,\nand both rooms are saved.  Tells the sysop.  An unknown direction, or none,\ngets the \"what?\" reply.",
+      "source": "DOS function documentation"
+    },
+    "0x0041412D": {
+      "name": "sys_edit",
+      "description": "The command \"edit\": changes one value of a player who is on line.  The\nwords are the score's name (STR, INT, WIS, DEX, CON, CHA, HIT, MHP, LEV,\nEXP, RIB or ION), the new number and, from the fourth word on, the player's\nname.  The player must be playing (state word +0xD6 equal to 2).  When the\nmodule has the first registered key (reg_state), the player is also entered\n(or marked) in the high-score file MJWMUTHI with a flag and told that the\ncharacter was edited, which disqualifies it from MutantLink.  Tells the\nsysop, or shows the help text when the score's name is unknown; says that\na player must be on line when none matches.",
+      "source": "DOS function documentation"
+    },
+    "0x00414448": {
+      "name": "sys_desc",
+      "description": "The command \"desc\": sets the description of the room the sysop stands in\n(+0x5E). The text is whatever follows the command's first two words in the\nsysop's input line. The room record is updated in the file and the sysop\nis told. With too few words the game's \"what?\" reply is given.",
+      "source": "DOS function documentation"
+    },
+    "0x004144BA": {
+      "name": "sys_renew",
+      "description": "The command \"renew\": restores the room the sysop stands in: the three\nwords at +0x18 are cleared, the text at +0x40 (30 bytes) is cleared and\nthe description (+0x5E) becomes the stock sentence. The room is saved and\nthe sysop told.",
+      "source": "DOS function documentation"
+    },
+    "0x00414513": {
+      "name": "sys_gate",
+      "description": "The command \"gate\": puts a gate on the way out of the room the sysop\nstands in: the word after the command names a direction (north, south,\neast or west). The room on the other side must exist. If the room on the\nother side has no exit back (less than 10 in the room record's exit word,\n+0x0E per direction) the new exits are 10 on both sides, otherwise 1 on\nboth sides; both rooms are saved and the sysop is told. With no room on\nthe other side the sysop is told so. A missing or unknown direction gets\nthe \"what?\" reply.",
+      "source": "DOS function documentation"
+    },
+    "0x0041469B": {
+      "name": "sys_boost",
+      "description": "The command \"boost\": shows or sets the \"booster\" (a long at option_val[38]):\nwithout a number after the command the value is shown, with one it is set\nto that number and shown.",
+      "source": "DOS function documentation"
+    },
+    "0x00414710": {
+      "name": "send_rip_line",
+      "description": "Sends one RIPscrip command line to the current user, but only if that user has\nRIP turned on (the table at rip_on_for_user).  The line is ended with a\ncarriage return.  If the code table has not been made yet the module stops\nwith a message to the sysop (catastro).",
+      "source": "DOS function documentation"
+    },
+    "0x00414752": {
+      "name": "rip_is_on",
+      "description": "Tells whether the current user has RIP turned on.",
+      "source": "DOS function documentation"
+    },
+    "0x00414761": {
+      "name": "turn_rip_off",
+      "description": "Turns RIP off for the current user.",
+      "source": "DOS function documentation"
+    },
+    "0x00414772": {
+      "name": "init_rip",
+      "description": "Start-up routine, called once.  Makes the table of two-character base-36\ncodes (1,296 of its 1,300 entries; digits 0 to 9, then A to Z; the first\ncharacter counts slowly, the second quickly) and clears the RIP flag of\nall 256 users.  Calling it twice stops the module with a message to the sysop.",
+      "source": "DOS function documentation"
+    },
+    "0x004147FE": {
+      "name": "send_rip_reset_windows",
+      "description": "RIPscrip \"reset windows\" (\"!|*\"): clears the screen and resets the text\nwindow and viewport to the whole screen.",
+      "source": "DOS function documentation"
+    },
+    "0x0041480A": {
+      "name": "send_rip_text_window",
+      "description": "RIPscrip text window (\"!|w\"): the corners of the window, a wrap flag of 1\nand a font size n.  The corners are screen positions (the argument is the\nposition's number in the code table).",
+      "source": "DOS function documentation"
+    },
+    "0x00414884": {
+      "name": "send_rip_viewport",
+      "description": "RIPscrip viewport (\"!|v\"): the part of the screen that drawing is clipped\nto.  Nothing in the module calls it (left-over code).",
+      "source": "DOS function documentation"
+    },
+    "0x004148ED": {
+      "name": "send_rip_kill_fields",
+      "description": "RIPscrip \"kill mouse fields\" (\"!|1K\"): removes every button on the screen.",
+      "source": "DOS function documentation"
+    },
+    "0x004148F9": {
+      "name": "send_rip_button",
+      "description": "RIPscrip button (\"!|1U\"): a button with its corners, a hot key of \"00\" (none),\nthe text on the button and the text the button sends when it is clicked.",
+      "source": "DOS function documentation"
+    },
+    "0x00414977": {
+      "name": "send_rip_button_style",
+      "description": "RIPscrip button style (\"!|1B\"): the sizes, colours and flags that later\nbuttons are drawn with.  There are three styles, chosen by the first\nargument (0, 1 or 2); the second argument is the screen position\nthat goes into the style (a position in the code table).  Any other first\nargument sends an empty line.",
+      "source": "DOS function documentation"
+    },
+    "0x00414A08": {
+      "name": "send_rip_rectangle",
+      "description": "RIPscrip rectangle (\"!|B\"): the outline of a rectangle in the current\ncolour.  Nothing in the module calls it (left-over code).",
+      "source": "DOS function documentation"
+    },
+    "0x00414A71": {
+      "name": "send_rip_bar",
+      "description": "RIPscrip bar (\"!|R\"): a filled rectangle in the current colour and fill\npattern.",
+      "source": "DOS function documentation"
+    },
+    "0x00414ADA": {
+      "name": "send_rip_move",
+      "description": "RIPscrip move (\"!|m\"): moves the drawing position, where the next text goes.",
+      "source": "DOS function documentation"
+    },
+    "0x00414B29": {
+      "name": "send_rip_text",
+      "description": "RIPscrip text (\"!|T\"): draws the text at the drawing position.",
+      "source": "DOS function documentation"
+    },
+    "0x00414B61": {
+      "name": "send_rip_font_style",
+      "description": "RIPscrip font style (\"!|Y\"): the font, the direction and the size of the\ntext that is drawn next.  The last two digits sent are \"00\" (reserved).",
+      "source": "DOS function documentation"
+    },
+    "0x00414BBD": {
+      "name": "send_rip_color",
+      "description": "RIPscrip colour (\"!|c\"): the colour that is drawn with next.",
+      "source": "DOS function documentation"
+    },
+    "0x00414BFF": {
+      "name": "add_menu_button",
+      "description": "Puts one menu button into the next free slot of the right-hand column (the\nx and y positions of the slot are in the two tables at button_slot_x and\nbutton_slot_y, ten slots).  The button shows the text and, when it is clicked,\nsends the text followed by a return (\"^M\" in RIPscrip).  The slot counter\nmoves on and wraps to the first slot after the tenth.",
+      "source": "DOS function documentation"
+    },
+    "0x00414C71": {
+      "name": "clear_menu_buttons",
+      "description": "Clears the menu: removes every button from the screen and starts the\nslot counter again at the first slot.  Also sends the query text \"$RMF$\"\n(RIPscrip's \"reset mouse fields\" variable).",
+      "source": "DOS function documentation"
+    },
+    "0x00414C89": {
+      "name": "blank_menu_buttons",
+      "description": "Fills the slots after the last used one with empty buttons (no text), so\nthat the buttons of an earlier, longer menu are overdrawn.",
+      "source": "DOS function documentation"
+    },
+    "0x00414CA8": {
+      "name": "send_rip_query",
+      "description": "RIPscrip query (\"!|1\" followed by the Escape character, mode \"0000\"): has\nthe terminal answer the text, which names the query to run.",
+      "source": "DOS function documentation"
+    },
+    "0x00414CE4": {
+      "name": "hatch_monster",
+      "description": "Hatches an egg into a monster in the user slot the caller names.  The\nnine characters are a position (three groups of three characters, each a\nsign and two digits: x, y and the year, a number between -79 and 79).  The\nmonster is chosen from the monster records of MJWMUTM whose strength\n(+0x52) lies within two of the year's distance from the present, in the far\npast or future the strongest ones; when no egg sits in a year the monster is\nnumber 166.  The slot gets the monster's name with the slot's number after\na dash, its scores (each a random number scaled by its level), the\nitems it carries and its money, and the players of the same place are hurt\nby the exploding egg.  The caller's own user number and current-player\npointer are put back afterwards.",
+      "source": "DOS function documentation"
+    },
+    "0x0041524A": {
+      "name": "run_user_monsters",
+      "description": "One turn of one user's monsters: the monsters of the user's year that follow\nthis user (the master, +0xDC of the monster's slot) are run in turn.  A\nmonster in the master's year that stands in the master's place may cry out (a\nrandom chance when it is weak); when it stands elsewhere and is strong it\ntries to reach the master (monster_point_staff, then monster_walk_to_user).\nWhen both are in the same place and the monster is free (+0xD4 is 0) it either\nfights or steps back (a coin toss between monster_attack_or_wield and\nmonster_heal_itself) and then goes through its other habits in turn\n(monster_escape_master, monster_wear_armour, monster_take_off_armour,\nmonster_convert_item, monster_get_item, monster_drop_item, monster_cast_spell\nand the mood line monster_show_mood).",
+      "source": "DOS function documentation"
+    },
+    "0x0041540D": {
+      "name": "monster_clock_timer",
+      "description": "The monsters' clock, called once for every turn of the game clock.  After a\nfew turns (the count in the table at option_val, +0x48) it picks the next\nmonster user in turn (clock_monster counts up through the monster slots and\nwraps to the first) and lets that monster act: a monster in the same year as\nits master and in the same place fights, wanders, speaks or fetches its master\ndepending on its strength; a monster that is held (+0xD4 not 0) only says that\nit awaits its master's command, to the whole room.",
+      "source": "DOS function documentation"
+    },
+    "0x00415754": {
+      "name": "monster_get_item",
+      "description": "A monster with a free hand picks up something from the floor of its room:\nwhen one of its ten item slots is empty and the room holds an item (a\nnumber above 1 in the room record's six floor words at +0x1E), there is a\none in two chance for each, that it types the command \"get\" with the item's\nname for itself (the command runs through get_item) and ends its turn.",
+      "source": "DOS function documentation"
+    },
+    "0x004157FB": {
+      "name": "monster_drop_item",
+      "description": "A monster puts down a weapon: the first of its ten item slots that holds\nitem 0 or 1 is dropped by typing the command \"drop\" with the item's name\nfor itself (the command runs through drop_item), which ends its turn.",
+      "source": "DOS function documentation"
+    },
+    "0x00415880": {
+      "name": "monster_wander_pick_target",
+      "description": "A free monster wanders one room in a random direction (it types one of the\nfour direction words of the table at dir_names for itself; the command runs\nthrough move_player) and then goes through the users of its year: the first\nother user who is in play and stands in the same room (the same x, y and\nyear words) becomes its target (+0xDC) and is put on the attack list.  The\nroom hears \"<monster> <verb>s <text>, <target>!\" (the words +0x18 and +0x2C\nof the monster's record), and the monster's turn is over.",
+      "source": "DOS function documentation"
+    },
+    "0x00415A47": {
+      "name": "monster_walk_to_user",
+      "description": "A monster walks to a user (the argument, its master or the player it has\nbeen looking for) who is in the same year: once in two turns it says that\nit follows or asks who has seen the user, tells the room, and in any case\nsteps one room to the west, east, south or north, whichever way the user's\nroom (compare the x then the y word, +0x20 and +0x22) lies.  The step is\ntyped as the one-letter command w, e, s or n for the monster (the command\nruns through move_player) and ends its turn.",
+      "source": "DOS function documentation"
+    },
+    "0x00415C13": {
+      "name": "monster_flee_from_user",
+      "description": "A monster runs away from a user (the argument): unless the monster's flag word\nhas bit 4 (+0xE0) it first calls monster_freed_confused for the monster's own\nuser number.  Then it picks the step: in the same room it takes a random one\nof the four direction words of the table at dir_names; elsewhere it runs the\nother way (compare the x then the y word, +0x20 and +0x22): east when it is\neast of the user, west when west of it, then north or south the same way.\nWhen it has a step it screams \"Get away from me\" to the room, types the step\nas a command for itself (the command runs through move_player) and its turn is\nover.",
+      "source": "DOS function documentation"
+    },
+    "0x00415D6B": {
+      "name": "monster_attack_or_wield",
+      "description": "A free monster's special move.  A monster below level 10 skips its turn\none time in three.  Then, by chance (one in the number in +0x74 of its\nmonster record), it strikes its target (+0xDC) with its special blow: when\nthe target is found in the room, the place is not dark and the target is\nnot shielded (bit 4 of +0xE0), it tells the target and the room what the\nmonster does (the text +0x54 of its record) and the blow lands with the\nmonster's power (+0x72) and level (+0x2A).  In the other cases it looks\nthrough its ten item slots for the item with the best rating (above -1000)\nand wields it by typing the command \"wield\" with the item's name for itself\n(the command runs through wield_item), which ends its turn.",
+      "source": "DOS function documentation"
+    },
+    "0x00415F9D": {
+      "name": "monster_take_off_armour",
+      "description": "A free monster swaps its worn armour: when it wears\nsomething (the item in +0x8C, its condition in +0x8E) it rates that item,\nand looks through its ten item slots for an item of kind 2 (+0x1C of the\nitem record) that rates higher.  When it finds one it takes off what it\nwears by typing the command \"remove\" for itself (the command runs through\nremove_armour); if that left nothing worn, its turn is over.",
+      "source": "DOS function documentation"
+    },
+    "0x00416082": {
+      "name": "monster_wear_armour",
+      "description": "A free monster that wears nothing (+0x8C is -1) puts on armour: it rates\nevery one of its ten item slots that holds an item of kind 2 (+0x1C of the\nitem record) and keeps the slot with the best rating.  When it has found\none it wears it by typing the command \"wear\" with the item's name for\nitself (the command runs through wear_armour); if that put something on, its\nturn is over.",
+      "source": "DOS function documentation"
+    },
+    "0x00416195": {
+      "name": "monster_convert_item",
+      "description": "A free monster that finds a skull in its pack converts it: the first of\nthe ten item slots that holds item 2 (the skull) is converted by typing\nthe command \"convert\" with \"skull\" for itself (the command runs through\nconvert_item), which ends its turn.  When no skull was found and the last slot\n(+0x4E) holds an item, it converts that item the same way.",
+      "source": "DOS function documentation"
+    },
+    "0x0041625B": {
+      "name": "monster_cast_spell",
+      "description": "A free monster casts a spell, one turn in twenty: when it has a spell\nchosen (+0xD0, not -1) and the word at +0xCE is 0, it types the command\n\"cast\" for itself (the command runs through cast_spell) after it has added the\nspell's long at +0x2A to the long at +0x94 (the spell table at spell_tab\nhas a 54-byte record per spell).  If the word at +0xCE is above 0\nafterwards, its turn is over.",
+      "source": "DOS function documentation"
+    },
+    "0x004162EE": {
+      "name": "monster_freed_confused",
+      "description": "A held monster (+0xD4 is 1, the monster stands still waiting for its\nmaster's command) in a monster slot (a user number from line_count on) is set\nfree: the user number is the argument.  The room hears \"<monster> gets a\nconfused look on his face.\" (\"her\" when the word at +0xC8, the sex, is not\n0), the monster is free again (+0xD4 back to 0) and the current user is put\nback as it was before the call.",
+      "source": "DOS function documentation"
+    },
+    "0x004163D6": {
+      "name": "monster_heal_itself",
+      "description": "A monster that is hurt (the value at +0x26, the hit points, is below its\nmaximum at +0x28 and above 9) pays 4 points of it for the healing routine\nheal_spell (\"You're healed to the maximum!\", \"<name>'s body is glowing!\") and\nits turn is over.",
+      "source": "DOS function documentation"
+    },
+    "0x00416412": {
+      "name": "monster_show_mood",
+      "description": "The last habit of a free monster: first monster_escape_master (a monster that\nhas lost its nerve escapes), then, if its turn is not over, once in thirty\nturns it shows its mood to the room, \"<monster> is <mood>\" with one of 21\ntexts, and its turn is over.",
+      "source": "DOS function documentation"
+    },
+    "0x004164A9": {
+      "name": "monster_point_staff",
+      "description": "A monster of level 6 or more (+0x2A) looks through its pack (ten slots, the\nitem numbers at +0x3C and the charges at +0x50) for a staff (item kind 3,\n+0x1C, with more than one charge).  A staff whose effect (+0x1A) is 2 is\nused up by converting it: \"<monster> laughs: You can't fool me!!\" and the\nmonster types \"CONV\" and the staff's name for itself (the command routine\nconvert_item).  Otherwise the last staff is kept, and when the monster has a\nmaster or target (+0xDC) in the same year (+0x24) it points the staff at\nthat user: it types \"point <direction> <staff name>\" (the routine point_staff)\nwhere the direction is east or west when the second position words (+0x22)\nagree, north or south when only the first words (+0x20) agree, and none\nwhen neither does.  The staff's charge count gets one back if it fell\nbelow 1.",
+      "source": "DOS function documentation"
+    },
+    "0x00416741": {
+      "name": "monster_tune_pace",
+      "description": "The timer that tunes the monsters' pace (public, kicked again every second by\nrtkick): while linked_game is not 0 and poll_user is above -1, the pause of\nthe monsters' clock (the word at option_val[36], the ticks the clock\nmonster_clock_timer waits between two monsters) grows by 100 when the clock\ntook more than two monster turns (clock_turns) in the last second and\notherwise shrinks by 100, but never below 100; the turn count starts again.",
+      "source": "DOS function documentation"
+    },
+    "0x00416796": {
+      "name": "monster_listed_turn",
+      "description": "The monsters on the attack list take their turn (called by the clock\nmonster_clock_timer before its own count): it counts the ticks (attack_wait, a\nlong) and, when they reach the limit (the long at option_val[38]), steps to\nthe next user number of the list at attack_list (attack_index is the place in\nit, attack_count the length).  A number that is no monster user (below nterms\nor past slot_count) is dropped from the attack list.  Otherwise that monster\nis made the current user and acts as in monster_clock_timer: with a master in\nthe same year it flees, attacks or walks to the master by its strength (+0x26\nagainst 10), and a free monster goes through its habits in turn; a held one\nsays it awaits its master's command.",
+      "source": "DOS function documentation"
+    },
+    "0x00416B09": {
+      "name": "monster_escape_master",
+      "description": "The first monster user (the current user number cur_user is nterms) whose hit\npoints (+0x26) have fallen below the limit at option_val[41] and whose master\n(+0xDC) is a player (a number from 0 to nterms-1) loses its nerve: it cries\n\"<monster>: I will escape, <master>!\", monster_portal_defender sends another\nmonster to attack the master, the monster forgets its master (+0xDC set to\n-1), wanders and may pick a new target (monster_wander_pick_target), and its\nturn is over.",
+      "source": "DOS function documentation"
+    },
+    "0x00416BF4": {
+      "name": "monster_portal_defender",
+      "description": "The first monster user in play (state +0xD6 is 2, a number above nterms) in\nthe year of the argument's user is sent to the argument's room by a time\nportal: the room it leaves hears HEWPORT, it is taken off the year's list\n(remove_from_year_list), put at the argument's position words (+0x20 and\n+0x22), listed again in the year (reserve_year_list_slot) and the room it\narrives in hears HECPORT.  It says \"<monster>: Leave him alone, <user>!\",\ntakes the argument as its target (+0xDC) and is put on the attack list.  Only\nthe first one is sent.",
+      "source": "DOS function documentation"
+    },
+    "0x00416DA8": {
+      "name": "registration_status",
+      "description": "Check the installed registration and maintain the demo record; update the registration result and console status.",
+      "source": "NT implementation"
+    },
+    "0x00417041": {
+      "name": "count_demo_logon",
+      "description": "Count a demo logon and reset the daily accounting when needed.",
+      "source": "NT implementation"
+    },
+    "0x0041709A": {
+      "name": "open_game_file_nt",
+      "description": "Open a game database with the NT record size and index settings.",
+      "source": "NT implementation"
+    }
+  }
+}

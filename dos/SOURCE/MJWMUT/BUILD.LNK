@@ -1,0 +1,15 @@
+%PHARLAP%\BC3\LIB\C0PHDLL %PHARLAP%\BC3\LIB\FPDMY  +
+mutants       +
+mutlink       +
+mutgame       +
+mutsys        +
+mututil       +
+mutmisc       +
+mutmon        +
+muthis        +
+mutrip        +
+mutdata
+..\mjwmut
+..\mjwmut /m
+%PHARLAP%\BC3\LIB\PHAPI I:\BORLANDC\LIB\MATHH GALIMP MSGIMP GSBLIMP /Twd /s /n
+..\mjwmut

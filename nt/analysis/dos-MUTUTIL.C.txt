@@ -1,0 +1,2141 @@
+
+#include "gcomm.h"
+#include "majorbbs.h"
+#include "mutants.h"
+#include "mjwmutx.h"
+STATIC char* signed_two_digits(int n);
+STATIC void process_death(int victim_user, int killer);
+STATIC void raise_level(int unum);
+STATIC void announce_noise(char* key, int kind);
+STATIC void reset_dead_player(int unum);
+STATIC void remove_user_from_lists(int unum);
+STATIC void remove_from_attack_list(int unum);
+STATIC void start_sum_challenge(int unum);
+STATIC void show_sum_question(int unum);
+char article_text[4] = {0}; 
+char* article_for_word(            
+                       char* word, 
+                       int lower)  
+{
+  char vowels[6]; 
+  int i;
+  strcpy(vowels, "AEIOU");
+  setmem(article_text, 4, 0);
+  article_text[1] = ' ';
+  if (lower == 0) {
+    article_text[0] = 'A';
+  } else {
+    article_text[0] = 'a';
+  }
+  for (i = 0; i < 5; i++) {
+    if (toupper(*word) == vowels[i]) {
+      article_text[1] = 'n';
+      article_text[2] = ' ';
+      i = 6;
+    }
+  }
+  return (article_text);
+}
+char signed_text[4] = {0}; 
+STATIC char* signed_two_digits(       
+                               int n) 
+{
+  char digits[4]; 
+  setmem(signed_text, 4, 0);
+  setmem(digits, 4, 0);
+  strncpy(digits, spr("%d", n), 3);
+  if (n >= 0) {
+    signed_text[0] = '+';
+  } else {
+    signed_text[0] = '-';
+  }
+  if (n < 10 && n > -10) {
+    signed_text[1] = '0';
+    if (n < 0) {
+      goto last_digit; 
+    }
+    signed_text[2] = digits[0];
+  } else if (n < 0) {
+    signed_text[1] = digits[1];
+    signed_text[2] = digits[2];
+  } else {
+    signed_text[1] = digits[0];
+  last_digit:
+    signed_text[2] = digits[1];
+  }
+  signed_text[3] = 0;
+  return (signed_text);
+}
+char room_key_buf[10] = {0}; 
+char* room_key_text(       
+                    int x, 
+                    int y, 
+                    int z) 
+{
+  setmem(room_key_buf, 10, 0);
+  strcpy(room_key_buf, signed_two_digits(x));
+  strcat(room_key_buf, signed_two_digits(y));
+  strcat(room_key_buf, signed_two_digits(z));
+  strcat(room_key_buf, "\0");
+  return (room_key_buf);
+}
+char ing_text[255] = {0}; 
+char* ing_form_of_word(            
+                       char* word) 
+{
+  char vowels[6];      
+  char consonants[26]; 
+  int i;
+  strncpy(vowels, "aeiou", 6);
+  setmem(ing_text, 255, 0);
+  strcpy(ing_text, word);
+  for (i = 0; i < 5; i++) {
+    if (tolower(ing_text[strlen(ing_text) - 1]) == vowels[i]) {
+      ing_text[strlen(ing_text) - 1] = 0;
+      i = 5;
+    }
+  }
+  if (strlen(ing_text) > 1 && tolower(ing_text[strlen(ing_text) - 1]) !=
+                                  tolower(ing_text[strlen(ing_text) - 2])) {
+    strncpy(consonants, "bcdmnprstz", 25);
+    for (i = 0; strlen(consonants) > i; i++) {
+      if (consonants[i] == tolower(ing_text[strlen(ing_text) - 1])) {
+        ing_text[strlen(ing_text)] = consonants[i];
+        i = strlen(consonants);
+      }
+    }
+  }
+  strcat(ing_text, "ing");
+  return (ing_text);
+}
+long item_price(            
+                int amount, 
+                int item)   
+{
+  long total;
+  total = 0;
+  total += (long)amount * item_table[item].repair_cost;
+  total += item_table[item].value;
+  if (amount > 100) {
+    total += (amount - 100) * 1000;
+  }
+  return (total);
+}
+int shop_price_percent(           
+                       int which) 
+{
+  int val; 
+  setbtv(shop_file);
+  if (qrybtv(room_key_text(cur_plr->x, cur_plr->y, cur_plr->year), 0, 55)) {
+    gabbtv(&shop_buf, absbtv(), 0);
+    if (which == 1) {
+      val = shop_buf.markup;
+    } else {
+      val = shop_buf.markdown;
+    }
+  } else {
+    val = 0;
+  }
+  if (sameas(shop_buf.key1, "Village Shop")) {
+    if (which == 1) {
+      val = option_val[6];
+    } else {
+      val = option_val[7];
+    }
+  }
+  return (val);
+}
+void list_account_players(void) 
+{
+  char name[30]; 
+  int num;       
+  int more;      
+  setbtv(player_file);
+  prf("\r");
+  num = 0;
+  setmem(name, 30, 0);
+  strcpy(name, uacoff(usrnum));
+  if (qrybtv(name, 0, 55)) {
+    gabbtv(cur_plr, absbtv(), 0);
+    do {
+      num++;
+      prf("%d. %-18s Level: %-3d Year: %-4d  (%-3d%3d)", num,
+          class_tab[cur_plr->class_num].title, cur_plr->level,
+          cur_plr->year * 100 + 2000, cur_plr->x, cur_plr->y);
+      if (cur_plr->dead_nights > -1) {
+        prf(" DEAD: %d day(s) left.", cur_plr->dead_nights);
+      }
+      prf("\r");
+      more = anpbtv(cur_plr, 6);
+      if (more == 1) {
+        gabbtv(cur_plr, absbtv(), 0);
+        if (!sameas(name, cur_plr)) {
+          more = 0;
+        }
+      }
+    } while (more == 1);
+  }
+  prf("\rType BURY [class number] to reset a player.\r");
+  send_game_message(cur_user, CLASEL);
+}
+long item_rating(            
+                 int item,   
+                 int amount) 
+{
+  long total;
+  total = -1;
+  if (item > 1 && item_count > item) {
+    total = amount;
+    total += item_table[item].special_power * 10;
+    total += item_table[item].dam_pro * 10;
+    if (amount > 100) {
+      total = total + (amount - 100L) * 100;
+    }
+  }
+  return (total);
+}
+void show_red_message(msgno, a1, a2, a3, a4, a5, a6, a7,
+                      a8)           
+    int msgno;                      
+int a1, a2, a3, a4, a5, a6, a7, a8; 
+{
+  setmbk(msg_file);
+  prf("%s", "\x1b[1;31m");
+  prfmsg(msgno, a1, a2, a3, a4, a5, a6, a7, a8);
+  prf("%s", "\x1b[1;37m");
+}
+void send_game_message(unum, msgno, a1, a2, a3, a4, a5, a6, a7,
+                       a8)          
+    int unum;                       
+int msgno;                          
+int a1, a2, a3, a4, a5, a6, a7, a8; 
+{
+  if (line_count > unum && unum > -1) {
+    setmbk(msg_file);
+    prf("%s***\r%s", "\x1b[1;37m", "\x1b[1;33m");
+    prfmsg(msgno, a1, a2, a3, a4, a5, a6, a7, a8);
+    outprf(unum);
+  }
+  clrprf();
+}
+void reply_what(void) 
+{
+  if (cur_user <= line_count && cur_user >= 0) {
+    if (cmd_help_msg > -1) {
+      setmbk(msg_file);
+      prfmsg(cmd_help_msg);
+    } else {
+      prf("WHAT?\r");
+    }
+    outprf(cur_user);
+    clrprf();
+  }
+}
+int read_room_by_key(           
+                     char* key) 
+{
+  char keybuf[10]; 
+  stzcpy(keybuf, key, 10);
+  setbtv(room_file);
+  if (obtbtv(&room_buf, keybuf, 0, 5)) {
+    return (1);
+  }
+  return (0);
+}
+void save_room_record(void) 
+{
+  setbtv(room_file);
+  if (qrybtv(&room_buf, 0, 55)) {
+    gabbtv(NULL, absbtv(), 0);
+    updbtv(&room_buf);
+  } else {
+    insbtv(&room_buf);
+  }
+}
+void init_user_map_grid(void) 
+{
+  int i;
+  if (cur_user < line_count) {
+    for (i = 0; i < 9; i++) {
+      strcpy(map_grids[cur_user][i], ".........\0");
+    }
+    read_room_by_key(room_key_text(cur_plr->x, cur_plr->y, cur_plr->year));
+    if (room_buf.maint_center == 1) {
+      map_grids[cur_user][4][4] = 'm';
+    }
+    if (room_buf.sale_state == 1) {
+      map_grids[cur_user][4][4] = 't';
+    }
+    if (map_grids[cur_user][4][4] == '.') {
+      map_grids[cur_user][4][4] = '#';
+    }
+  }
+}
+int find_spell_by_name(            
+                       char* word) 
+{
+  int found; 
+  int i;
+  found = -1;
+  for (i = 0; i < 20; i++) {
+    if (cur_plr->known_spells[i] > -1 &&
+        sameto(word, spell_tab[cur_plr->known_spells[i]].name)) {
+      found = i;
+      i = 21;
+    }
+  }
+  return (found);
+}
+int find_player_here(            
+                     char* word) 
+{
+  struct mutpl_rec* other; 
+  int year;                
+  int count;               
+  int i;
+  int unum; 
+  year = cur_plr->year;
+  count = find_year_record(year)->count;
+  for (i = 0; i < count; i++) {
+    unum = find_year_record(year)->users[i];
+    other = find_user_record(unum);
+    if (sameto(word, other) && other->state == 2 && other->x == cur_plr->x &&
+        other->y == cur_plr->y && (other->option_bits & 4) == 0) {
+      return (unum);
+    }
+  }
+  return (-1);
+}
+int find_held_item(            
+                   char* word, 
+                   int wordno) 
+{
+  char name[256]; 
+  int n;          
+  int found;      
+  int ord;        
+  int i;
+  n = 0;
+  found = -1;
+  ord = 0;
+  if (num_words > wordno) {
+    ord = atol(&word_buf[wordno * 200]);
+  }
+  for (i = 0; i < 10; i++) {
+    if (cur_plr->items[i] > -1) {
+      strncpy(name, item_table[cur_plr->items[i]].key1, strlen(word));
+      name[strlen(word)] = 0;
+      if (sameas(name, word) && n == ord) {
+        found = i;
+        i = 11;
+      } else if (sameas(name, word)) {
+        n++;
+      }
+    }
+  }
+  if (found == -1) {
+    for (i = 0; i < 10; i++) {
+      if (cur_plr->items[i] > -1) {
+        strncpy(name, item_table[cur_plr->items[i]].key1, strlen(word));
+        name[strlen(word)] = 0;
+        if (sameas(name, word)) {
+          found = i;
+          i = 11;
+        }
+      }
+    }
+  }
+  return (found);
+}
+int find_room_item(            
+                   char* word, 
+                   int wordno) 
+{
+  char name[256]; 
+  int found;      
+  int n;          
+  int i;
+  n = 0;
+  found = -1;
+  if (num_words > wordno) {
+    wordno = atol(&word_buf[wordno * 200]);
+  } else {
+    wordno = 0;
+  }
+  for (i = 0; i < 6; i++) {
+    if (room_buf.items[i] > -1) {
+      strncpy(name, item_table[room_buf.items[i]].key1, strlen(word));
+      name[strlen(word)] = 0;
+      if (sameas(name, word) && n == wordno) {
+        found = i;
+        i = 6;
+      } else if (sameas(name, word)) {
+        n++;
+      }
+    }
+  }
+  if (found == -1) {
+    for (i = 0; i < 6; i++) {
+      if (room_buf.items[i] > -1) {
+        strncpy(name, item_table[room_buf.items[i]].key1, strlen(word));
+        name[strlen(word)] = 0;
+        if (sameas(name, word)) {
+          found = i;
+          i = 11;
+        }
+      }
+    }
+  }
+  return (found);
+}
+void hit_with_weapon(              
+                     int attacker, 
+                     int defender, 
+                     int slot)     
+{
+  int saved_user;           
+  struct mutpl_rec* victim; 
+  int dmg;                  
+  saved_user = cur_user;
+  victim = find_user_record(defender);
+  victim->fight_time = option_val[11];
+  cur_plr->fight_time = option_val[11];
+  if (victim->hit_points > 0) {
+    dmg = cur_plr->strength / 10;
+    if (slot > -1) {
+      if (item_table[cur_plr->items[slot]].item_type != 2) {
+        dmg = dmg + item_table[cur_plr->items[slot]].dam_pro;
+        if (item_table[cur_plr->items[slot]].item_type == 0 &&
+            cur_plr->items[slot] == 0) {
+          dmg = dmg - item_table[cur_plr->items[slot]].dam_pro;
+        }
+      } else {
+        dmg += 4;
+      }
+      if (item_table[cur_plr->items[slot]].item_type == 0) {
+        if (cur_plr->item_extra[slot] < 100) {
+          dmg -= (100 - cur_plr->item_extra[slot]) / 10;
+        }
+        if (dmg < 0) {
+          dmg = 0;
+        }
+        if (cur_plr->item_extra[slot] < 101 && cur_plr->item_extra[slot] > 0) {
+          cur_plr->item_extra[slot] -= armour_rating_of_user(defender);
+        }
+        if (cur_plr->item_extra[slot] < 0 && cur_plr->items[slot] != 0) {
+          send_game_message(cur_user, SCRAK,
+                            item_table[cur_plr->items[slot]].key1);
+          show_red_message(HSCRA, cur_plr->key0,
+                           item_table[cur_plr->items[slot]].key1);
+          broadcast_to_room(
+              room_key_text(cur_plr->x, cur_plr->y, cur_plr->year), cur_user,
+              -1, 0);
+          cur_plr->items[slot] = 0;
+          cur_plr->item_extra[slot] = 0;
+        }
+        if (cur_plr->item_extra[slot] > 100 &&
+            cur_plr->item_extra[slot] < 111) {
+          dmg += cur_plr->item_extra[slot] - 100;
+        } else if (cur_plr->item_extra[slot] > 110) {
+          victim->poison = victim->poison + 10;
+          if (victim->poison > 50) {
+            victim->poison = 50;
+          }
+          dmg += cur_plr->item_extra[slot] - 100;
+        }
+      }
+    }
+    dmg -= armour_rating_of_user(defender) / 3;
+    if (victim->armour_condition > 100) {
+      dmg -= (victim->armour_condition - 100) / 2;
+    }
+    if (slot > -1) {
+      if (item_table[cur_plr->items[slot]].item_type == 0 &&
+          cur_plr->item_extra[slot] > 100) {
+        dmg += (cur_plr->item_extra[slot] - 100) * 3;
+      }
+    } else {
+      dmg = dmg / 2;
+    }
+    if (dmg < 0) {
+      dmg = 0;
+    }
+    if (dmg > 0) {
+      send_game_message(defender, DAMAGE, spr("%d", dmg));
+    }
+    if (line_count - 1 < defender) {
+      if (victim->hit_points > 10) {
+        if (victim->hit_points - dmg < 11) {
+          victim->hit_points = 9;
+        } else {
+          victim->hit_points -= dmg;
+        }
+      } else {
+        victim->hit_points -= dmg;
+      }
+    } else {
+      victim->hit_points -= dmg;
+    }
+    if (victim->armour_item > 1) {
+      if (victim->armour_condition < 101 && victim->armour_condition > 0) {
+        if (dmg > 1) {
+          victim->armour_condition -= dmg;
+        } else {
+          victim->armour_condition -= 2;
+        }
+      }
+      if (victim->armour_condition < 0) {
+        victim->armour_condition = 0;
+        victim->armour_item = 1;
+        send_game_message(defender, ACIH);
+        show_red_message(HACIH, victim->key0);
+        broadcast_to_room(room_key_text(victim->x, victim->y, victim->year), -1,
+                          defender, 0);
+      }
+    }
+    if (victim->hit_points <= 0) {
+      process_death(defender, attacker);
+    } else if (line_count - 1 < defender && nterms > attacker &&
+               victim->opponent != attacker) {
+      if (victim->opponent == -1) {
+        dmg = cur_user;
+        cur_user = defender;
+        strncpy(word_buf, "combat", 10);
+        strncpy(&word_buf[200], find_user_record(attacker)->key0, 30);
+        num_words = 2;
+        cur_plr = find_user_record(defender);
+        start_combat();
+        cur_plr = find_user_record(dmg);
+        cur_user = dmg;
+      } else {
+        switch (random(3)) {
+          case 0:
+            dmg = cur_user;
+            cur_user = defender;
+            cur_plr = find_user_record(defender);
+            monster_flee_from_user(dmg);
+            cur_user = dmg;
+            cur_plr = find_user_record(dmg);
+            find_user_record(defender);
+            break;
+          case 1:
+            dmg = cur_user;
+            cur_user = defender;
+            strncpy(word_buf, "combat", 10);
+            strncpy(&word_buf[200], find_user_record(attacker)->key0, 30);
+            num_words = 2;
+            cur_plr = find_user_record(defender);
+            start_combat();
+            cur_plr = find_user_record(dmg);
+            cur_user = dmg;
+            break;
+        }
+      }
+    }
+  }
+  cur_user = saved_user;
+}
+void special_attack_hit(              
+                        int attacker, 
+                        int target,   
+                        int base,     
+                        int bonus)    
+{
+  struct mutpl_rec* victim; 
+  int dmg;                  
+  victim = find_user_record(target);
+  victim->fight_time = option_val[11];
+  cur_plr->fight_time = option_val[11];
+  dmg = base + bonus;
+  dmg -= armour_rating_of_user(target) / 4;
+  if (dmg < 6) {
+    dmg = 6;
+  }
+  send_game_message(target, DAMAGE, spr("%d", dmg));
+  victim->hit_points = victim->hit_points - dmg;
+  if (victim->hit_points <= 0) {
+    process_death(target, attacker);
+  } else if (line_count - 1 < target) {
+    if (victim->opponent != cur_user) {
+      dmg = cur_user;
+      cur_user = target;
+      cur_plr = find_user_record(target);
+      cur_plr->opponent = dmg;
+      prf("%s %ss %s, %s!\r", cur_plr->key0,
+          monster_table[cur_plr->class_num].talk_verb,
+          monster_table[cur_plr->class_num].battle_phrase,
+          find_user_record(dmg)->key0);
+      broadcast_to_room(room_key_text(cur_plr->x, cur_plr->y, cur_plr->year),
+                        -1, -1, 4);
+      monster_freed_confused(cur_user);
+      cur_user = dmg;
+      cur_plr = find_user_record(dmg);
+    }
+    if (victim->level > 10 && room_buf.darkness > 0) {
+      room_buf.darkness = 0;
+      save_room_record();
+      show_red_message(DARKLI);
+      broadcast_to_room(room_key_text(cur_plr->x, cur_plr->y, cur_plr->year),
+                        -1, -1, 0);
+    }
+  }
+}
+STATIC void process_death(
+                          int victim_user, 
+                          int killer) 
+{
+  long ion_half;            
+  long exp_gain;            
+  struct mutpl_rec* victim; 
+  char buf[256];            
+  int old;                  
+  setmem(buf, 255, 0);
+  victim = find_user_record(victim_user);
+  if (line_count > killer) {
+    strcat(buf, class_tab[cur_plr->class_num].title);
+  }
+  sprintf(buf, " %s has slain ", cur_plr->key0);
+  if (line_count > victim_user) {
+    strcat(buf, spr("%s ", class_tab[victim->class_num].title));
+  }
+  strcat(buf, spr("%s!", victim->key0));
+  send_telepathic_blurb(buf);
+  send_game_message(victim_user, HKILL, cur_plr->key0);
+  send_game_message(victim_user, YOUDEAD);
+  purge_attack_list(killer);
+  if (victim_user != killer) {
+    ion_half = 0;
+    if (victim->ions > 0) {
+      ion_half = victim->ions / 2;
+    }
+    if (ion_half < 0) {
+      ion_half = 0;
+    }
+    if (victim->year == 79 && line_count < victim_user &&
+        find_user_record(line_count)->state == 2) {
+      setmem(buf, 255, 0);
+      if (find_user_record(line_count)->y < victim->y) {
+        strcat(buf, "south-");
+      } else if (find_user_record(line_count)->y > victim->y) {
+        strcat(buf, "north-");
+      }
+      if (find_user_record(line_count)->x < victim->x) {
+        strcat(buf, "west-");
+      } else if (find_user_record(line_count)->x > victim->x) {
+        strcat(buf, "east-");
+      }
+      if (strlen(buf) > 0) {
+        buf[strlen(buf) - 1] = '\0';
+        show_red_message(WHRSAT, victim->key0, cur_plr->key0, buf);
+        broadcast_to_room(room_key_text(cur_plr->x, cur_plr->y, cur_plr->year),
+                          -1, -1, 0);
+      }
+    }
+    show_red_message(YSLAY, victim->key0);
+    exp_gain = victim->experience / 15;
+    if (*(long*)&option_val[33] < exp_gain && line_count > victim_user) {
+      exp_gain = *(long*)&option_val[33];
+    }
+    show_red_message(YEXPI, spr("%ld", exp_gain));
+    show_red_message(YCOLL, spr("%ld", victim->riblets), spr("%ld", ion_half));
+    flush_starred_output(killer);
+    cur_plr->experience += exp_gain;
+    if (line_count > victim_user || line_count > killer) {
+      cur_plr->riblets += victim->riblets;
+    }
+    cur_plr->ions += ion_half;
+    if (line_count - 1 < killer) {
+      if ((unsigned long)(cur_plr->level * 10000) < cur_plr->experience) {
+        raise_level(killer);
+      }
+    } else if (cur_plr->level < 10) {
+      if (level_tab[cur_plr->class_num].points_needed[cur_plr->level - 1] <=
+          cur_plr->experience) {
+        raise_level(killer);
+      }
+    } else {
+      if ((level_tab[cur_plr->class_num].points_needed[9] *
+           (cur_plr->level - 10 + 1)) <= cur_plr->experience) {
+        raise_level(killer);
+      }
+    }
+  }
+  victim->hit_points = 0;
+  old = cur_user;
+  cur_plr = find_user_record(victim_user);
+  cur_user = victim_user;
+  end_memorized_spell();
+  cur_plr = find_user_record(old);
+  cur_user = old;
+  victim->fight_time = -1;
+  drop_items_on_death(victim_user);
+}
+STATIC void raise_level(          
+                        int unum) 
+{
+  int idx;              
+  int over;             
+  struct mutlevel* row; 
+  int i;                
+  if (line_count > unum) {
+    send_game_message(unum, LEVINC);
+    idx = cur_plr->level - 1;
+    over = 0;
+    if (idx > 9) {
+      idx = 9;
+      over = 1;
+    }
+    row = &level_tab[cur_plr->class_num];
+    cur_plr->strength += row->gain[0][idx];
+    cur_plr->intelligence += row->gain[1][idx];
+    cur_plr->wisdom += row->gain[2][idx];
+    cur_plr->dexterity += row->gain[3][idx];
+    cur_plr->constitution += row->gain[4][idx];
+    cur_plr->charisma += row->gain[5][idx];
+    cur_plr->max_hit_points += row->gain[6][idx];
+    cur_plr->hit_points += row->gain[6][idx];
+    if (row->gain[7][idx] > -1 && over == 0) {
+      for (i = 0; i < spell_count; i++) {
+        if (cur_plr->known_spells[i] == -1) {
+          cur_plr->known_spells[i] = row->gain[7][idx];
+          send_game_message(cur_user, GRSP, spell_tab[row->gain[7][idx]].name);
+          break;
+        }
+      }
+    }
+    cur_plr->level++;
+  } else {
+    if (cur_plr->level > 3) {
+      cur_plr->level++;
+      cur_plr->strength += 2;
+      cur_plr->intelligence += 2;
+      cur_plr->wisdom += 2;
+      cur_plr->dexterity += 2;
+      cur_plr->constitution += 2;
+      cur_plr->charisma += 2;
+      cur_plr->max_hit_points += 10;
+      cur_plr->hit_points = cur_plr->max_hit_points;
+    }
+  }
+}
+void flush_starred_output(          
+                          int unum) 
+{
+  if (nterms > unum && unum > -1) {
+    btuxmt(unum, spr("%s***\r", "\x1b[1;37m"));
+    outprf(unum);
+  }
+  clrprf();
+}
+void broadcast_to_room(           
+                       char* key, 
+                       int user1, 
+                       int user2, 
+                       int sound) 
+{
+  char room[10];         
+  struct mutpl_rec* plr; 
+  int i;                 
+  strncpy(room, key, 10);
+  for (i = 0; i < nterms; i++) {
+    if (find_user_record(i)->state == 2 && i != user1 && i != user2) {
+      plr = find_user_record(i);
+      if (sameas(room, room_key_text(plr->x, plr->y, plr->year))) {
+        btuxmt(i, "***\r");
+        outprf(i);
+      }
+    }
+  }
+  clrprf();
+  announce_noise(room, sound);
+}
+STATIC void announce_noise(           
+                           char* key, 
+                           int kind)  
+{
+  char faraway[10];      
+  char loudness[10];     
+  char where[10];        
+  int x, y, z;           
+  struct mutpl_rec* plr; 
+  char dir[40];          
+  int sounds[10] = {
+      0,       METAL, DEATH,  FOOTSTEP, YELLSCR, BATTLE,
+      MYCRASH, THUMP, MUMBLE, EXPLODE}; 
+  int i, dist;
+  if (kind > 0) {
+    strncpy(where, key, 10);
+    x = atol(spr("%c%c%c", where[0], where[1], where[2]));
+    y = atol(spr("%c%c%c", where[3], where[4], where[5]));
+    z = atol(spr("%c%c%c", where[6], where[7], where[8]));
+    for (i = 0; i < nterms; i++) {
+      if (find_user_record(i)->state == 2) {
+        plr = find_user_record(i);
+        if (!sameas(where, room_key_text(plr->x, plr->y, plr->year))) {
+          dist = abs(x - plr->x);
+          dist += abs(y - plr->y);
+          if (dist <= option_val[9] && plr->year == z) {
+            setmem(dir, 40, 0);
+            if (y - plr->y < 0) {
+              strcat(dir, "south");
+            } else if (y - plr->y > 0) {
+              strcat(dir, "north");
+            }
+            if (sameas(dir, "") == 0) {
+              strcat(dir, "-");
+            }
+            if (x - plr->x < 0) {
+              strcat(dir, "west");
+            } else if (x - plr->x > 0) {
+              strcat(dir, "east");
+            }
+            if (strlen(dir) < 7) {
+              dir[5] = '\0';
+            }
+            setmem(faraway, 10, 0);
+            setmem(loudness, 10, 0);
+            if (option_val[9] / 2 > dist) {
+              strcpy(faraway, "");
+              strcpy(loudness, "loud");
+            } else {
+              strcpy(faraway, " far");
+              strcpy(loudness, "faint");
+            }
+            if ((plr->option_bits & 0x10) == 0) {
+              send_game_message(i, sounds[kind], loudness, faraway, dir);
+            }
+          }
+        }
+      }
+    }
+  }
+}
+void user_status_timer(void) 
+{
+  struct mutcmd_spell* spl; 
+  struct mutpl_rec* plr;    
+  int i;                    
+  int loss;                 
+  if (option_val[8] == 0) {
+    for (i = 0; i < nterms; i++) {
+      if (find_user_record(i)->state == 2) {
+        plr = find_user_record(i);
+        if ((long)option_val[14] * plr->strength < plr->load &&
+            plr->strength < 60) {
+          if ((plr->option_bits & 0x40) == 0) {
+            plr->option_bits |= 0x40;
+            send_game_message(i, ENCUMB);
+          }
+        } else {
+          if ((plr->option_bits & 0x40) != 0) {
+            plr->option_bits &= ~0x40;
+            prf("***\rYou regain your strength.\r");
+            flush_starred_output(i);
+          }
+        }
+        if (plr->spell_memorized > -1 && plr->memorize_time > 0) {
+          plr->memorize_time = plr->memorize_time - 5;
+          if (plr->memorize_time < 1) {
+            plr->memorize_time = 0;
+            send_game_message(i, FINMEM, spell_tab[plr->spell_memorized].name);
+          }
+        }
+        if (plr->spell_time > 0) {
+          plr->spell_time -= 5;
+          if (plr->spell_time <= 0) {
+            plr->spell_time = 0;
+            spl = &spell_tab[plr->spell_memorized];
+            send_game_message(i, SPEOVE, spl);
+            cur_plr = find_user_record(i);
+            cur_user = i;
+            (*spl->routine2)();
+          } else {
+            spl = &spell_tab[plr->spell_memorized];
+            if (line_count > i) {
+              plr->ions -= spl->upkeep * 5;
+            }
+            if (plr->ions < 1) {
+              usrnum = -1;
+              plr->ions = 0;
+              send_game_message(i, NOION);
+              cur_plr = find_user_record(i);
+              cur_user = i;
+              (*spl->routine2)();
+              plr->spell_time = 0;
+            }
+          }
+        }
+        if (plr->fight_time > 0) {
+          plr->fight_time -= 5;
+        }
+        if (line_count > i) {
+          if (plr->poison > 0) {
+            send_game_message(i, UPOIS);
+            loss = plr->poison;
+            loss -= plr->constitution / 100;
+            if (loss < 2) {
+              loss = 2;
+            }
+            plr->hit_points -= loss;
+            if (plr->hit_points < 1) {
+              plr->hit_points = 1;
+            }
+            plr->poison--;
+            if (plr->hit_points < 15) {
+              send_game_message(i, ILLS);
+              if (plr->hit_points < 1) {
+                send_game_message(i, POKY);
+              }
+            }
+            if (plr->poison <= 0) {
+              plr->poison = 0;
+              send_game_message(i, POWO);
+            }
+          }
+          if (plr->hit_points < 1) {
+            end_memorized_spell();
+            send_game_message(i, YOUDEAD);
+            drop_items_on_death(i);
+          }
+        }
+      }
+    }
+  }
+  rtkick(5, user_status_timer);
+}
+void ion_upkeep_timer(void) 
+{
+  long upkeep; 
+  int i;       
+  if (option_val[8] == 0) {
+    for (i = 0; i < nterms; i++) {
+      if (find_user_record(i)->state == 2) {
+        cur_plr = find_user_record(i);
+        cur_user = i;
+        if (cur_plr->exhaustion > 0) {
+          cur_plr->exhaustion = cur_plr->exhaustion - cur_plr->constitution;
+          if (cur_plr->exhaustion < 0) {
+            cur_plr->exhaustion = 0;
+          }
+        }
+        upkeep = class_tab[cur_plr->class_num].ion_use * (cur_plr->level >> 1);
+        if (upkeep > 10000) {
+          upkeep = 10000;
+        }
+        cur_plr->ions -= upkeep;
+        if (cur_plr->ions < 1) {
+          cur_plr->ions = 0;
+          send_game_message(cur_user, NOILE);
+          cur_plr->hit_points = cur_plr->hit_points - cur_plr->level;
+          if (cur_plr->hit_points < 1) {
+            send_game_message(cur_user, DISTA);
+          }
+        }
+        if (cur_plr->hit_points < 1) {
+          drop_items_on_death(cur_user);
+        }
+      }
+    }
+  }
+  rtkick(10, ion_upkeep_timer);
+}
+void item_restock_timer(void) 
+{
+  int k; 
+  setbtv(room_file);
+  year_key[0] = random_below(79);
+  year_key[1] = random_below(first_room_key[year_key[0]]);
+  obtbtv(&room_buf, year_key, 3, 5);
+  if (room_buf.items[0] == -1) {
+    k = random_below(regen_items[200]);
+    room_buf.items[0] = regen_items[k];
+    room_buf.item_extra[0] = regen_items[100 + k];
+    updbtv(&room_buf);
+    show_red_message(ITAP, item_table[room_buf.items[0]].key1);
+    broadcast_to_room(room_buf.key0, -1, -1, 0);
+  }
+  rtkick(5, item_restock_timer);
+}
+void monster_bait_timer(void) 
+{
+  int k;                    
+  int slot;                 
+  struct mutpl_rec* target; 
+  int count, i;             
+  int found;                
+  count = 0;
+  for (i = 0; i < nterms; i++) {
+    if (find_user_record(i)->state == 2) {
+      bait_list[count] = i;
+      count++;
+    }
+  }
+  if (count > 0) {
+    k = random_below(count);
+    target = find_user_record(bait_list[k]);
+    found = 0;
+    for (i = 0; i < 10; i++) {
+      if (target->items[i] == 265) {
+        found = 1;
+        i = 10;
+      }
+    }
+    if (found == 1) {
+      for (i = line_count + 1; slot_count > i; i++) {
+        if (find_user_record(i)->state == 2 &&
+            find_user_record(i)->year == target->year &&
+            find_user_record(i)->opponent == -1) {
+          show_red_message(HEWPORT, find_user_record(i));
+          broadcast_to_room(
+              room_key_text(find_user_record(i)->x, find_user_record(i)->y,
+                            find_user_record(i)->year),
+              -1, -1, 0);
+          remove_from_year_list(i);
+          find_user_record(i)->x = target->x;
+          find_user_record(i)->y = target->y;
+          count = find_user_record(i)->year;
+          slot = reserve_year_list_slot(count);
+          find_year_record(count)->xs[slot] = find_user_record(i)->x;
+          find_year_record(count)->ys[slot] = find_user_record(i)->y;
+          find_year_record(count)->users[slot] = i;
+          show_red_message(HECPORT, find_user_record(i));
+          broadcast_to_room(room_key_text(target->x, target->y, target->year),
+                            -1, -1, 0);
+          if ((target->option_bits & 4) == 0) {
+            show_red_message(GIMBAIT, find_user_record(i), target);
+            broadcast_to_room(room_key_text(target->x, target->y, target->year),
+                              -1, -1, 0);
+            find_user_record(i)->opponent = bait_list[k];
+            add_to_attack_list(i);
+          }
+          i = slot_count;
+        }
+      }
+    }
+  }
+  rtkick(10, monster_bait_timer);
+}
+int armour_rating_of_user(          
+                          int unum) 
+{
+  struct mutpl_rec* p; 
+  int pts;             
+  p = find_user_record(unum);
+  pts = 0;
+  if (p->armour_item > -1) {
+    pts = pts + item_table[p->armour_item].dam_pro -
+          (100 - p->armour_condition) / 10;
+    if (pts < 0) {
+      pts = 0;
+    }
+    if (p->armour_condition > 100) {
+      pts += p->armour_condition;
+      pts += -100;
+      pts += item_table[p->armour_item].special_power;
+    }
+  }
+  pts += p->dexterity / 10;
+  return (pts);
+}
+void show_memorized_spell(void) 
+{
+  if (cur_plr->spell_memorized == -1) {
+    prf("No spell memorized.");
+  } else {
+    prf("%s: ", spell_tab[cur_plr->spell_memorized].name);
+    if (cur_plr->memorize_time < 1 && cur_plr->spell_time > 0) {
+      prf("CASTED.");
+    } else if (cur_plr->memorize_time < 1 && cur_plr->spell_time == 0) {
+      prf("READY.");
+    } else {
+      prf("(memorizing %d)", cur_plr->memorize_time);
+    }
+  }
+  prf("\r");
+}
+void drop_items_on_death(          
+                         int unum) 
+{
+  int i;               
+  struct mutpl_rec* p; 
+  int j;               
+  p = find_user_record(unum);
+  read_room_by_key(room_key_text(p->x, p->y, p->year));
+  p->items[9] = p->armour_item;
+  p->item_extra[9] = p->armour_condition;
+  p->items[8] = 2;
+  p->item_extra[8] = p->class_num;
+  p->summoned = 0;
+  if (line_count > unum) {
+    j = cur_user;
+    cur_user = unum;
+    cur_plr = find_user_record(unum);
+    end_memorized_spell();
+    cur_user = j;
+    cur_plr = find_user_record(j);
+    p->item_extra[8] = 111;
+  }
+  for (i = 0; i < 10; i++) {
+    if (p->items[i] > 1) {
+      for (j = 0; j < 6; j++) {
+        if (room_buf.items[j] == -1) {
+          prf("\r%s%s is falling from %s's body!\r***",
+              article_for_word(item_table[p->items[i]].key1, 0),
+              item_table[p->items[i]].key1, p);
+          room_buf.items[j] = p->items[i];
+          room_buf.item_extra[j] = p->item_extra[i];
+          j = 6;
+        }
+      }
+    }
+  }
+  show_red_message(CRUMB, p);
+  broadcast_to_room(room_key_text(p->x, p->y, p->year), -1, -1, 0);
+  save_room_record();
+  for (i = 0; i < slot_count; i++) {
+    if (find_user_record(i)->state == 2 &&
+        find_user_record(i)->opponent == unum) {
+      find_user_record(i)->opponent = -1;
+      if (line_count - 1 < i) {
+        monster_freed_confused(i);
+      }
+    }
+  }
+  if (line_count - 1 < unum) {
+    find_user_record(unum)->state = 0;
+    if (line_count < unum) {
+      respawn_monster_as_egg(unum);
+    }
+  } else {
+    if (poll_user == unum) {
+      stop_polling(poll_user);
+      poll_user = -1;
+      find_user_record(unum)->state = 3;
+      for (j = 0; j < nterms; j++) {
+        if (find_user_record(j)->state == 2) {
+          poll_user = j;
+          begin_polling(j, monster_clock_timer);
+          j = nterms;
+        }
+      }
+    }
+    reset_dead_player(unum);
+  }
+}
+int direction_from_word(            
+                        char* word) 
+{
+  int dir; 
+  dir = -1;
+  if (*word == 'n') {
+    dir = 0;
+  } else if (*word == 's') {
+    dir = 1;
+  } else if (*word == 'e') {
+    dir = 2;
+  } else if (*word == 'w') {
+    dir = 3;
+  }
+  return (dir);
+}
+void tell_player_or_store(            
+                          char* name, 
+                          char* text, 
+                          long amount) 
+{
+  struct mutpl_rec* pp; 
+  char buf[100];        
+  int found;            
+  int i;                
+  if (sameas(name, "Village Shop")) {
+    return;
+  }
+  strncpy(buf, text, 100);
+  if (sameas(text, "POST")) {
+    sprintf(buf, "%ld Riblets have been added to your bank balance.", amount);
+  }
+  found = 0;
+  for (i = 0; i < line_count; i++) {
+    if (find_user_record(i)->state == 2) {
+      pp = find_user_record(i);
+      if (sameas(pp->key0, name)) {
+        if (sameas(text, "POST")) {
+          pp->riblets = pp->riblets + amount;
+        }
+        prf("%s\r", buf);
+        flush_starred_output(i);
+        found = 1;
+        i = line_count;
+      }
+    }
+  }
+  if (found) {
+    return;
+  }
+  if (amount == -10L) {
+    return;
+  }
+  strncpy(lo_buf.key0, name, 30);
+  strncpy(lo_buf.note, buf, 100);
+  lo_buf.amount = amount;
+  setbtv(note_file);
+  insbtv(&lo_buf);
+  if (sameas(text, "POST")) {
+    strncpy(lo_buf.note, "POST", 100);
+    insbtv(&lo_buf);
+  }
+}
+void deliver_stored_notes(void) 
+{
+  char name[30]; 
+  setmem(name, 30, 0);
+  strcpy(name, uacoff(usrnum));
+  setbtv(note_file);
+  if (qrybtv(name, 0, 55)) {
+    send_game_message(usrnum, LOGR);
+    setbtv(note_file);
+    do {
+      gabbtv(&lo_buf, absbtv(), 0);
+      if (!sameas(&lo_buf, name)) {
+        break;
+      }
+      if (sameas(lo_buf.note, "POST")) {
+        cur_plr->riblets = cur_plr->riblets + lo_buf.amount;
+      } else {
+        prf("%s\r", lo_buf.note);
+      }
+      delbtv();
+    } while (qnpbtv(56));
+    outprf(cur_user);
+    clrprf();
+  }
+}
+int random_below(       
+                 int n) 
+{
+  int r; 
+  r = 0;
+  if (n > 0) {
+    r = (long)rand() * n / 32768L;
+  }
+  return (r);
+}
+int roll_attack_figure(          
+                       int unum, 
+                       int slot) 
+{
+  struct mutpl_rec* p; 
+  int r;               
+  int d;               
+  p = find_user_record(unum);
+  d = p->dexterity - cur_plr->dexterity;
+  if (d < 10 && d > 0) {
+    r = random_below(6);
+  } else {
+    r = 1;
+  }
+  if (r > 2) {
+    r = 1;
+  }
+  if (cur_plr->item_extra[slot] > 100) {
+    r = 1;
+  }
+  if (cur_user > line_count - 1) {
+    r = 1;
+  }
+  return (r);
+}
+void create_account_characters(void) 
+{
+  int i; 
+  setbtv(player_file);
+  for (i = 0; i < 5; i++) {
+    build_new_character(i);
+    strncpy(spare_plr.key0, uacoff(usrnum), 30);
+    insbtv(&spare_plr);
+  }
+}
+void build_new_character(         
+                         int cls) 
+{
+  int i; 
+  spare_plr.class_num = cls;
+  spare_plr.strength = class_tab[spare_plr.class_num].strength;
+  spare_plr.intelligence = class_tab[spare_plr.class_num].intelligence;
+  spare_plr.wisdom = class_tab[spare_plr.class_num].wisdom;
+  spare_plr.dexterity = class_tab[spare_plr.class_num].dexterity;
+  spare_plr.constitution = class_tab[spare_plr.class_num].constitution;
+  spare_plr.charisma = class_tab[spare_plr.class_num].charisma;
+  spare_plr.hit_points = class_tab[spare_plr.class_num].hit_points;
+  spare_plr.x = 0;
+  spare_plr.y = 0;
+  spare_plr.year = 0;
+  spare_plr.level = 1;
+  spare_plr.experience = 0;
+  spare_plr.max_hit_points = spare_plr.hit_points;
+  spare_plr.armour_item = -1;
+  spare_plr.armour_condition = -1;
+  for (i = 0; i < 10; i++) {
+    spare_plr.items[i] = -1;
+    spare_plr.item_extra[i] = -1;
+  }
+  for (i = 0; i < 20; i++) {
+    spare_plr.known_spells[i] = -1;
+  }
+  spare_plr.riblets = 0;
+  spare_plr.ions = 30000;
+  spare_plr.dead_nights = -1;
+  spare_plr.poison = 0;
+}
+STATIC int light_lit_at_place(
+                              int found) 
+{
+  int i;                
+  struct mutpl_rec* pp; 
+  found = 0;
+  for (i = 0; i < nterms; i++) {
+    if (find_user_record(i)->state == 2) {
+      pp = find_user_record(i);
+      if (cur_plr->x == pp->x && cur_plr->y == pp->y &&
+          cur_plr->year == pp->year && (pp->option_bits & 2L) != 0) {
+        found = 1;
+        i = nterms;
+      }
+    }
+  }
+  return (found);
+}
+void announce_light_lit(void) 
+{
+  if ((cur_plr->option_bits & 2L) != 0) {
+    show_red_message(LIGHTR, cur_plr);
+    broadcast_to_room(room_key_text(cur_plr->x, cur_plr->y, cur_plr->year),
+                      cur_user, -1, 0);
+  }
+}
+int place_is_dark(          
+                  int dark) 
+{
+  dark = 0;
+  if (room_buf.darkness > 0 && light_lit_at_place(0) == 0) {
+    dark = 1;
+  }
+  return (dark);
+}
+void open_exits_to_new_place(       
+                             int x, 
+                             int y, 
+                             int z) 
+{
+  int opened[4] = {0, 0, 0, 0}; 
+  char* ruins[15] = {           
+                     "You see rubble everywhere.",
+                     "Crumbling buildings surround you.",
+                     "You're in an abandoned building.",
+                     "The two moons are rising above.",
+                     "You hear volcanoes erupt in the distance.",
+                     "You feel a cold breeze.",
+                     "Graffiti lines the city walls.",
+                     "Relics of the war line the streets.",
+                     "Broken lamp posts line the streets.",
+                     "The street is cracked here.",
+                     "You're in a wrecked building.",
+                     "An old hydro line has fallen here.",
+                     "Broken glass covers the road.",
+                     "The wind is whistling through open windows.",
+                     "An eerie calm settles in the distance."};
+  int i; 
+  int d; 
+  for (i = 0; i < 4; i++) {
+    d = 1;
+    if (i == 1 || i == 3) {
+      d = -1;
+    }
+    opened[i] = 0;
+    if (read_room_by_key(room_key_text(x + dir_dx[i], y + dir_dy[i],
+                                       z + dir_dyear[i])) == 1) {
+      if (room_buf.exits[i + d] == 0) {
+        room_buf.exits[i + d] = 1;
+        save_room_record();
+        opened[i] = 1;
+        show_red_message(NEXIT, dir_names[i + d]);
+        broadcast_to_room(
+            room_key_text(x + dir_dx[i], y + dir_dy[i], z + dir_dyear[i]), -1,
+            -1, 0);
+      }
+    }
+  }
+  d = 0;
+  if (read_room_by_key(room_key_text(x, y, z)) == 0) {
+    strncpy(room_buf.key0, room_key_text(x, y, z), 10);
+    room_buf.exits[4] = 0;
+    room_buf.sale_state = 0;
+    room_buf.maint_center = 0;
+    room_buf.darkness = 0;
+    setmem(room_buf.portal_key, 10, 0);
+    for (i = 0; i < 4; i++) {
+      room_buf.exits[i] = opened[i];
+    }
+    for (i = 0; i < 6; i++) {
+      room_buf.items[i] = -1;
+      room_buf.item_extra[i] = -1;
+    }
+    strncpy(room_buf.allowed_name, "", 30);
+    setmem(room_buf.street, 50, 0);
+    strcat(room_buf.street, ruins[random_below(15)]);
+    d = 1;
+  } else {
+    for (i = 0; i < 4; i++) {
+      if (opened[i] == 1) {
+        room_buf.exits[i] = 1;
+      }
+    }
+  }
+  save_room_record();
+  if (d > 0) {
+    if (random_below(6) == 0) {
+      put_room_up_for_sale(room_buf.key0);
+      if (random_below(6) == 0) {
+        setmem(room_buf.street, 50, 0);
+        strcat(room_buf.street, "City Trading Centre");
+        room_buf.sale_state = 1;
+        save_room_record();
+        setbtv(shop_file);
+        if (qrybtv(&room_buf, 0, 55)) {
+          gabbtv(&shop_buf, absbtv(), 0);
+          shop_buf.safe_riblets = 999999999L;
+          shop_buf.tax_rate = *(long*)&option_val[4];
+          shop_buf.sale_price = *(long*)&option_val[2];
+          shop_buf.security_ions = 99999999L;
+          strncpy(shop_buf.key1, "Village Shop", 30);
+          updbtv(&shop_buf);
+        }
+      }
+    } else {
+      if (random_below(6) == 0) {
+        setmem(room_buf.street, 50, 0);
+        strcat(room_buf.street, "You're in a maintenance shop.");
+        room_buf.maint_center = 1;
+        save_room_record();
+      }
+    }
+  }
+}
+void start_player_session(void) 
+{
+  int i; 
+  if (uacoff(usrnum)->sex == 'M') {
+    cur_plr->sex = 0;
+  } else {
+    cur_plr->sex = 1;
+  }
+  setmbk(msg_file);
+  cur_plr->exhaustion = 0;
+  cur_plr->opponent = -1;
+  cur_plr->load = 0;
+  for (i = 0; i < 10; i++) {
+    if (cur_plr->items[i] > -1) {
+      cur_plr->load = cur_plr->load + item_table[cur_plr->items[i]].weight;
+    }
+  }
+  for (i = 0; i < 3; i++) {
+    setmem(cur_plr->last_args[i], 20, 0);
+  }
+  cur_plr->option_bits = 32L;
+  cur_plr->spell_time = 0;
+  cur_plr->spell_memorized = -1;
+  cur_plr->memorize_time = -1;
+  cur_plr->summoned = 0;
+  cur_plr->fight_time = 0;
+  i = reserve_year_list_slot(cur_plr->year);
+  find_year_record(cur_plr->year)->xs[i] = cur_plr->x;
+  find_year_record(cur_plr->year)->ys[i] = cur_plr->y;
+  find_year_record(cur_plr->year)->users[i] = cur_user;
+}
+void save_player_record(void) 
+{
+  struct mutpl_rec rec; 
+  int i;                
+  remove_user_from_lists(cur_user);
+  if (cur_plr->spell_time > 0) {
+    end_memorized_spell();
+  }
+  setbtv(player_file);
+  if (qrybtv(cur_plr, 0, 55)) {
+    i = 0;
+    do {
+      gabbtv(&rec, absbtv(), 0);
+      if (cur_plr->class_num == rec.class_num) {
+        i = 1;
+      } else {
+        if (anpbtv(&rec, 6) == 0) {
+          i = 1;
+        } else {
+          gabbtv(&rec, absbtv(), 0);
+        }
+      }
+    } while (i == 0);
+    updbtv(cur_plr);
+  } else {
+    shocst("MUTANT ERROR", "MUTANTS->CANT SAVE PLAYER");
+  }
+  cur_plr->opponent = -1;
+  setbtv(player_file);
+  for (i = 0; i < slot_count; i++) {
+    if (find_user_record(i)->opponent == cur_user) {
+      find_user_record(i)->opponent = -1;
+      if (line_count - 1 < i) {
+        monster_freed_confused(i);
+      }
+    }
+  }
+}
+void put_room_up_for_sale(           
+                          char* key) 
+{
+  int x; 
+  int y; 
+  int z; 
+  int i; 
+  if (read_room_by_key(key) == 1) {
+    strncpy(shop_buf.key0, key, 10);
+    strncpy(shop_buf.key1, "FOR SALE", 30);
+    for (i = 0; i < 20; i++) {
+      shop_buf.items[i] = -1;
+      shop_buf.item_extra[i] = -1;
+    }
+    shop_buf.markup = option_val[6];
+    shop_buf.markdown = option_val[7];
+    shop_buf.safe_riblets = 0;
+    z = atol(spr("%c%c", (unsigned char)key[7], (unsigned char)key[8]));
+    z++;
+    shop_buf.tax_rate = z * (*(long*)&option_val[4]);
+    shop_buf.security_ions = 0;
+    shop_buf.sale_price =
+        ((int)atol(spr("%c%c", (unsigned char)key[7], (unsigned char)key[8])) +
+         1) *
+        (*(long*)&option_val[2]);
+    setbtv(shop_file);
+    if (qrybtv(key, 0, 55) == 0) {
+      insbtv(&shop_buf);
+      read_room_by_key(key);
+      setmem(room_buf.street, 50, 0);
+      sprintf(room_buf.street, "A sign reads: FOR SALE $ %ld",
+              shop_buf.sale_price);
+      room_buf.sale_state = 2;
+      for (i = 0; i < 4; i++) {
+        if (room_buf.exits[i] == 1) {
+          room_buf.exits[i] = 10;
+          save_room_record();
+          x = atol(spr("%c%c%c", (unsigned char)room_buf.key0[0],
+                       (unsigned char)room_buf.key0[1],
+                       (unsigned char)room_buf.key0[2]));
+          y = atol(spr("%c%c%c", (unsigned char)room_buf.key0[3],
+                       (unsigned char)room_buf.key0[4],
+                       (unsigned char)room_buf.key0[5]));
+          z = atol(spr("%c%c%c", (unsigned char)room_buf.key0[6],
+                       (unsigned char)room_buf.key0[7],
+                       (unsigned char)room_buf.key0[8]));
+          read_room_by_key(
+              room_key_text(x + dir_dx[i], y + dir_dy[i], z + dir_dyear[i]));
+          if (i == 1 || i == 3) {
+            room_buf.exits[i - 1] = 10;
+          } else {
+            room_buf.exits[i + 1] = 10;
+          }
+          save_room_record();
+          read_room_by_key(room_key_text(x, y, z));
+        }
+      }
+      save_room_record();
+    }
+  }
+}
+STATIC void reset_dead_player(
+                              int unum) 
+{
+  int found;             
+  struct mutpl_rec* plr; 
+  struct mutpl_rec rec;  
+  int i;                 
+  plr = find_user_record(unum);
+  remove_user_from_lists(unum);
+  setbtv(player_file);
+  if (qrybtv(plr, 0, 55)) {
+    found = 0;
+    do {
+      gabbtv(&rec, absbtv(), 0);
+      if (plr->class_num == rec.class_num) {
+        break;
+      }
+      if (anpbtv(&rec, 6) == 0) {
+        break;
+      }
+      gabbtv(&rec, absbtv(), 0);
+    } while (found == 0);
+  }
+  plr->riblets = 0;
+  plr->ions = 0;
+  plr->poison = 0;
+  plr->dead_nights = plr->level;
+  for (i = 0; i < 10; i++) {
+    plr->items[i] = -1;
+    plr->item_extra[i] = -1;
+  }
+  plr->armour_item = -1;
+  plr->armour_condition = -1;
+  plr->hit_points = plr->max_hit_points;
+  updbtv(plr);
+  find_user_record(unum)->state = 3;
+}
+void punish_battle_exit(void) 
+{
+  char text[200]; 
+  cur_plr->strength -= option_val[32];
+  cur_plr->dexterity -= option_val[32];
+  cur_plr->constitution -= option_val[32];
+  cur_plr->intelligence -= option_val[32];
+  cur_plr->wisdom -= option_val[32];
+  cur_plr->charisma -= option_val[32];
+  if (cur_plr->strength < 0) {
+    cur_plr->strength = 0;
+  }
+  if (cur_plr->intelligence < 0) {
+    cur_plr->intelligence = 0;
+  }
+  if (cur_plr->wisdom < 0) {
+    cur_plr->wisdom = 0;
+  }
+  if (cur_plr->dexterity < 0) {
+    cur_plr->dexterity = 0;
+  }
+  if (cur_plr->constitution < 0) {
+    cur_plr->constitution = 0;
+  }
+  if (cur_plr->charisma < 0) {
+    cur_plr->charisma = 0;
+  }
+  setmem(text, 200, 0);
+  sprintf(text,
+          "Your %s has been punished for exiting the last battle! "
+          "(%d points per stat lost)",
+          class_tab[cur_plr->class_num].title, option_val[32]);
+  tell_player_or_store(cur_plr->key0, text, 0L);
+}
+void send_telepathic_blurb(
+                           char* blurb) 
+{
+  int i; 
+  prf("***\rTelepathic Blurb: %s\r", blurb);
+  for (i = 0; i < line_count; i++) {
+    if (find_user_record(i)->state == 2 && cur_user != i &&
+        (find_user_record(i)->option_bits & 32L) != 0) {
+      outprf(i);
+    }
+  }
+  clrprf();
+}
+void slide_map_grid(              
+                    int row_step, 
+                    int col_step) 
+{
+  int i, j; 
+  if (cur_user < line_count) {
+    if (row_step == 1) {
+      for (i = 0; i < 8; i++) {
+        for (j = 0; j < 9; j++) {
+          map_grids[cur_user][i][j] = map_grids[cur_user][i + 1][j];
+          if (i == 0) {
+            map_grids[cur_user][8][j] = '.';
+          }
+        }
+      }
+    }
+    else if (row_step == -1) {
+      for (i = 8; i > 0; i--) {
+        for (j = 0; j < 9; j++) {
+          map_grids[cur_user][i][j] = map_grids[cur_user][i - 1][j];
+          if (i == 8) {
+            map_grids[cur_user][0][j] = '.';
+          }
+        }
+      }
+    }
+    if (col_step == 1) {
+      for (j = 8; j > 0; j--) {
+        for (i = 0; i < 9; i++) {
+          map_grids[cur_user][i][j] = map_grids[cur_user][i][j - 1];
+          if (j == 8) {
+            map_grids[cur_user][i][0] = '.';
+          }
+        }
+      }
+    }
+    else if (col_step == -1) {
+      for (j = 0; j < 8; j++) {
+        for (i = 0; i < 9; i++) {
+          map_grids[cur_user][i][j] = map_grids[cur_user][i][j + 1];
+          if (j == 0) {
+            map_grids[cur_user][i][8] = '.';
+          }
+        }
+      }
+    }
+    if (room_buf.maint_center == 1) {
+      map_grids[cur_user][4][4] = 'm';
+    }
+    if (room_buf.sale_state == 1) {
+      map_grids[cur_user][4][4] = 't';
+    }
+    if (map_grids[cur_user][4][4] == '.') {
+      map_grids[cur_user][4][4] = '#';
+    }
+  }
+}
+int player_far_from_origin(
+                           int far_flag) 
+{
+  if (abs(cur_plr->x) > 5 || abs(cur_plr->y) > 5) {
+    far_flag = 1;
+  }
+  return (far_flag);
+}
+struct mutyear_rec* find_year_record(
+                                     int year) 
+{
+  struct mutyear_rec* rec; 
+  if (year < 0 || year > 79) {
+    catastro("Hashing Error: Illegal member to hash array");
+  }
+  rec = (struct mutyear_rec*)(year_blocks[(unsigned)year / year_block_size] +
+                              (unsigned)year % year_block_size *
+                                  sizeof(struct mutyear_rec));
+  return (rec);
+}
+struct mutpl_rec* find_user_record(
+                                   int unum) 
+{
+  struct mutpl_rec* rec; 
+  if (unum < 0 || slot_count + 1 <= unum) {
+    unum = 0;
+    rec =
+        (struct mutpl_rec*)(player_blocks[(unsigned)unum / player_block_size] +
+                            (unsigned)unum % player_block_size *
+                                sizeof(struct mutpl_rec));
+  } else {
+    rec =
+        (struct mutpl_rec*)(player_blocks[(unsigned)unum / player_block_size] +
+                            (unsigned)unum % player_block_size *
+                                sizeof(struct mutpl_rec));
+  }
+  return (rec);
+}
+void credit_playing_users(void) 
+{
+  int i; 
+  for (i = 0; i < nterms; i++) {
+    if (find_user_record(i)->state == 2) {
+      uacoff(i)->creds += option_val[35];
+    }
+  }
+}
+void respawn_monster_as_egg(          
+                            int unum) 
+{
+  struct mutm_rec* mon;  
+  char* cp;              
+  char xs[4];            
+  char ys[4];            
+  long pos;              
+  int cnt;               
+  struct mutpl_rec* plr; 
+  char name[20];         
+  int i;
+  plr = find_user_record(unum);
+  remove_from_attack_list(unum);
+  setbtv(monster_file);
+  if (plr->level > 78) {
+    mon = (struct mutm_rec*)alcmem(sizeof(struct mutm_rec));
+    cp = plr->key0 + strlen(plr->key0) - 1;
+    while (*cp != '\0') {
+      if (*cp == '-') {
+        *cp = '\0';
+        stzcpy(name, plr->key0, 20);
+        if (obtbtv(mon, name, 1, 5)) {
+          if (sameas(name, "Satan")) {
+            mon->level += 4;
+          }
+          mon->births++;
+          if (mon->births > 3 || sameas(name, "Satan")) {
+            mon->births = 0;
+            mon->level++;
+            updbtv(mon);
+            galfree(mon);
+            break;
+          } else {
+            updbtv(mon);
+            galfree(mon);
+            break;
+          }
+        }
+      }
+      cp--;
+    }
+  }
+  setbtv(room_file);
+  gabbtv(NULL, absbtv(), 0);
+  pos = absbtv();
+  year_key[0] = plr->year;
+  year_key[1] = random_below(first_room_key[year_key[0]]);
+  obtbtv(&room_buf, year_key, 3, 5);
+  xs[0] = room_buf.key0[0];
+  xs[1] = room_buf.key0[1];
+  xs[2] = room_buf.key0[2];
+  xs[3] = 0;
+  ys[0] = room_buf.key0[3];
+  ys[1] = room_buf.key0[4];
+  ys[2] = room_buf.key0[5];
+  ys[3] = 0;
+  plr->x = atol(xs);
+  plr->y = atol(ys);
+  cnt = find_year_record(plr->year)->count;
+  for (i = 0; i < cnt; i++) {
+    if (find_year_record(plr->year)->users[i] == unum) {
+      break;
+    }
+  }
+  find_year_record(plr->year)->xs[i] = plr->x;
+  find_year_record(plr->year)->ys[i] = plr->y;
+  aabbtv(&room_buf, pos, 0);
+  plr->state = -5;
+  plr->poison = 2;
+  show_red_message(DUSTF);
+  broadcast_to_room(room_key_text(plr->x, plr->y, plr->year), -1, -1, 0);
+}
+void monster_hatch_timer(void) 
+{
+  struct mutpl_rec* plr; 
+  int wrapped;           
+  int lo, hi, i;         
+  wrapped = 0;
+  lo = (hatch_slice - 1) * 100;
+  hi = hatch_slice * 100;
+  lo = lo + nterms;
+  hi = hi + nterms;
+  if (slot_count < hi) {
+    hi = slot_count;
+    lo = hi - 100;
+    if (nterms > lo) {
+      lo = nterms;
+    }
+    wrapped = 1;
+  }
+  for (i = lo; i < hi; i++) {
+    plr = find_user_record(i);
+    if (plr->state == -5) {
+      plr->poison--;
+      if (plr->poison == 0) {
+        plr->state = -4;
+        show_red_message(HATCHN);
+        broadcast_to_room(room_key_text(plr->x, plr->y, plr->year), -1, -1, 0);
+      }
+    }
+    else if (plr->state == -4) {
+      hatch_monster(room_key_text(plr->x, plr->y, plr->year), i);
+    }
+  }
+  hatch_slice++;
+  if (wrapped) {
+    hatch_slice = 1;
+  }
+  rtkick(1, monster_hatch_timer);
+}
+int reserve_year_list_slot(          
+                           int year) 
+{
+  find_year_record(year)->count++;
+  return (find_year_record(year)->count - 1);
+}
+void remove_from_year_list(          
+                           int unum) 
+{
+  int year; 
+  int cnt;  
+  int i;    
+  year = find_user_record(unum)->year;
+  cnt = find_year_record(year)->count;
+  for (i = 0; i < cnt; i++) {
+    if (find_year_record(year)->users[i] == unum) {
+      break;
+    }
+  }
+  if (i != cnt) {
+    find_year_record(year)->xs[i] =
+        find_year_record(year)->xs[find_year_record(year)->count - 1];
+    find_year_record(year)->ys[i] =
+        find_year_record(year)->ys[find_year_record(year)->count - 1];
+    find_year_record(year)->users[i] =
+        find_year_record(year)->users[find_year_record(year)->count - 1];
+    find_year_record(year)->count--;
+  }
+}
+void add_to_attack_list(          
+                        int unum) 
+{
+  int i;
+  if (nterms <= unum) {
+    for (i = 0; attack_count > i; i++) {
+      if (attack_list[i] == unum) {
+        return;
+      }
+    }
+    attack_list[attack_count] = unum;
+    attack_count++;
+  }
+}
+STATIC void remove_from_attack_list(
+                                    int unum) 
+{
+  int i;
+  for (i = 0; attack_count > i; i++) {
+    if (attack_list[i] == unum) {
+      attack_list[i] = attack_list[attack_count - 1];
+      attack_count--;
+      return;
+    }
+  }
+}
+STATIC void remove_user_from_lists(
+                                   int unum) 
+{
+  remove_from_year_list(unum);
+  purge_attack_list(unum);
+}
+void purge_attack_list(            
+                       int target) 
+{
+  int i;
+  int w; 
+  for (i = 0; attack_count > i; i++) {
+    w = find_user_record(attack_list[i])->opponent;
+    if (w == target || w == -1) {
+      attack_list[i] = attack_list[attack_count - 1];
+      attack_count--;
+      i--;
+      if (attack_count == 0) {
+        return;
+      }
+    }
+  }
+}
+void challenge_timer(void) 
+{
+  int i;
+  for (i = 0; i < nterms; i++) {
+    if (find_user_record(i)->state == 2) {
+      start_sum_challenge(i);
+    }
+  }
+  rtkick((option_val[43] + random(20)) * 60, challenge_timer);
+}
+STATIC void start_sum_challenge(
+                                int unum) 
+{
+  int a, b, coin, op;
+  struct mutpl_rec* plr;
+  int total;
+  plr = find_user_record(unum);
+  plr->state = 8;
+  user[unum].substt = 8;
+  a = random(9) + 1;
+  b = random(9) + 1;
+  coin = random(2);
+  if (coin != 0) {
+    total = a + b;
+    op = '+';
+  } else {
+    total = a - b;
+    op = '-';
+  }
+  sprintf(plr->sum_answer, "%d", total);
+  sprintf(plr->sum_text, "%d%c%d", a, op, b);
+  cur_plr->sum_wrong = 0;
+  show_sum_question(unum);
+}
+void check_sum_answer(void) 
+{
+  char buf[256]; 
+  if (num_words >= 2) {
+    if (!sameas(word_buf, "AN")) {
+      show_sum_question(usrnum);
+    }
+    else if (sameas(&word_buf[200], cur_plr->sum_answer)) {
+      cur_plr->state = 2;
+      usrptr->substt = 2;
+      num_words = 1;
+      prf("\r\r\aGOOD!\r\r");
+      look_around();
+      if (cur_plr->just_arrived != 0) {
+        show_red_message(MAPP, cur_plr->key0);
+        broadcast_to_room(room_key_text(cur_plr->x, cur_plr->y, cur_plr->year),
+                          cur_user, -1, 0);
+        cur_plr->state = 2;
+        setmem(buf, 255, 0);
+        sprintf(buf, "%s %s has just arrived into this world",
+                class_tab[cur_plr->class_num].title, cur_plr->key0);
+        send_telepathic_blurb(buf);
+        cur_plr->just_arrived = 0;
+      }
+    }
+    else {
+      cur_plr->sum_wrong++;
+      if (cur_plr->sum_wrong > 2) {
+        usrptr->substt = 1;
+        num_words = 1;
+        word_buf[0] = '*';
+        main_menu_choice();
+      } else {
+        show_sum_question(cur_user);
+      }
+    }
+  } else {
+    show_sum_question(cur_user);
+  }
+}
+STATIC void show_sum_question(int unum) 
+{
+  int kind;        
+  int ch;          
+  char tmp[6];     
+  char* p;         
+  char margin[10]; 
+  char* art[11][7] = {
+      {
+          "   *     ",
+          "  **     ",
+          "   *     ",
+          "   *     ",
+          "   *     ",
+          "   *     ",
+          "******** ",
+      },
+      {
+          " *****   ",
+          "      *  ",
+          "      *  ",
+          "  ****   ",
+          "*        ",
+          "*        ",
+          " ******  ",
+      },
+      {
+          " ******  ",
+          "       * ",
+          "       * ",
+          "    ***  ",
+          "       * ",
+          "       * ",
+          " ******  ",
+      },
+      {
+          "*    *   ",
+          "*    *   ",
+          "*    *   ",
+          "******** ",
+          "     *   ",
+          "     *   ",
+          "     *   ",
+      },
+      {
+          " ******  ",
+          "*        ",
+          "*        ",
+          " *****   ",
+          "      *  ",
+          "      *  ",
+          "******   ",
+      },
+      {
+          "   **     ",
+          "  *       ",
+          " *        ",
+          " * *****  ",
+          " *      * ",
+          " *      * ",
+          "  ******  ",
+      },
+      {
+          " *******  ",
+          "       *  ",
+          "      *   ",
+          "     *    ",
+          "    *     ",
+          "    *     ",
+          "    *     ",
+      },
+      {
+          "  ******  ",
+          " *      * ",
+          " *      * ",
+          "  ******  ",
+          " *      * ",
+          " *      * ",
+          "  ******  ",
+      },
+      {
+          "   *****  ",
+          "  *     * ",
+          "  *     * ",
+          "   ****** ",
+          "        * ",
+          "       *  ",
+          "      *   ",
+      },
+      {
+          "     *      ",
+          "     *      ",
+          "     *      ",
+          " ********** ",
+          "     *      ",
+          "     *      ",
+          "     *      ",
+      },
+      {"           ", "           ", "           ", " ********* ",
+       "           ", "           ", "           "}};
+  int i;
+  int j;
+  btuclo(unum);
+  setmem(margin, 10, ' ');
+  margin[(long)rand() * 10 / 32768L] = 0;
+  for (i = 0; i < 11; i++) {
+    ch = (long)rand() * 90 / 32768L + 33;
+    for (j = 0; j < 7; j++) {
+      for (p = art[i][j]; *p != 0; p++) {
+        if (*p == '*') {
+          *p = ch;
+        }
+      }
+    }
+  }
+  i = 0;
+  do {
+    sprintf(tmp, "%c", (unsigned char)find_user_record(unum)->sum_text[0]);
+    prf("%s%s", margin, art[atol(tmp) - 1][i]);
+    kind = (unsigned char)find_user_record(unum)->sum_text[1];
+    if (kind == '+') {
+      prf("%s", art[9][i]);
+    } else {
+      prf("%s%s", margin, art[10][i]);
+    }
+    sprintf(tmp, "%c", (unsigned char)find_user_record(unum)->sum_text[2]);
+    prf("%s%s\r", margin, art[atol(tmp) - 1][i]);
+    i++;
+  } while (i < 7);
+  prf("\r\rPlease answer the above math question. We do this to make sure"
+      " that\r");
+  prf("you are on the other end of the computer and not a script.\r");
+  prf("Answer the question by typing AN answer. For example, for 2+2"
+      "\r");
+  prf("you would enter       AN 4\r\r");
+  outprf(unum);
+}

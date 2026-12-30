@@ -1,0 +1,59 @@
+
+#ifndef MUTRECS_H
+#define MUTRECS_H
+struct mutr_rec {        
+  char key0[10];         
+  unsigned key1;         
+  unsigned key2;         
+  int exits[5];          
+  int sale_state;        
+  int maint_center;      
+  int darkness;          
+  int items[6];          
+  int item_extra[6];     
+  char portal_key[10];   
+  char allowed_name[30]; 
+  char street[50];       
+  char unk_0x90[6];      
+};
+struct muts_rec {     
+  char key0[10];      
+  char key1[30];      
+  int items[20];      
+  int item_extra[20]; 
+  long markup;        
+  long markdown;      
+  long safe_riblets;  
+  long tax_rate;      
+  long sale_price;    
+  long security_ions; 
+  char unk_0x90[6];   
+};
+struct muti_rec {     
+  unsigned long key0; 
+  char key1[20];      
+  int dam_pro;        
+  int special_power;  
+  int item_type;      
+  int statistic;      
+  long value;         
+  long repair_cost;   
+  int weight;         
+  char unk_0x2A[8];   
+};
+struct mutm_rec {         
+  unsigned long key0;     
+  char key1[20];          
+  char talk_verb[20];     
+  char battle_phrase[30]; 
+  int carried[4];         
+  int level;              
+  char attack_phrase[30]; 
+  int attack_damage;      
+  int attack_chance;      
+  int spell;              
+  int item_bonus;         
+  int births;             
+  char unk_0x7C[6];       
+};
+#endif 

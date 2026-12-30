@@ -1,4 +1,0 @@
-record=48 variable=n truncate=n compress=n
-key=2 page=1024 allocation=0 replace=y
-position=1 length=30 duplicates=y modifiable=y type=zstring alternate=n null=n segment=n
-position=33 length=4 duplicates=y modifiable=y type=unsigned alternate=n null=n segment=n

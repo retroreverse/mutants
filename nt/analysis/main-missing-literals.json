@@ -1,0 +1,14 @@
+[
+  [
+    "init__mutants",
+    "\"MJWMUT.IXX\""
+  ],
+  [
+    "mutants_input",
+    "\"\\r!!!\\rType RIP ON to enter RIP GRAPHICS MODE! \"\n                \"(RIPTERM REQUIRED)\\r\\r\""
+  ],
+  [
+    "main_menu_choice",
+    "\"Sorry,this option is not available at the moment.\\r\""
+  ]
+]
