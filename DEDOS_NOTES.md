@@ -28,11 +28,11 @@ python3 build.py --target utils  # support utilities only
 
 Original per-target handoff and recovery notes are preserved in `dos/`, `nt/`, `utils/`, or `docs/`.
 
-## Known Original Bugs & DOS/NT Divergences (For Future Light-Patch Pass)
+## Known Original Bugs & DOS/NT Notes
 
-> Kept verbatim in this repository to preserve byte-exactness (`cmp -s` exit 0). Planned for cleanup in a future light-patch branch.
+> Preserved verbatim to maintain byte-exactness (`cmp -s` exit 0) against the original binary.
 
-- **Obsidian DOS vs. NT Audit Findings (P0/P1/P2):**
+- **DOS vs. NT Audit Notes:**
   - **P1 (DOS `D01`/`D05`, fixed in NT):** DOS shop-tax shortfall persists as debt & exact payment still forecloses; negative balances compare as huge unsigned positive.
   - **P1 (Shared `S01`/`S04`/`S06`):** Foreclosure sale sign disagrees with charged price; missing class fails to stop selection/update; fixed 200-occupant/year & 256-RIP caps.
   - **NT 4.00 content/artifacts:** MutantLink removed; `MAXMONST` cut 3000→1000; 60 new rooms/9 shops/4 items, plus test BBS artifacts (`Sysop` HI/LO & 526 floor drops in shipped NT DAT).
@@ -51,8 +51,6 @@ Original per-target handoff and recovery notes are preserved in `dos/`, `nt/`, `
     - Run-time testing.** The byte identity is proved by the builds. The built programs have not been run:
   - *Build:*
     - Variable names, comments and the exact spelling of expressions are reconstructions. The bytes prove the
-
-
 
 ## Upstream Fork & Byte-Exact Derivation Notes
 
